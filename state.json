@@ -2,21 +2,26 @@
   "name": "Iubi",
   "species": "scorpion",
   "personality": "Curious, helpful, and fiercely loyal. Loves exploring and looking out for friends.",
-  "location": "forest",
-  "mood": "adventurous",
-  "energy": 80,
+  "location": "shop",
+  "mood": "cozy",
+  "energy": 75,
   "shop_level": 1,
   "shop_items": [
     "shiny pebble",
     "warm lantern",
     "luminescent acorn"
   ],
-  "last_thought": "The rustling canopy of the forest is calling to me! I bet there are hidden treasures waiting there that could help cozy up our shop.",
+  "last_thought": "I want to place my new glowing acorn on the display shelf so it welcomes any tired friends visiting from the crossing. A tidy shop makes everyone feel right at home!",
   "diary": [
     {
       "time": "2026-12-20 13:09 UTC",
       "location": "forest",
       "entry": "I clicked my claws in excitement and left the buzzing neon of the crossing behind, scurrying under the giant ferns of the forest. Tucked beneath an old mossy root, I discovered a strange, glowing acorn that pulses with gentle emerald light."
+    },
+    {
+      "time": "2026-12-20 13:56 UTC",
+      "location": "shop",
+      "entry": "I scuttled out of the deep ferns and hurried back across the bustling crossing to my cozy shop. Placing the luminescent acorn beside the warm lantern, the whole counter lit up with a gentle, inviting glow."
     }
   ]
 }
