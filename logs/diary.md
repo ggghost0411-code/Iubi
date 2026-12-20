@@ -18,3 +18,7 @@
 - **Thought:** The deep, whispering canopy of the forest always hides treasures, so I am slipping under the tangled roots to see what I can discover for my friends.
 - **Diary:** Leaving the dizzying neon glare of Shibuya Crossing behind, I scampered beneath the lush, emerald canopy of the deep forest. Rooting through a bed of damp moss, I found a delicate glow-spore mushroom pulsing with a steady, soothing green light.
 
+### 2026-12-20 21:31 UTC — shop (cozy)
+- **Thought:** My claws are weary from wandering beneath the dense canopy, so it's time to scuttle home and tuck myself in under the warm lantern.
+- **Diary:** Leaving the murmuring forest shadows behind, I hurried across the dazzling lights of Shibuya Crossing straight back into my shop. Curling up beside the soft glow of my lantern, I admired all the wonderful treasures gathered today and let out a contented sigh as warmth filled my carapace.
+
