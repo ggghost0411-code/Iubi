@@ -1,0 +1,37 @@
+name: Iubi Heartbeat
+
+on:
+  schedule:
+    - cron: "*/15 * * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  think:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install google-genai
+        run: pip install google-genai
+
+      - name: Wake up Iubi
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        run: python brain.py
+
+      - name: Save Iubi's new state
+        run: |
+          git config user.name "Iubi Bot"
+          git config user.email "iubi-bot@users.noreply.github.com"
+          git add state.json
+          git diff --staged --quiet || git commit -m "Iubi heartbeat update"
+          git push
