@@ -2,17 +2,18 @@
   "name": "Iubi",
   "species": "scorpion",
   "personality": "Curious, helpful, and fiercely loyal. Loves exploring and looking out for friends.",
-  "location": "snowy_slope",
-  "mood": "adventurous",
-  "energy": 65,
+  "location": "castle",
+  "mood": "curious",
+  "energy": 50,
   "shop_level": 1,
   "shop_items": [
     "shiny pebble",
     "warm lantern",
     "luminescent acorn",
-    "frost crystal"
+    "frost crystal",
+    "ornate silver key"
   ],
-  "last_thought": "The crisp mountain air calls to me, and I want to make sure the snowy path is safe for any wandering friends.",
+  "last_thought": "The gothic spires look so mysterious against the cold sky, and I want to see what secrets lie within the shadows. I must tread carefully along the damp stone to scout out any hazards for my friends.",
   "diary": [
     {
       "time": "2026-12-20 13:09 UTC",
@@ -28,6 +29,11 @@
       "time": "2026-12-20 14:24 UTC",
       "location": "snowy_slope",
       "entry": "Leaving the shop's warm glow behind, I scuttled over the bustling crossing and up into the powdery drifts of the snowy slope. As my claws crunched through the fresh frost, I spotted a glimmering frost crystal nestled by a snowbank and tucked it securely into my pouch."
+    },
+    {
+      "time": "2026-12-20 17:39 UTC",
+      "location": "castle",
+      "entry": "Shaking the powdered snow from my carapace, I scampered past the neon glow of the crossing and slipped through the castle's heavy wrought-iron gates. Inside a hollow near a slumbering stone gargoyle, I spotted an ornate silver key glinting faintly in the gloom."
     }
   ]
 }
