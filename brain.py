@@ -76,4 +76,15 @@ state["diary"] = state["diary"][-50:]
 with open(STATE_FILE, "w", encoding="utf-8") as f:
     json.dump(state, f, indent=2, ensure_ascii=False)
 
+# Save to permanent log so old diary entries are never lost
+os.makedirs("logs", exist_ok=True)
+with open("logs/diary.md", "a", encoding="utf-8") as log_f:
+    log_f.write(
+        f"### {now} — {state['location']} ({state['mood']})\n"
+        f"- **Thought:** {state['last_thought']}\n"
+        f"- **Diary:** {decision.get('diary_entry', '')}\n\n"
+    )
+
+print(f"Iubi updated! Location: {state['location']} | Mood: {state['mood']}")
+
 print(f"Iubi updated! Location: {state['location']} | Mood: {state['mood']}")
