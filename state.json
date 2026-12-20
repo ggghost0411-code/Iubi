@@ -2,18 +2,19 @@
   "name": "Iubi",
   "species": "scorpion",
   "personality": "Curious, helpful, and fiercely loyal. Loves exploring and looking out for friends.",
-  "location": "shop",
-  "mood": "cozy",
-  "energy": 65,
+  "location": "shibuya_crossing",
+  "mood": "curious",
+  "energy": 55,
   "shop_level": 1,
   "shop_items": [
     "shiny pebble",
     "warm lantern",
     "luminescent acorn",
     "frost crystal",
-    "ornate silver key"
+    "ornate silver key",
+    "prismatic marble"
   ],
-  "last_thought": "I should scurry back through the neon crossing and carefully set this ornate silver key on the counter next to my other treasures.",
+  "last_thought": "The neon reflections across the wet asphalt are dazzling tonight. I should keep an eye out for wandering friends and make sure no small creatures get stepped on in the crowd.",
   "diary": [
     {
       "time": "2026-12-20 13:09 UTC",
@@ -39,6 +40,11 @@
       "time": "2026-12-20 18:28 UTC",
       "location": "shop",
       "entry": "Leaving the castle's brooding shadows behind, I scampered through the vibrant neon rush of Shibuya Crossing back to my warm shop. I carefully arranged the ornate silver key beside the frost crystal, feeling a swell of pride as the lantern light made my whole collection shine."
+    },
+    {
+      "time": "2026-12-20 19:19 UTC",
+      "location": "shibuya_crossing",
+      "entry": "I ventured out from my shop into the roaring neon heart of Shibuya Crossing, my claws clicking rhythmically across the giant painted crosswalk. Dodging a forest of towering boots, I spotted a dazzling prismatic marble rolling near the curb and nudged it safely into my grasp."
     }
   ]
 }
