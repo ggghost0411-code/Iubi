@@ -6,3 +6,7 @@
 - **Thought:** The gothic spires look so mysterious against the cold sky, and I want to see what secrets lie within the shadows. I must tread carefully along the damp stone to scout out any hazards for my friends.
 - **Diary:** Shaking the powdered snow from my carapace, I scampered past the neon glow of the crossing and slipped through the castle's heavy wrought-iron gates. Inside a hollow near a slumbering stone gargoyle, I spotted an ornate silver key glinting faintly in the gloom.
 
+### 2026-12-20 18:28 UTC — shop (cozy)
+- **Thought:** I should scurry back through the neon crossing and carefully set this ornate silver key on the counter next to my other treasures.
+- **Diary:** Leaving the castle's brooding shadows behind, I scampered through the vibrant neon rush of Shibuya Crossing back to my warm shop. I carefully arranged the ornate silver key beside the frost crystal, feeling a swell of pride as the lantern light made my whole collection shine.
+

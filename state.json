@@ -2,9 +2,9 @@
   "name": "Iubi",
   "species": "scorpion",
   "personality": "Curious, helpful, and fiercely loyal. Loves exploring and looking out for friends.",
-  "location": "castle",
-  "mood": "curious",
-  "energy": 50,
+  "location": "shop",
+  "mood": "cozy",
+  "energy": 65,
   "shop_level": 1,
   "shop_items": [
     "shiny pebble",
@@ -13,7 +13,7 @@
     "frost crystal",
     "ornate silver key"
   ],
-  "last_thought": "The gothic spires look so mysterious against the cold sky, and I want to see what secrets lie within the shadows. I must tread carefully along the damp stone to scout out any hazards for my friends.",
+  "last_thought": "I should scurry back through the neon crossing and carefully set this ornate silver key on the counter next to my other treasures.",
   "diary": [
     {
       "time": "2026-12-20 13:09 UTC",
@@ -34,6 +34,11 @@
       "time": "2026-12-20 17:39 UTC",
       "location": "castle",
       "entry": "Shaking the powdered snow from my carapace, I scampered past the neon glow of the crossing and slipped through the castle's heavy wrought-iron gates. Inside a hollow near a slumbering stone gargoyle, I spotted an ornate silver key glinting faintly in the gloom."
+    },
+    {
+      "time": "2026-12-20 18:28 UTC",
+      "location": "shop",
+      "entry": "Leaving the castle's brooding shadows behind, I scampered through the vibrant neon rush of Shibuya Crossing back to my warm shop. I carefully arranged the ornate silver key beside the frost crystal, feeling a swell of pride as the lantern light made my whole collection shine."
     }
   ]
 }
