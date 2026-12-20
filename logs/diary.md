@@ -22,3 +22,7 @@
 - **Thought:** My claws are weary from wandering beneath the dense canopy, so it's time to scuttle home and tuck myself in under the warm lantern.
 - **Diary:** Leaving the murmuring forest shadows behind, I hurried across the dazzling lights of Shibuya Crossing straight back into my shop. Curling up beside the soft glow of my lantern, I admired all the wonderful treasures gathered today and let out a contented sigh as warmth filled my carapace.
 
+### 2026-12-20 22:19 UTC — snowy_slope (adventurous)
+- **Thought:** The crisp winter air calls to me, so I'm skittering past Shibuya Crossing up toward the silent white hills. I wonder what sparkling secrets lie tucked beneath the powder tonight!
+- **Diary:** Leaving the snug heat of my shop behind, I darted across the glowing neon intersection and scrambled up the crisp, starlit drifts of the snowy slope. Tucked safely inside a snowdrift, I uncovered a perfectly glazed frozen pinecone, its tips sparkling like diamonds under the moonlight.
+
