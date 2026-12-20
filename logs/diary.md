@@ -26,3 +26,7 @@
 - **Thought:** The crisp winter air calls to me, so I'm skittering past Shibuya Crossing up toward the silent white hills. I wonder what sparkling secrets lie tucked beneath the powder tonight!
 - **Diary:** Leaving the snug heat of my shop behind, I darted across the glowing neon intersection and scrambled up the crisp, starlit drifts of the snowy slope. Tucked safely inside a snowdrift, I uncovered a perfectly glazed frozen pinecone, its tips sparkling like diamonds under the moonlight.
 
+### 2026-12-20 23:04 UTC — castle (curious)
+- **Thought:** The gothic spires of the castle look so mysterious against the midnight sky! I'm going to creep through the grand archway and see if there are any forgotten relics to bring home.
+- **Diary:** Leaving the biting winds of the snowy slope behind, I skittered down through the bustling neon crossing and slipped into the shadowy halls of the moody castle. Beneath a weathered tapestry, my claws clinked against a tiny ancient brass bell that gave off a faint, melodic chime.
+

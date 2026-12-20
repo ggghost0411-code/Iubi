@@ -2,9 +2,9 @@
   "name": "Iubi",
   "species": "scorpion",
   "personality": "Curious, helpful, and fiercely loyal. Loves exploring and looking out for friends.",
-  "location": "snowy_slope",
-  "mood": "adventurous",
-  "energy": 65,
+  "location": "castle",
+  "mood": "curious",
+  "energy": 55,
   "shop_level": 1,
   "shop_items": [
     "shiny pebble",
@@ -14,9 +14,10 @@
     "ornate silver key",
     "prismatic marble",
     "glow-spore mushroom",
-    "frozen pinecone"
+    "frozen pinecone",
+    "ancient brass bell"
   ],
-  "last_thought": "The crisp winter air calls to me, so I'm skittering past Shibuya Crossing up toward the silent white hills. I wonder what sparkling secrets lie tucked beneath the powder tonight!",
+  "last_thought": "The gothic spires of the castle look so mysterious against the midnight sky! I'm going to creep through the grand archway and see if there are any forgotten relics to bring home.",
   "diary": [
     {
       "time": "2026-12-20 13:09 UTC",
@@ -62,6 +63,11 @@
       "time": "2026-12-20 22:19 UTC",
       "location": "snowy_slope",
       "entry": "Leaving the snug heat of my shop behind, I darted across the glowing neon intersection and scrambled up the crisp, starlit drifts of the snowy slope. Tucked safely inside a snowdrift, I uncovered a perfectly glazed frozen pinecone, its tips sparkling like diamonds under the moonlight."
+    },
+    {
+      "time": "2026-12-20 23:04 UTC",
+      "location": "castle",
+      "entry": "Leaving the biting winds of the snowy slope behind, I skittered down through the bustling neon crossing and slipped into the shadowy halls of the moody castle. Beneath a weathered tapestry, my claws clinked against a tiny ancient brass bell that gave off a faint, melodic chime."
     }
   ]
 }
