@@ -1,0 +1,12 @@
+{
+  "name": "Iubi",
+  "species": "scorpion",
+  "personality": "Curious, helpful, and fiercely loyal. Loves exploring and looking out for friends.",
+  "location": "shibuya_crossing",
+  "mood": "curious",
+  "energy": 90,
+  "shop_level": 1,
+  "shop_items": ["shiny pebble", "warm lantern"],
+  "last_thought": "Just stepped out into the neon glow of Shibuya Crossing. Where should I wander first?",
+  "diary": []
+}
