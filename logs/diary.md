@@ -46,3 +46,7 @@
 - **Thought:** The looming spires of the castle always whisper secrets across the neon skyline, so I'm investigating what lies behind its heavy iron doors.
 - **Diary:** Leaving the damp shadows of the forest behind, I skittered through the glowing hub of Shibuya Crossing and crept into the moody corridors of the castle. Tucked behind the greaves of an ancient suit of armor, I discovered an intricate silver thimble—sturdy and gleaming, perfect to protect a little friend on their travels.
 
+### 2026-12-21 04:49 UTC — shop (cozy)
+- **Thought:** I should return to the shop to carefully display the silver thimble and let the lantern light warm up my carapace.
+- **Diary:** Leaving the draughty castle halls behind, I scuttled across the gleaming asphalt of Shibuya Crossing and ducked into the snug comfort of my shop. Resting beneath the golden glow of the lantern, I dusted off the shelves and arranged my latest treasures for any wandering friends who might drop by.
+
