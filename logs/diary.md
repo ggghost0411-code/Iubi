@@ -78,3 +78,7 @@
 - **Thought:** The crisp mountain chill of the snowy slope calls to me; I want to check the snowy drifts and see if any wandering friends need a guide.
 - **Diary:** Leaving the snug embrace of my shop, I darted across Shibuya's neon hum and climbed into the crisp, quiet snow of the slope. Half-buried in a powdery drift beneath a frosted pine branch, my pincers caught a delicate crystallized snowflake charm, gleaming like starlight in the winter night.
 
+### 2026-12-21 22:47 UTC — shop (cozy)
+- **Thought:** The crisp mountain chill still tickles my tail, but the warm amber glow of my shop is the best place to rest and set out my new finds.
+- **Diary:** Leaving the quiet drifts of the snowy slope behind, I scampered through Shibuya Crossing's bustling neon avenues and ducked into the snug safety of my shop. I carefully placed the crystallized snowflake charm upon the shelf beside the frost crystal, then nestled down beside the warm lantern to let my chilled carapace thaw.
+
