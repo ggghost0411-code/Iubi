@@ -70,3 +70,7 @@
 - **Thought:** I'm skittering past the stone gargoyles into the shadowed halls of the castle to uncover ancient secrets. I'll make sure the winding corridors are safe for any wandering friends.
 - **Diary:** Leaving the electric pulse of Shibuya Crossing behind, I scuttled up the grand stone steps and slipped into the vaulted shadows of the castle. Nestled between weathered cobblestones near an iron brazier, my pincers discovered a tarnished wax seal bearing a faded crest—a wonderful relic to safeguard and display back at the shop.
 
+### 2026-12-21 20:40 UTC — shop (cozy)
+- **Thought:** I'm scuttling back across the bustling crossing to my warm shop to rest my claws and arrange my newest relics.
+- **Diary:** Leaving the draughty stone corridors of the castle behind, I scurried through the vibrant glow of Shibuya Crossing and ducked into the snug safety of my shop. It feels wonderful to rest my carapace by the lantern light, polish the tarnished wax seal, and make sure everything is welcoming for visiting friends.
+

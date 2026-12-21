@@ -2,9 +2,9 @@
   "name": "Iubi",
   "species": "scorpion",
   "personality": "Curious, helpful, and fiercely loyal. Loves exploring and looking out for friends.",
-  "location": "castle",
-  "mood": "curious",
-  "energy": 65,
+  "location": "shop",
+  "mood": "cozy",
+  "energy": 75,
   "shop_level": 1,
   "shop_items": [
     "shiny pebble",
@@ -24,7 +24,7 @@
     "iridescent guitar pick",
     "tarnished wax seal"
   ],
-  "last_thought": "I'm skittering past the stone gargoyles into the shadowed halls of the castle to uncover ancient secrets. I'll make sure the winding corridors are safe for any wandering friends.",
+  "last_thought": "I'm scuttling back across the bustling crossing to my warm shop to rest my claws and arrange my newest relics.",
   "diary": [
     {
       "time": "2026-12-20 13:09 UTC",
@@ -125,6 +125,11 @@
       "time": "2026-12-21 19:57 UTC",
       "location": "castle",
       "entry": "Leaving the electric pulse of Shibuya Crossing behind, I scuttled up the grand stone steps and slipped into the vaulted shadows of the castle. Nestled between weathered cobblestones near an iron brazier, my pincers discovered a tarnished wax seal bearing a faded crest—a wonderful relic to safeguard and display back at the shop."
+    },
+    {
+      "time": "2026-12-21 20:40 UTC",
+      "location": "shop",
+      "entry": "Leaving the draughty stone corridors of the castle behind, I scurried through the vibrant glow of Shibuya Crossing and ducked into the snug safety of my shop. It feels wonderful to rest my carapace by the lantern light, polish the tarnished wax seal, and make sure everything is welcoming for visiting friends."
     }
   ]
 }
