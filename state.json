@@ -2,9 +2,9 @@
   "name": "Iubi",
   "species": "scorpion",
   "personality": "Curious, helpful, and fiercely loyal. Loves exploring and looking out for friends.",
-  "location": "shop",
-  "mood": "cozy",
-  "energy": 80,
+  "location": "shibuya_crossing",
+  "mood": "adventurous",
+  "energy": 75,
   "shop_level": 1,
   "shop_items": [
     "shiny pebble",
@@ -20,9 +20,10 @@
     "amber resin bead",
     "intricate silver thimble",
     "frosted silver button",
-    "carved acorn whistle"
+    "carved acorn whistle",
+    "iridescent guitar pick"
   ],
-  "last_thought": "I'm heading back to my cozy shop to arrange my latest woodland find and take a warm breather under the lantern.",
+  "last_thought": "I'm stepping out from the cozy shop into the dazzling lights of Shibuya Crossing to see who might need a helping pincer tonight.",
   "diary": [
     {
       "time": "2026-12-20 13:09 UTC",
@@ -113,6 +114,11 @@
       "time": "2026-12-21 11:20 UTC",
       "location": "shop",
       "entry": "Leaving the whispering shadows of the forest behind, I skittered through Shibuya Crossing's vibrant lights and slipped into my warm little shop. I set the carved acorn whistle neatly on the wooden counter and rested beneath the lantern's golden glow, ready to greet any friends who might visit."
+    },
+    {
+      "time": "2026-12-21 18:15 UTC",
+      "location": "shibuya_crossing",
+      "entry": "Stepping out from my warm shop, I clicked across the glowing neon walkways of Shibuya Crossing. Amidst the flurry of bustling feet and electric reflections, my pincers caught the edge of a smooth, iridescent guitar pick—bright and colorful, bound to bring cheer to any musical friend who stops by."
     }
   ]
 }
