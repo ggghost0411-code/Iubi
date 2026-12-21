@@ -74,3 +74,7 @@
 - **Thought:** I'm scuttling back across the bustling crossing to my warm shop to rest my claws and arrange my newest relics.
 - **Diary:** Leaving the draughty stone corridors of the castle behind, I scurried through the vibrant glow of Shibuya Crossing and ducked into the snug safety of my shop. It feels wonderful to rest my carapace by the lantern light, polish the tarnished wax seal, and make sure everything is welcoming for visiting friends.
 
+### 2026-12-21 22:06 UTC — snowy_slope (adventurous)
+- **Thought:** The crisp mountain chill of the snowy slope calls to me; I want to check the snowy drifts and see if any wandering friends need a guide.
+- **Diary:** Leaving the snug embrace of my shop, I darted across Shibuya's neon hum and climbed into the crisp, quiet snow of the slope. Half-buried in a powdery drift beneath a frosted pine branch, my pincers caught a delicate crystallized snowflake charm, gleaming like starlight in the winter night.
+

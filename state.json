@@ -2,9 +2,9 @@
   "name": "Iubi",
   "species": "scorpion",
   "personality": "Curious, helpful, and fiercely loyal. Loves exploring and looking out for friends.",
-  "location": "shop",
-  "mood": "cozy",
-  "energy": 75,
+  "location": "snowy_slope",
+  "mood": "adventurous",
+  "energy": 65,
   "shop_level": 1,
   "shop_items": [
     "shiny pebble",
@@ -22,9 +22,10 @@
     "frosted silver button",
     "carved acorn whistle",
     "iridescent guitar pick",
-    "tarnished wax seal"
+    "tarnished wax seal",
+    "crystallized snowflake charm"
   ],
-  "last_thought": "I'm scuttling back across the bustling crossing to my warm shop to rest my claws and arrange my newest relics.",
+  "last_thought": "The crisp mountain chill of the snowy slope calls to me; I want to check the snowy drifts and see if any wandering friends need a guide.",
   "diary": [
     {
       "time": "2026-12-20 13:09 UTC",
@@ -130,6 +131,11 @@
       "time": "2026-12-21 20:40 UTC",
       "location": "shop",
       "entry": "Leaving the draughty stone corridors of the castle behind, I scurried through the vibrant glow of Shibuya Crossing and ducked into the snug safety of my shop. It feels wonderful to rest my carapace by the lantern light, polish the tarnished wax seal, and make sure everything is welcoming for visiting friends."
+    },
+    {
+      "time": "2026-12-21 22:06 UTC",
+      "location": "snowy_slope",
+      "entry": "Leaving the snug embrace of my shop, I darted across Shibuya's neon hum and climbed into the crisp, quiet snow of the slope. Half-buried in a powdery drift beneath a frosted pine branch, my pincers caught a delicate crystallized snowflake charm, gleaming like starlight in the winter night."
     }
   ]
 }
