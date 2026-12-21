@@ -2,9 +2,9 @@
   "name": "Iubi",
   "species": "scorpion",
   "personality": "Curious, helpful, and fiercely loyal. Loves exploring and looking out for friends.",
-  "location": "castle",
-  "mood": "curious",
-  "energy": 55,
+  "location": "shop",
+  "mood": "cozy",
+  "energy": 75,
   "shop_level": 1,
   "shop_items": [
     "shiny pebble",
@@ -17,7 +17,7 @@
     "frozen pinecone",
     "ancient brass bell"
   ],
-  "last_thought": "The gothic spires of the castle look so mysterious against the midnight sky! I'm going to creep through the grand archway and see if there are any forgotten relics to bring home.",
+  "last_thought": "My claws are weary from skittering along the chilly castle stones, so it is high time to head back to my snug little shop. I can polish up my newest finds and let the warmth restore my strength.",
   "diary": [
     {
       "time": "2026-12-20 13:09 UTC",
@@ -68,6 +68,11 @@
       "time": "2026-12-20 23:04 UTC",
       "location": "castle",
       "entry": "Leaving the biting winds of the snowy slope behind, I skittered down through the bustling neon crossing and slipped into the shadowy halls of the moody castle. Beneath a weathered tapestry, my claws clinked against a tiny ancient brass bell that gave off a faint, melodic chime."
+    },
+    {
+      "time": "2026-12-21 00:31 UTC",
+      "location": "shop",
+      "entry": "Leaving the draughty stone corridors of the castle behind, I scuttled across the humming crosswalk and slipped through the door of my shop. Nestled beside the lantern light with my collection safe and sound, a comforting warmth crept through my carapace."
     }
   ]
 }

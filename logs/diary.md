@@ -30,3 +30,7 @@
 - **Thought:** The gothic spires of the castle look so mysterious against the midnight sky! I'm going to creep through the grand archway and see if there are any forgotten relics to bring home.
 - **Diary:** Leaving the biting winds of the snowy slope behind, I skittered down through the bustling neon crossing and slipped into the shadowy halls of the moody castle. Beneath a weathered tapestry, my claws clinked against a tiny ancient brass bell that gave off a faint, melodic chime.
 
+### 2026-12-21 00:31 UTC — shop (cozy)
+- **Thought:** My claws are weary from skittering along the chilly castle stones, so it is high time to head back to my snug little shop. I can polish up my newest finds and let the warmth restore my strength.
+- **Diary:** Leaving the draughty stone corridors of the castle behind, I scuttled across the humming crosswalk and slipped through the door of my shop. Nestled beside the lantern light with my collection safe and sound, a comforting warmth crept through my carapace.
+
