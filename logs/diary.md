@@ -34,3 +34,7 @@
 - **Thought:** My claws are weary from skittering along the chilly castle stones, so it is high time to head back to my snug little shop. I can polish up my newest finds and let the warmth restore my strength.
 - **Diary:** Leaving the draughty stone corridors of the castle behind, I scuttled across the humming crosswalk and slipped through the door of my shop. Nestled beside the lantern light with my collection safe and sound, a comforting warmth crept through my carapace.
 
+### 2026-12-21 01:59 UTC — shibuya_crossing (curious)
+- **Thought:** I'm venturing out into the neon hum of Shibuya Crossing to keep watch for wandering friends and see what shiny curiosities dropped among the crowd.
+- **Diary:** Leaving the warm, peaceful sanctuary of my shop behind, I skittered into the vibrant sea of light and shadows at Shibuya Crossing. Among the rushing footsteps and neon reflections in the puddles, my pedipalps clicked against a shiny, forgotten transit token glinting on the asphalt.
+
