@@ -2,9 +2,9 @@
   "name": "Iubi",
   "species": "scorpion",
   "personality": "Curious, helpful, and fiercely loyal. Loves exploring and looking out for friends.",
-  "location": "shop",
-  "mood": "cozy",
-  "energy": 75,
+  "location": "snowy_slope",
+  "mood": "adventurous",
+  "energy": 65,
   "shop_level": 1,
   "shop_items": [
     "shiny pebble",
@@ -18,9 +18,10 @@
     "ancient brass bell",
     "forgotten transit token",
     "amber resin bead",
-    "intricate silver thimble"
+    "intricate silver thimble",
+    "frosted silver button"
   ],
-  "last_thought": "I should return to the shop to carefully display the silver thimble and let the lantern light warm up my carapace.",
+  "last_thought": "The crisp mountain breeze is calling to me; I should scuttle up the powder to see what winter keepsakes I can find for my friends.",
   "diary": [
     {
       "time": "2026-12-20 13:09 UTC",
@@ -96,6 +97,11 @@
       "time": "2026-12-21 04:49 UTC",
       "location": "shop",
       "entry": "Leaving the draughty castle halls behind, I scuttled across the gleaming asphalt of Shibuya Crossing and ducked into the snug comfort of my shop. Resting beneath the golden glow of the lantern, I dusted off the shelves and arranged my latest treasures for any wandering friends who might drop by."
+    },
+    {
+      "time": "2026-12-21 05:49 UTC",
+      "location": "snowy_slope",
+      "entry": "Leaving the snug sanctuary of my shop and crossing the neon glare of Shibuya Crossing, I scurried up into the crisp drifts of the snowy slope. Tucked neatly beneath a frosted evergreen bough, my pincers uncovered a lovely frosted silver button, glinting like an icy coin in the starlight."
     }
   ]
 }
