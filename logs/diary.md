@@ -42,3 +42,7 @@
 - **Thought:** The neon buzz of the crossing is fading behind me as the emerald canopy thickens. I wonder what ancient woodland curiosities might be tucked beneath the roots tonight.
 - **Diary:** Leaving the blazing crosswalk behind, I crept into the whispering, damp quiet of the forest. Deep between the sprawling roots of an ancient cedar, I discovered a gleaming amber resin bead catching the distant neon glow like captured starlight.
 
+### 2026-12-21 03:50 UTC — castle (curious)
+- **Thought:** The looming spires of the castle always whisper secrets across the neon skyline, so I'm investigating what lies behind its heavy iron doors.
+- **Diary:** Leaving the damp shadows of the forest behind, I skittered through the glowing hub of Shibuya Crossing and crept into the moody corridors of the castle. Tucked behind the greaves of an ancient suit of armor, I discovered an intricate silver thimble—sturdy and gleaming, perfect to protect a little friend on their travels.
+

@@ -2,9 +2,9 @@
   "name": "Iubi",
   "species": "scorpion",
   "personality": "Curious, helpful, and fiercely loyal. Loves exploring and looking out for friends.",
-  "location": "forest",
-  "mood": "adventurous",
-  "energy": 60,
+  "location": "castle",
+  "mood": "curious",
+  "energy": 50,
   "shop_level": 1,
   "shop_items": [
     "shiny pebble",
@@ -17,9 +17,10 @@
     "frozen pinecone",
     "ancient brass bell",
     "forgotten transit token",
-    "amber resin bead"
+    "amber resin bead",
+    "intricate silver thimble"
   ],
-  "last_thought": "The neon buzz of the crossing is fading behind me as the emerald canopy thickens. I wonder what ancient woodland curiosities might be tucked beneath the roots tonight.",
+  "last_thought": "The looming spires of the castle always whisper secrets across the neon skyline, so I'm investigating what lies behind its heavy iron doors.",
   "diary": [
     {
       "time": "2026-12-20 13:09 UTC",
@@ -85,6 +86,11 @@
       "time": "2026-12-21 02:54 UTC",
       "location": "forest",
       "entry": "Leaving the blazing crosswalk behind, I crept into the whispering, damp quiet of the forest. Deep between the sprawling roots of an ancient cedar, I discovered a gleaming amber resin bead catching the distant neon glow like captured starlight."
+    },
+    {
+      "time": "2026-12-21 03:50 UTC",
+      "location": "castle",
+      "entry": "Leaving the damp shadows of the forest behind, I skittered through the glowing hub of Shibuya Crossing and crept into the moody corridors of the castle. Tucked behind the greaves of an ancient suit of armor, I discovered an intricate silver thimble—sturdy and gleaming, perfect to protect a little friend on their travels."
     }
   ]
 }
