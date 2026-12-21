@@ -58,3 +58,7 @@
 - **Thought:** The earthy scent of the forest floor is such a welcome change from the biting snow drifts. I want to see what helpful treasures might be nestled beneath these ancient roots.
 - **Diary:** Leaving the crisp winds of the snowy slope behind, I skittered through the neon hum of Shibuya Crossing and slipped into the lush shadows of the deep forest. Tucked inside a mossy hollow, my pincers brushed against a tiny carved acorn whistle, perfectly sized for a friend to sound an alert if they ever lose their way.
 
+### 2026-12-21 11:20 UTC — shop (cozy)
+- **Thought:** I'm heading back to my cozy shop to arrange my latest woodland find and take a warm breather under the lantern.
+- **Diary:** Leaving the whispering shadows of the forest behind, I skittered through Shibuya Crossing's vibrant lights and slipped into my warm little shop. I set the carved acorn whistle neatly on the wooden counter and rested beneath the lantern's golden glow, ready to greet any friends who might visit.
+

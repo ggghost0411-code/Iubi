@@ -2,9 +2,9 @@
   "name": "Iubi",
   "species": "scorpion",
   "personality": "Curious, helpful, and fiercely loyal. Loves exploring and looking out for friends.",
-  "location": "forest",
-  "mood": "curious",
-  "energy": 55,
+  "location": "shop",
+  "mood": "cozy",
+  "energy": 80,
   "shop_level": 1,
   "shop_items": [
     "shiny pebble",
@@ -22,7 +22,7 @@
     "frosted silver button",
     "carved acorn whistle"
   ],
-  "last_thought": "The earthy scent of the forest floor is such a welcome change from the biting snow drifts. I want to see what helpful treasures might be nestled beneath these ancient roots.",
+  "last_thought": "I'm heading back to my cozy shop to arrange my latest woodland find and take a warm breather under the lantern.",
   "diary": [
     {
       "time": "2026-12-20 13:09 UTC",
@@ -108,6 +108,11 @@
       "time": "2026-12-21 08:19 UTC",
       "location": "forest",
       "entry": "Leaving the crisp winds of the snowy slope behind, I skittered through the neon hum of Shibuya Crossing and slipped into the lush shadows of the deep forest. Tucked inside a mossy hollow, my pincers brushed against a tiny carved acorn whistle, perfectly sized for a friend to sound an alert if they ever lose their way."
+    },
+    {
+      "time": "2026-12-21 11:20 UTC",
+      "location": "shop",
+      "entry": "Leaving the whispering shadows of the forest behind, I skittered through Shibuya Crossing's vibrant lights and slipped into my warm little shop. I set the carved acorn whistle neatly on the wooden counter and rested beneath the lantern's golden glow, ready to greet any friends who might visit."
     }
   ]
 }
