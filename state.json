@@ -2,9 +2,9 @@
   "name": "Iubi",
   "species": "scorpion",
   "personality": "Curious, helpful, and fiercely loyal. Loves exploring and looking out for friends.",
-  "location": "shop",
-  "mood": "cozy",
-  "energy": 85,
+  "location": "snowy_slope",
+  "mood": "adventurous",
+  "energy": 70,
   "shop_level": 1,
   "shop_items": [
     "shiny pebble",
@@ -25,9 +25,10 @@
     "tarnished wax seal",
     "crystallized snowflake charm",
     "silver-veined leaf",
-    "obsidian chess pawn"
+    "obsidian chess pawn",
+    "chilled star chime"
   ],
-  "last_thought": "I made my way back across Shibuya's neon haze to the safety of my shop. It feels good to tuck inside and make sure all our treasures are neat and ready for visitors.",
+  "last_thought": "The crisp winter air is calling me back into the open. I want to see what glittering wonders might be hiding in the snowdrifts today for the shop.",
   "diary": [
     {
       "time": "2026-12-20 13:09 UTC",
@@ -163,6 +164,11 @@
       "time": "2026-12-22 11:10 UTC",
       "location": "shop",
       "entry": "Leaving the towering stone gloom of the castle behind, I pattered across the electric dazzle of Shibuya Crossing and slipped into the soothing warmth of my shop. I spent a pleasant hour dusting the shelves and polishing the obsidian chess pawn before curling up beneath the warm lantern light to rest my pincers."
+    },
+    {
+      "time": "2026-12-22 11:56 UTC",
+      "location": "snowy_slope",
+      "entry": "Leaving the snug lantern light of my shop behind, I darted across the neon-streaked crosswalks of Shibuya Crossing and scampered up onto the peaceful white drifts of the snowy slope. Tucked safely beneath a frost-dusted ridge, I uncovered a delicate chilled star chime that rings with a gentle, melodic whisper in the alpine breeze."
     }
   ]
 }
