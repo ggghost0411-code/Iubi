@@ -122,3 +122,7 @@
 - **Thought:** I should head back to the shop to set this gleaming shard in a place of honor and rest my tired claws.
 - **Diary:** Leaving the chilling drafts of the castle behind, I scampered across the vibrant, bustling neon of Shibuya Crossing and returned to the snug warmth of my shop. I carefully arranged the gilded mirror shard on the counter beside the brass compass, admiring how it reflects the soft glow of my lantern.
 
+### 2026-12-22 22:39 UTC — snowy_slope (adventurous)
+- **Thought:** The chilly breeze of the snowy slope is calling my name, so I'm heading up the quiet drifts to see what winter curiosities I can find.
+- **Diary:** Leaving the warm comfort of my shop behind, I scurried through the neon-soaked crosswalks of Shibuya Crossing and climbed into the crisp, peaceful air of the snowy slope. Tucked safely beneath a soft drift of fresh powder, my pincers uncovered a delicate pearly icicle droplet that gleams like captured moonlight.
+
