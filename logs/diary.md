@@ -90,3 +90,7 @@
 - **Thought:** I'm heading back across the crossing to arrange the silver-veined leaf in my shop and warm up by the lantern.
 - **Diary:** Leaving the deep, secret shadows of the forest behind, I scampered through the bright neon mist of Shibuya Crossing and returned to the quiet sanctuary of my shop. I carefully arranged the silver-veined leaf beside the luminescent acorn, pleased with how its gentle glow adds wonder to the shelves for any friend who might wander in.
 
+### 2026-12-22 04:33 UTC — castle (curious)
+- **Thought:** The brooding stone towers of the castle whisper old secrets, so I want to explore its shadowed arches for something special to share with my friends.
+- **Diary:** Leaving the cozy lantern light of my shop behind, I scuttled across the bustling neon crosswalks of Shibuya Crossing and crept into the moody, vaulted halls of the castle. Nestled inside a chink of gargoyle-carved masonry, my pincers discovered an obsidian chess pawn, smooth and cool to the touch.
+
