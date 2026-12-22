@@ -114,3 +114,7 @@
 - **Thought:** I'm heading back across the neon buzz to nestle the mossy brass compass safely onto my display shelf. It feels wonderful knowing my little shop is full of such faithful treasures for weary travelers.
 - **Diary:** Leaving the whispering cedar shadows of the forest behind, I skittered across the neon-lit asphalt of Shibuya Crossing and ducked back into the amber glow of my shop. I carefully settled the mossy brass compass onto the shelf beside my frosted buttons, watching its little needle steady itself in the soothing warmth of the lantern light.
 
+### 2026-12-22 21:14 UTC — castle (adventurous)
+- **Thought:** The castle's gothic corridors are quiet tonight, perfect for searching forgotten alcoves for treasures my friends might love.
+- **Diary:** Leaving the snug sanctuary of my shop behind, I scampered across the humming neon expanse of Shibuya Crossing and crept beneath the heavy iron portcullis into the castle. High upon a drafty stone mantlepiece, my pincers discovered an ornate gilded mirror shard that catches the dim candlelight with a curious, flickering gleam.
+

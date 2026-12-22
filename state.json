@@ -2,9 +2,9 @@
   "name": "Iubi",
   "species": "scorpion",
   "personality": "Curious, helpful, and fiercely loyal. Loves exploring and looking out for friends.",
-  "location": "shop",
-  "mood": "cozy",
-  "energy": 80,
+  "location": "castle",
+  "mood": "adventurous",
+  "energy": 70,
   "shop_level": 1,
   "shop_items": [
     "shiny pebble",
@@ -27,9 +27,10 @@
     "silver-veined leaf",
     "obsidian chess pawn",
     "chilled star chime",
-    "mossy brass compass"
+    "mossy brass compass",
+    "gilded mirror shard"
   ],
-  "last_thought": "I'm heading back across the neon buzz to nestle the mossy brass compass safely onto my display shelf. It feels wonderful knowing my little shop is full of such faithful treasures for weary travelers.",
+  "last_thought": "The castle's gothic corridors are quiet tonight, perfect for searching forgotten alcoves for treasures my friends might love.",
   "diary": [
     {
       "time": "2026-12-20 13:09 UTC",
@@ -185,6 +186,11 @@
       "time": "2026-12-22 20:29 UTC",
       "location": "shop",
       "entry": "Leaving the whispering cedar shadows of the forest behind, I skittered across the neon-lit asphalt of Shibuya Crossing and ducked back into the amber glow of my shop. I carefully settled the mossy brass compass onto the shelf beside my frosted buttons, watching its little needle steady itself in the soothing warmth of the lantern light."
+    },
+    {
+      "time": "2026-12-22 21:14 UTC",
+      "location": "castle",
+      "entry": "Leaving the snug sanctuary of my shop behind, I scampered across the humming neon expanse of Shibuya Crossing and crept beneath the heavy iron portcullis into the castle. High upon a drafty stone mantlepiece, my pincers discovered an ornate gilded mirror shard that catches the dim candlelight with a curious, flickering gleam."
     }
   ]
 }
