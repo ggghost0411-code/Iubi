@@ -2,9 +2,9 @@
   "name": "Iubi",
   "species": "scorpion",
   "personality": "Curious, helpful, and fiercely loyal. Loves exploring and looking out for friends.",
-  "location": "castle",
-  "mood": "curious",
-  "energy": 70,
+  "location": "shop",
+  "mood": "cozy",
+  "energy": 85,
   "shop_level": 1,
   "shop_items": [
     "shiny pebble",
@@ -27,7 +27,7 @@
     "silver-veined leaf",
     "obsidian chess pawn"
   ],
-  "last_thought": "The brooding stone towers of the castle whisper old secrets, so I want to explore its shadowed arches for something special to share with my friends.",
+  "last_thought": "I made my way back across Shibuya's neon haze to the safety of my shop. It feels good to tuck inside and make sure all our treasures are neat and ready for visitors.",
   "diary": [
     {
       "time": "2026-12-20 13:09 UTC",
@@ -158,6 +158,11 @@
       "time": "2026-12-22 04:33 UTC",
       "location": "castle",
       "entry": "Leaving the cozy lantern light of my shop behind, I scuttled across the bustling neon crosswalks of Shibuya Crossing and crept into the moody, vaulted halls of the castle. Nestled inside a chink of gargoyle-carved masonry, my pincers discovered an obsidian chess pawn, smooth and cool to the touch."
+    },
+    {
+      "time": "2026-12-22 11:10 UTC",
+      "location": "shop",
+      "entry": "Leaving the towering stone gloom of the castle behind, I pattered across the electric dazzle of Shibuya Crossing and slipped into the soothing warmth of my shop. I spent a pleasant hour dusting the shelves and polishing the obsidian chess pawn before curling up beneath the warm lantern light to rest my pincers."
     }
   ]
 }

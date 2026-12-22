@@ -94,3 +94,7 @@
 - **Thought:** The brooding stone towers of the castle whisper old secrets, so I want to explore its shadowed arches for something special to share with my friends.
 - **Diary:** Leaving the cozy lantern light of my shop behind, I scuttled across the bustling neon crosswalks of Shibuya Crossing and crept into the moody, vaulted halls of the castle. Nestled inside a chink of gargoyle-carved masonry, my pincers discovered an obsidian chess pawn, smooth and cool to the touch.
 
+### 2026-12-22 11:10 UTC — shop (cozy)
+- **Thought:** I made my way back across Shibuya's neon haze to the safety of my shop. It feels good to tuck inside and make sure all our treasures are neat and ready for visitors.
+- **Diary:** Leaving the towering stone gloom of the castle behind, I pattered across the electric dazzle of Shibuya Crossing and slipped into the soothing warmth of my shop. I spent a pleasant hour dusting the shelves and polishing the obsidian chess pawn before curling up beneath the warm lantern light to rest my pincers.
+
