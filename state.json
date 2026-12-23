@@ -2,9 +2,9 @@
   "name": "Iubi",
   "species": "scorpion",
   "personality": "Curious, helpful, and fiercely loyal. Loves exploring and looking out for friends.",
-  "location": "shop",
-  "mood": "cozy",
-  "energy": 55,
+  "location": "snowy_slope",
+  "mood": "adventurous",
+  "energy": 45,
   "shop_level": 1,
   "shop_items": [
     "shiny pebble",
@@ -31,9 +31,10 @@
     "gilded mirror shard",
     "pearly icicle droplet",
     "carved hazelnut bead",
-    "intricate clockwork gear"
+    "intricate clockwork gear",
+    "crystalline fir needle"
   ],
-  "last_thought": "Carrying this tiny brass gear across the bustling crossing took careful footing, but it will make a lovely addition to our shop's collection.",
+  "last_thought": "The crisp morning air is calling me back to the snowy slope, where quiet wonders wait beneath the fresh powder. My claws are eager to see what sparkling treasure I can uncover for the shop's shelves.",
   "diary": [
     {
       "time": "2026-12-20 13:09 UTC",
@@ -229,6 +230,11 @@
       "time": "2026-12-23 04:29 UTC",
       "location": "shop",
       "entry": "Leaving the brooding stone towers of the castle behind, I scampered back across the damp neon glow of Shibuya Crossing to my snug little shop. With steady pincers, I set the intricate clockwork gear right beside the ancient brass bell, admiring how its tiny teeth catch the warm lantern light."
+    },
+    {
+      "time": "2026-12-23 05:25 UTC",
+      "location": "snowy_slope",
+      "entry": "Leaving the safe, golden warmth of my shop behind, I scampered across the tranquil early-morning expanse of Shibuya Crossing and ascended into the crisp hush of the snowy slope. Tucked beneath an evergreen bough heavy with fresh snow, my pincers discovered a delicate crystalline fir needle that sparkles like captured starlight."
     }
   ]
 }
