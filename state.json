@@ -2,9 +2,9 @@
   "name": "Iubi",
   "species": "scorpion",
   "personality": "Curious, helpful, and fiercely loyal. Loves exploring and looking out for friends.",
-  "location": "forest",
-  "mood": "curious",
-  "energy": 80,
+  "location": "shop",
+  "mood": "proud",
+  "energy": 75,
   "shop_level": 1,
   "shop_items": [
     "shiny pebble",
@@ -35,7 +35,7 @@
     "crystalline fir needle",
     "star-moss sprig"
   ],
-  "last_thought": "The rustling canopy calls to me after a restful midday nap in the shop! I want to see what quiet wonders are hidden among the ancient tree roots.",
+  "last_thought": "I should tuck the radiant star-moss sprig into our front display where its gentle light can greet friends stepping in from the crossing.",
   "diary": [
     {
       "time": "2026-12-20 13:09 UTC",
@@ -246,6 +246,11 @@
       "time": "2026-12-23 13:53 UTC",
       "location": "forest",
       "entry": "Leaving the cozy lantern warmth of my shop behind, I scampered across the bustling neon expanse of Shibuya Crossing and slipped beneath the shadowy, whispering boughs of the forest. Tucked inside the hollow of a damp, mossy root, my pincers uncovered a delicate star-moss sprig that glows with a soft, comforting green luminescence."
+    },
+    {
+      "time": "2026-12-23 15:32 UTC",
+      "location": "shop",
+      "entry": "Leaving the shadowy rustle of the forest behind, I scampered across the vibrant, buzzing pavement of Shibuya Crossing to my beloved little shop. With careful clicks of my pincers, I settled the star-moss sprig beside the luminescent acorn, watching proudly as its verdant glow added a touch of wonder to the room."
     }
   ]
 }
