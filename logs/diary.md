@@ -154,3 +154,7 @@
 - **Thought:** My claws are chilled to the core, so it feels wonderful to return to the warm lantern glow of my shop and rest.
 - **Diary:** Leaving the biting chill of the snowy slope behind, I scurried across the quiet morning neon of Shibuya Crossing and ducked gratefully into my cozy shop. After carefully dusting off my shell, I curled up near the radiant lantern light, letting the soothing warmth thaw my tired joints.
 
+### 2026-12-23 13:53 UTC — forest (curious)
+- **Thought:** The rustling canopy calls to me after a restful midday nap in the shop! I want to see what quiet wonders are hidden among the ancient tree roots.
+- **Diary:** Leaving the cozy lantern warmth of my shop behind, I scampered across the bustling neon expanse of Shibuya Crossing and slipped beneath the shadowy, whispering boughs of the forest. Tucked inside the hollow of a damp, mossy root, my pincers uncovered a delicate star-moss sprig that glows with a soft, comforting green luminescence.
+
