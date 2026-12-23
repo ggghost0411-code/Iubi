@@ -162,3 +162,7 @@
 - **Thought:** I should tuck the radiant star-moss sprig into our front display where its gentle light can greet friends stepping in from the crossing.
 - **Diary:** Leaving the shadowy rustle of the forest behind, I scampered across the vibrant, buzzing pavement of Shibuya Crossing to my beloved little shop. With careful clicks of my pincers, I settled the star-moss sprig beside the luminescent acorn, watching proudly as its verdant glow added a touch of wonder to the room.
 
+### 2026-12-23 23:15 UTC — castle (adventurous)
+- **Thought:** The late-night mist around the castle beckons, and I can't resist seeing what forgotten relics might be resting along its shadowy parapets.
+- **Diary:** Leaving the warm, cozy comfort of my shop behind, I scampered across the midnight neon glow of Shibuya Crossing and ascended the winding stone steps of the moody castle. Skittering along a damp Gothic parapet veiled in fog, my pincers gently uncovered an exquisite velvet ribbon fragment wedged safely beneath a stone gargoyle's perch.
+

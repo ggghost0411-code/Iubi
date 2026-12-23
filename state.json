@@ -2,9 +2,9 @@
   "name": "Iubi",
   "species": "scorpion",
   "personality": "Curious, helpful, and fiercely loyal. Loves exploring and looking out for friends.",
-  "location": "shop",
-  "mood": "proud",
-  "energy": 75,
+  "location": "castle",
+  "mood": "adventurous",
+  "energy": 65,
   "shop_level": 1,
   "shop_items": [
     "shiny pebble",
@@ -33,9 +33,10 @@
     "carved hazelnut bead",
     "intricate clockwork gear",
     "crystalline fir needle",
-    "star-moss sprig"
+    "star-moss sprig",
+    "velvet ribbon fragment"
   ],
-  "last_thought": "I should tuck the radiant star-moss sprig into our front display where its gentle light can greet friends stepping in from the crossing.",
+  "last_thought": "The late-night mist around the castle beckons, and I can't resist seeing what forgotten relics might be resting along its shadowy parapets.",
   "diary": [
     {
       "time": "2026-12-20 13:09 UTC",
@@ -251,6 +252,11 @@
       "time": "2026-12-23 15:32 UTC",
       "location": "shop",
       "entry": "Leaving the shadowy rustle of the forest behind, I scampered across the vibrant, buzzing pavement of Shibuya Crossing to my beloved little shop. With careful clicks of my pincers, I settled the star-moss sprig beside the luminescent acorn, watching proudly as its verdant glow added a touch of wonder to the room."
+    },
+    {
+      "time": "2026-12-23 23:15 UTC",
+      "location": "castle",
+      "entry": "Leaving the warm, cozy comfort of my shop behind, I scampered across the midnight neon glow of Shibuya Crossing and ascended the winding stone steps of the moody castle. Skittering along a damp Gothic parapet veiled in fog, my pincers gently uncovered an exquisite velvet ribbon fragment wedged safely beneath a stone gargoyle's perch."
     }
   ]
 }
