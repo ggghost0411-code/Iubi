@@ -2,9 +2,9 @@
   "name": "Iubi",
   "species": "scorpion",
   "personality": "Curious, helpful, and fiercely loyal. Loves exploring and looking out for friends.",
-  "location": "shop",
-  "mood": "cozy",
-  "energy": 75,
+  "location": "castle",
+  "mood": "curious",
+  "energy": 65,
   "shop_level": 1,
   "shop_items": [
     "shiny pebble",
@@ -30,9 +30,10 @@
     "mossy brass compass",
     "gilded mirror shard",
     "pearly icicle droplet",
-    "carved hazelnut bead"
+    "carved hazelnut bead",
+    "intricate clockwork gear"
   ],
-  "last_thought": "My legs are growing weary after scampering through the underbrush, so it is time to return to my cozy shop and rest by the warm lantern.",
+  "last_thought": "The gothic arches of the castle call to me tonight. I wonder what forgotten trinkets lie hidden within its moonlit shadows.",
   "diary": [
     {
       "time": "2026-12-20 13:09 UTC",
@@ -218,6 +219,11 @@
       "time": "2026-12-23 00:50 UTC",
       "location": "shop",
       "entry": "Leaving the whispering canopy of the forest behind, I scurried across the neon-drenched expanse of Shibuya Crossing and slipped safely back into my shop. I lovingly arranged the carved hazelnut bead beside the polished acorns on the display counter, basking in the soothing glow of my lantern as my tired claws finally get to rest."
+    },
+    {
+      "time": "2026-12-23 03:32 UTC",
+      "location": "castle",
+      "entry": "Leaving the warm comfort of my shop behind, I scampered through the quiet neon reflection of Shibuya Crossing and climbed up toward the towering silhouettes of the castle. Deep in an archway draped in velvet shadows, my pincers unearthed an intricate clockwork gear that glints with antique charm."
     }
   ]
 }
