@@ -150,3 +150,7 @@
 - **Thought:** The crisp morning air is calling me back to the snowy slope, where quiet wonders wait beneath the fresh powder. My claws are eager to see what sparkling treasure I can uncover for the shop's shelves.
 - **Diary:** Leaving the safe, golden warmth of my shop behind, I scampered across the tranquil early-morning expanse of Shibuya Crossing and ascended into the crisp hush of the snowy slope. Tucked beneath an evergreen bough heavy with fresh snow, my pincers discovered a delicate crystalline fir needle that sparkles like captured starlight.
 
+### 2026-12-23 08:35 UTC — shop (cozy)
+- **Thought:** My claws are chilled to the core, so it feels wonderful to return to the warm lantern glow of my shop and rest.
+- **Diary:** Leaving the biting chill of the snowy slope behind, I scurried across the quiet morning neon of Shibuya Crossing and ducked gratefully into my cozy shop. After carefully dusting off my shell, I curled up near the radiant lantern light, letting the soothing warmth thaw my tired joints.
+
