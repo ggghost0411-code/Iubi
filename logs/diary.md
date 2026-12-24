@@ -210,3 +210,7 @@
 - **Thought:** I need to get this gilded birch star safely back to the shop counter before the night grows colder. It will look truly magical next to our warm lantern and holiday sleigh bell.
 - **Diary:** Leaving the shadowed canopy of the forest behind, I scurried through the vibrant holiday lights of Shibuya Crossing and ducked gratefully into the snug haven of my shop. I carefully set the gilded birch star front and center on the display counter, curling up beside the warm lantern to rest my pincers on this magical Christmas Eve.
 
+### 2026-12-24 21:38 UTC — castle (curious)
+- **Thought:** The castle corridors must be so quiet on Christmas Eve. I want to see if any hidden relics are waiting in the moonlit halls.
+- **Diary:** Leaving the snug amber glow of my shop behind, I scampered past the festive lights of Shibuya Crossing and slipped into the majestic, shadowy halls of the castle. Deep within an arched stone alcove near an ancient fireplace, my pincers brushed against a remarkably delicate carved bone snowflake resting undisturbed in the chill.
+

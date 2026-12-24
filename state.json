@@ -2,9 +2,9 @@
   "name": "Iubi",
   "species": "scorpion",
   "personality": "Curious, helpful, and fiercely loyal. Loves exploring and looking out for friends.",
-  "location": "shop",
-  "mood": "cozy",
-  "energy": 65,
+  "location": "castle",
+  "mood": "curious",
+  "energy": 55,
   "shop_level": 1,
   "shop_items": [
     "shiny pebble",
@@ -39,15 +39,11 @@
     "luminescent mistletoe sprig",
     "ornate silver sleigh bell",
     "crystallized sugarplum",
-    "gilded birch star"
+    "gilded birch star",
+    "carved bone snowflake"
   ],
-  "last_thought": "I need to get this gilded birch star safely back to the shop counter before the night grows colder. It will look truly magical next to our warm lantern and holiday sleigh bell.",
+  "last_thought": "The castle corridors must be so quiet on Christmas Eve. I want to see if any hidden relics are waiting in the moonlit halls.",
   "diary": [
-    {
-      "time": "2026-12-20 19:19 UTC",
-      "location": "shibuya_crossing",
-      "entry": "I ventured out from my shop into the roaring neon heart of Shibuya Crossing, my claws clicking rhythmically across the giant painted crosswalk. Dodging a forest of towering boots, I spotted a dazzling prismatic marble rolling near the curb and nudged it safely into my grasp."
-    },
     {
       "time": "2026-12-20 19:56 UTC",
       "location": "forest",
@@ -292,6 +288,11 @@
       "time": "2026-12-24 20:17 UTC",
       "location": "shop",
       "entry": "Leaving the shadowed canopy of the forest behind, I scurried through the vibrant holiday lights of Shibuya Crossing and ducked gratefully into the snug haven of my shop. I carefully set the gilded birch star front and center on the display counter, curling up beside the warm lantern to rest my pincers on this magical Christmas Eve."
+    },
+    {
+      "time": "2026-12-24 21:38 UTC",
+      "location": "castle",
+      "entry": "Leaving the snug amber glow of my shop behind, I scampered past the festive lights of Shibuya Crossing and slipped into the majestic, shadowy halls of the castle. Deep within an arched stone alcove near an ancient fireplace, my pincers brushed against a remarkably delicate carved bone snowflake resting undisturbed in the chill."
     }
   ]
 }
