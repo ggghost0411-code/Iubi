@@ -2,9 +2,9 @@
   "name": "Iubi",
   "species": "scorpion",
   "personality": "Curious, helpful, and fiercely loyal. Loves exploring and looking out for friends.",
-  "location": "snowy_slope",
-  "mood": "curious",
-  "energy": 68,
+  "location": "shop",
+  "mood": "cozy",
+  "energy": 62,
   "shop_level": 1,
   "shop_items": [
     "shiny pebble",
@@ -40,13 +40,8 @@
     "ornate silver sleigh bell",
     "crystallized sugarplum"
   ],
-  "last_thought": "With Christmas Eve twilight settling softly over the city, the powdery drifts of the snowy slope look positively magical. I want to see what festive wonders might be tucked beneath the silent pine boughs!",
+  "last_thought": "I should carry my sweet crystallized sugarplum safely back across Shibuya Crossing to the shop. It will look delightful right beside the luminescent mistletoe on Christmas Eve!",
   "diary": [
-    {
-      "time": "2026-12-20 14:24 UTC",
-      "location": "snowy_slope",
-      "entry": "Leaving the shop's warm glow behind, I scuttled over the bustling crossing and up into the powdery drifts of the snowy slope. As my claws crunched through the fresh frost, I spotted a glimmering frost crystal nestled by a snowbank and tucked it securely into my pouch."
-    },
     {
       "time": "2026-12-20 17:39 UTC",
       "location": "castle",
@@ -291,6 +286,11 @@
       "time": "2026-12-24 17:59 UTC",
       "location": "snowy_slope",
       "entry": "Leaving the snug amber glow of my shop behind, I scuttled briskly across the bustling neon expanse of Shibuya Crossing toward the quiet hush of the snowy slope. Guided by starlight and the crisp winter breeze, my pincers unearthed a sweet, sparkling crystallized sugarplum safely nestled beneath a frosted snowdrift."
+    },
+    {
+      "time": "2026-12-24 18:47 UTC",
+      "location": "shop",
+      "entry": "Leaving the crisp chill of the snowy slope behind, I scampered swiftly across the dazzling holiday glow of Shibuya Crossing back into the warm comfort of my shop. Carefully setting down the crystallized sugarplum upon the counter beside my glowing mistletoe, I settled in contentedly to admire how festive our little haven looks tonight."
     }
   ]
 }
