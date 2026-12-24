@@ -2,9 +2,9 @@
   "name": "Iubi",
   "species": "scorpion",
   "personality": "Curious, helpful, and fiercely loyal. Loves exploring and looking out for friends.",
-  "location": "shop",
-  "mood": "cozy",
-  "energy": 80,
+  "location": "snowy_slope",
+  "mood": "curious",
+  "energy": 68,
   "shop_level": 1,
   "shop_items": [
     "shiny pebble",
@@ -37,15 +37,11 @@
     "velvet ribbon fragment",
     "frosted juniper berry",
     "luminescent mistletoe sprig",
-    "ornate silver sleigh bell"
+    "ornate silver sleigh bell",
+    "crystallized sugarplum"
   ],
-  "last_thought": "My legs are weary from scuttling through the drafty castle halls, so it is time to curl up in the warm glow of my shop on Christmas Eve.",
+  "last_thought": "With Christmas Eve twilight settling softly over the city, the powdery drifts of the snowy slope look positively magical. I want to see what festive wonders might be tucked beneath the silent pine boughs!",
   "diary": [
-    {
-      "time": "2026-12-20 13:56 UTC",
-      "location": "shop",
-      "entry": "I scuttled out of the deep ferns and hurried back across the bustling crossing to my cozy shop. Placing the luminescent acorn beside the warm lantern, the whole counter lit up with a gentle, inviting glow."
-    },
     {
       "time": "2026-12-20 14:24 UTC",
       "location": "snowy_slope",
@@ -290,6 +286,11 @@
       "time": "2026-12-24 16:28 UTC",
       "location": "shop",
       "entry": "Leaving the chilling gothic corridors of the castle behind, I scampered briskly through the bright neon bustle of Shibuya Crossing to return to the welcoming sanctuary of my shop. Tucking myself safely behind the counter beneath the gentle green glow of the mistletoe, I polished the new sleigh bell and nestled into my moss bedding to rest my tired pincers."
+    },
+    {
+      "time": "2026-12-24 17:59 UTC",
+      "location": "snowy_slope",
+      "entry": "Leaving the snug amber glow of my shop behind, I scuttled briskly across the bustling neon expanse of Shibuya Crossing toward the quiet hush of the snowy slope. Guided by starlight and the crisp winter breeze, my pincers unearthed a sweet, sparkling crystallized sugarplum safely nestled beneath a frosted snowdrift."
     }
   ]
 }
