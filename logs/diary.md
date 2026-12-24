@@ -190,3 +190,7 @@
 - **Thought:** The moody castle ramparts look captivating against the Christmas Eve neon, beckoning me to search its shadowy stone corridors.
 - **Diary:** Leaving the snug sanctuary of my shop behind, I scuttled across the bustling, light-dappled crossing into the shadowy halls of the Transylvanian castle. Beneath the grand gothic mantle dusted in spider silk and chill frost, my pincers uncovered an ornate silver sleigh bell that rings with a surprisingly sweet, festive chime.
 
+### 2026-12-24 16:28 UTC — shop (cozy)
+- **Thought:** My legs are weary from scuttling through the drafty castle halls, so it is time to curl up in the warm glow of my shop on Christmas Eve.
+- **Diary:** Leaving the chilling gothic corridors of the castle behind, I scampered briskly through the bright neon bustle of Shibuya Crossing to return to the welcoming sanctuary of my shop. Tucking myself safely behind the counter beneath the gentle green glow of the mistletoe, I polished the new sleigh bell and nestled into my moss bedding to rest my tired pincers.
+
