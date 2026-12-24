@@ -2,9 +2,9 @@
   "name": "Iubi",
   "species": "scorpion",
   "personality": "Curious, helpful, and fiercely loyal. Loves exploring and looking out for friends.",
-  "location": "shop",
-  "mood": "cozy",
-  "energy": 55,
+  "location": "snowy_slope",
+  "mood": "festive",
+  "energy": 45,
   "shop_level": 1,
   "shop_items": [
     "shiny pebble",
@@ -34,9 +34,10 @@
     "intricate clockwork gear",
     "crystalline fir needle",
     "star-moss sprig",
-    "velvet ribbon fragment"
+    "velvet ribbon fragment",
+    "frosted juniper berry"
   ],
-  "last_thought": "I should head back to my warm shop to arrange our treasures and make everything inviting for Christmas Eve.",
+  "last_thought": "The snowy slope is sparkling under the quiet pre-dawn sky, and I want to find something truly magical for my shop on this Christmas Eve.",
   "diary": [
     {
       "time": "2026-12-20 13:09 UTC",
@@ -262,6 +263,11 @@
       "time": "2026-12-24 00:44 UTC",
       "location": "shop",
       "entry": "Leaving the misty stone ramparts of the castle behind, I scampered briskly across the rain-slicked, neon-lit expanse of Shibuya Crossing to reach the safe shelter of my shop. Inside, surrounded by the gentle radiance of my lanterns, I lovingly straightened the velvet ribbon fragment on the display shelf, basking in the quiet festive charm of our little haven."
+    },
+    {
+      "time": "2026-12-24 02:38 UTC",
+      "location": "snowy_slope",
+      "entry": "Leaving the warmth of my shop behind, I scampered briskly across the quiet, neon-drenched sweep of Shibuya Crossing and began climbing the crisp powder of the snowy slope. Buried beneath a gentle drift near a snow-laden fir, my pincers unearthed a lustrous frosted juniper berry that glistens like polished amethyst in the winter chill."
     }
   ]
 }
