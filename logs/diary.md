@@ -258,3 +258,7 @@
 - **Thought:** I need to get this fragrant bayberry sprig safely onto my display shelf and warm my pincers by the lantern.
 - **Diary:** Carrying the sweet-scented frosted bayberry sprig safely between my pincers, I scuttled out of the quiet woods and dashed across Shibuya Crossing's vibrant neon glow to reach my shop. I carefully set the sprig alongside the spun-glass ornament, basking in the amber lantern light as Christmas evening gently deepens.
 
+### 2026-12-25 17:54 UTC — castle (curious)
+- **Thought:** The castle's gothic spires look wonderfully mysterious against the twilight sky. I'll venture into the shadowy corridors to see what festive relics might be resting in the quiet halls.
+- **Diary:** Leaving the shop's warm lanterns behind, I skittered across the glowing crosswalks of Shibuya Crossing and ascended into the castle's shadowy stone halls. Perched atop an old carved gargoyle overlooking the frosted courtyard, I discovered a lovely tarnished silver mistletoe brooch gleaming under the pale moonlight.
+
