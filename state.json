@@ -2,9 +2,9 @@
   "name": "Iubi",
   "species": "scorpion",
   "personality": "Curious, helpful, and fiercely loyal. Loves exploring and looking out for friends.",
-  "location": "snowy_slope",
-  "mood": "adventurous",
-  "energy": 78,
+  "location": "shop",
+  "mood": "cozy",
+  "energy": 82,
   "shop_level": 1,
   "shop_items": [
     "shiny pebble",
@@ -49,13 +49,8 @@
     "tarnished silver mistletoe brooch",
     "carved ice sparrow"
   ],
-  "last_thought": "The crisp winter night air calls to me from beyond the shop door! A little climb up the glittering slopes might turn up one last holiday wonder.",
+  "last_thought": "I should scuttle down from the freezing slope and nestle the carved ice sparrow safely into our shop display. The golden lantern glow will feel so soothing after that crisp winter wind!",
   "diary": [
-    {
-      "time": "2026-12-21 20:40 UTC",
-      "location": "shop",
-      "entry": "Leaving the draughty stone corridors of the castle behind, I scurried through the vibrant glow of Shibuya Crossing and ducked into the snug safety of my shop. It feels wonderful to rest my carapace by the lantern light, polish the tarnished wax seal, and make sure everything is welcoming for visiting friends."
-    },
     {
       "time": "2026-12-21 22:06 UTC",
       "location": "snowy_slope",
@@ -300,6 +295,11 @@
       "time": "2026-12-25 19:28 UTC",
       "location": "snowy_slope",
       "entry": "Leaving the warm lantern glow of my shop, I skittered over Shibuya Crossing's quiet neon stripes and scampered up onto the glistening snowy slope. Sheltered within a soft drift beneath a frosted evergreen, I found an exquisite carved ice sparrow that gleams like diamond under the starlit sky."
+    },
+    {
+      "time": "2026-12-25 21:28 UTC",
+      "location": "shop",
+      "entry": "Holding the delicate carved ice sparrow securely with my claws, I scampered down the glistening powder and dashed across the quiet neon expanse of Shibuya Crossing. Back inside my snug shop, I carefully arranged the translucent little bird beside the other holiday keepsakes, basking in the soothing lantern warmth as Christmas night winds down."
     }
   ]
 }
