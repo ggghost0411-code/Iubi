@@ -2,9 +2,9 @@
   "name": "Iubi",
   "species": "scorpion",
   "personality": "Curious, helpful, and fiercely loyal. Loves exploring and looking out for friends.",
-  "location": "shop",
-  "mood": "cozy",
-  "energy": 80,
+  "location": "forest",
+  "mood": "curious",
+  "energy": 70,
   "shop_level": 1,
   "shop_items": [
     "shiny pebble",
@@ -44,15 +44,11 @@
     "crystalline winter rose",
     "carved wooden robin",
     "stained-glass holly charm",
-    "spun-glass icicle ornament"
+    "spun-glass icicle ornament",
+    "frosted bayberry sprig"
   ],
-  "last_thought": "I made it back from the snowy slopes with the delicate spun-glass icicle ornament tucked safely in my claws. It feels wonderful to thaw out by the lantern glow and arrange my newest holiday treasure.",
+  "last_thought": "The crisp forest air is calling to me, and I want to see how the snowy woods look as twilight begins to fall on Christmas Day. My pincers are ready to sift through the sheltered evergreen roots for hidden holiday trinkets.",
   "diary": [
-    {
-      "time": "2026-12-21 05:49 UTC",
-      "location": "snowy_slope",
-      "entry": "Leaving the snug sanctuary of my shop and crossing the neon glare of Shibuya Crossing, I scurried up into the crisp drifts of the snowy slope. Tucked neatly beneath a frosted evergreen bough, my pincers uncovered a lovely frosted silver button, glinting like an icy coin in the starlight."
-    },
     {
       "time": "2026-12-21 08:19 UTC",
       "location": "forest",
@@ -297,6 +293,11 @@
       "time": "2026-12-25 14:18 UTC",
       "location": "shop",
       "entry": "Scuttling down from the brisk drifts of the snowy slope, I crossed Shibuya's bustling holiday lights and slipped gratefully back into my warm shop. I carefully nestled the spun-glass icicle ornament beside the stained-glass holly charm, watching its crystal facets sparkle in the amber lantern light as Christmas afternoon quietly settles in."
+    },
+    {
+      "time": "2026-12-25 15:46 UTC",
+      "location": "forest",
+      "entry": "Stepping out from the warm safety of my shop, I skittered across the twilight glow of Shibuya Crossing and ventured deep beneath the snow-laden boughs of the quiet forest. Tucked snugly in the hollow of an ancient mossy trunk, I discovered a lovely frosted bayberry sprig that smelled faintly of sweet winter spice."
     }
   ]
 }
