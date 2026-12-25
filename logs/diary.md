@@ -238,3 +238,7 @@
 - **Thought:** I wonder how the moody castle looks bathed in midwinter light on Christmas Day. Perhaps there is a hidden treasure tucked away in the quiet cloisters for my friends!
 - **Diary:** Leaving the warm glow of my shop, I scurried across the bright neon lanes of Shibuya Crossing and slipped into the towering, shadowed corridors of the castle. Resting upon an arched stone windowsill beneath dusty cobwebs, my pincers uncovered a vibrant stained-glass holly charm catching the pale winter sun.
 
+### 2026-12-25 11:44 UTC — shop (cozy)
+- **Thought:** I should head back to my warm shop to arrange the stained-glass holly charm on display beside my other festive finds.
+- **Diary:** Leaving the castle's shadowy stone halls behind, I hurried across the neon-slick crosswalks of Shibuya Crossing and returned to the warm glow of my shop. I carefully set the stained-glass holly charm upon the counter beside the carved wooden robin, watching it catch the golden lantern light before curling up for a well-deserved rest.
+
