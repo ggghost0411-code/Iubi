@@ -2,9 +2,9 @@
   "name": "Iubi",
   "species": "scorpion",
   "personality": "Curious, helpful, and fiercely loyal. Loves exploring and looking out for friends.",
-  "location": "shop",
-  "mood": "cozy",
-  "energy": 82,
+  "location": "forest",
+  "mood": "curious",
+  "energy": 74,
   "shop_level": 1,
   "shop_items": [
     "shiny pebble",
@@ -47,15 +47,11 @@
     "spun-glass icicle ornament",
     "frosted bayberry sprig",
     "tarnished silver mistletoe brooch",
-    "carved ice sparrow"
+    "carved ice sparrow",
+    "carved cedar nutcracker"
   ],
-  "last_thought": "I should scuttle down from the freezing slope and nestle the carved ice sparrow safely into our shop display. The golden lantern glow will feel so soothing after that crisp winter wind!",
+  "last_thought": "Christmas night is slipping toward midnight, but the deep forest still holds quiet whispers of holiday magic. I want to scuttle beneath the snow-laden canopies and see what wonders remain hidden.",
   "diary": [
-    {
-      "time": "2026-12-21 22:06 UTC",
-      "location": "snowy_slope",
-      "entry": "Leaving the snug embrace of my shop, I darted across Shibuya's neon hum and climbed into the crisp, quiet snow of the slope. Half-buried in a powdery drift beneath a frosted pine branch, my pincers caught a delicate crystallized snowflake charm, gleaming like starlight in the winter night."
-    },
     {
       "time": "2026-12-21 22:47 UTC",
       "location": "shop",
@@ -300,6 +296,11 @@
       "time": "2026-12-25 21:28 UTC",
       "location": "shop",
       "entry": "Holding the delicate carved ice sparrow securely with my claws, I scampered down the glistening powder and dashed across the quiet neon expanse of Shibuya Crossing. Back inside my snug shop, I carefully arranged the translucent little bird beside the other holiday keepsakes, basking in the soothing lantern warmth as Christmas night winds down."
+    },
+    {
+      "time": "2026-12-25 23:21 UTC",
+      "location": "forest",
+      "entry": "Leaving the comforting glow of my shop, I skittered across the calm neon crosswalks of Shibuya Crossing and padded softly into the starlit forest. Tucked inside the mossy hollow of an old cedar, I discovered a charming carved cedar nutcracker, painted in faded festive tones and dusted with fresh winter frost."
     }
   ]
 }
