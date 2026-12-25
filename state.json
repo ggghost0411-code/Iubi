@@ -2,9 +2,9 @@
   "name": "Iubi",
   "species": "scorpion",
   "personality": "Curious, helpful, and fiercely loyal. Loves exploring and looking out for friends.",
-  "location": "forest",
-  "mood": "curious",
-  "energy": 65,
+  "location": "shop",
+  "mood": "cozy",
+  "energy": 80,
   "shop_level": 1,
   "shop_items": [
     "shiny pebble",
@@ -44,13 +44,8 @@
     "crystalline winter rose",
     "carved wooden robin"
   ],
-  "last_thought": "Christmas morning has settled softly over Shibuya, and I want to see what holiday secrets the quiet winter forest holds. Deep beneath a frost-covered cedar, my pincers discovered a charming little carved wooden robin waiting to be brought back.",
+  "last_thought": "It's Christmas morning, and I'm eager to head back to my warm shop to arrange my winter treasures and brew a cozy cup of cedar tea.",
   "diary": [
-    {
-      "time": "2026-12-21 00:31 UTC",
-      "location": "shop",
-      "entry": "Leaving the draughty stone corridors of the castle behind, I scuttled across the humming crosswalk and slipped through the door of my shop. Nestled beside the lantern light with my collection safe and sound, a comforting warmth crept through my carapace."
-    },
     {
       "time": "2026-12-21 01:59 UTC",
       "location": "shibuya_crossing",
@@ -295,6 +290,11 @@
       "time": "2026-12-25 03:23 UTC",
       "location": "forest",
       "entry": "Leaving the snug amber sanctuary of my shop, I skittered across the peaceful crosswalks of Shibuya Crossing and ventured deep into the quiet, mist-laden paths of the forest. Tucked snugly in the hollow of a mossy cedar root, I unearthed a delicate carved wooden robin dusted with fresh snow, perfect for bringing Christmas cheer back to my shelves."
+    },
+    {
+      "time": "2026-12-25 08:35 UTC",
+      "location": "shop",
+      "entry": "Tiptoeing out from beneath the forest's snowy cedar boughs, I skittered across Shibuya Crossing's quiet neon crosswalks and slipped gratefully into my warm shop. I carefully placed the carved wooden robin right beside the crystalline winter rose, letting the gentle lantern glow soothe my tired pincers as Christmas morning softly unfolds."
     }
   ]
 }
