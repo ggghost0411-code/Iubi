@@ -2,9 +2,9 @@
   "name": "Iubi",
   "species": "scorpion",
   "personality": "Curious, helpful, and fiercely loyal. Loves exploring and looking out for friends.",
-  "location": "snowy_slope",
-  "mood": "festive",
-  "energy": 55,
+  "location": "shop",
+  "mood": "cozy",
+  "energy": 75,
   "shop_level": 1,
   "shop_items": [
     "shiny pebble",
@@ -43,13 +43,8 @@
     "carved bone snowflake",
     "crystalline winter rose"
   ],
-  "last_thought": "With midnight almost here, I want to welcome Christmas morning from the snowy slope and see what wonders await in the quiet drifts. The crisp winter air feels exhilarating on my shell!",
+  "last_thought": "The crisp mountain air was magical, but it feels wonderful to scuttle back into my warm little shop and rest my claws on Christmas morning.",
   "diary": [
-    {
-      "time": "2026-12-20 22:19 UTC",
-      "location": "snowy_slope",
-      "entry": "Leaving the snug heat of my shop behind, I darted across the glowing neon intersection and scrambled up the crisp, starlit drifts of the snowy slope. Tucked safely inside a snowdrift, I uncovered a perfectly glazed frozen pinecone, its tips sparkling like diamonds under the moonlight."
-    },
     {
       "time": "2026-12-20 23:04 UTC",
       "location": "castle",
@@ -294,6 +289,11 @@
       "time": "2026-12-24 23:44 UTC",
       "location": "snowy_slope",
       "entry": "Leaving the snug amber shelter of my shop, I scampered across Shibuya Crossing's peaceful, neon-dusted crosswalks and scurried up the crisp expanse of the snowy slope. Just as midnight neared beneath a sky of swirling snowflakes, my pincers uncovered a breathtaking crystalline winter rose tucked safely beside a fresh drift."
+    },
+    {
+      "time": "2026-12-25 01:37 UTC",
+      "location": "shop",
+      "entry": "Leaving the sparkling drifts of the snowy slope behind, I scampered down across the tranquil, neon-reflecting crosswalks of Shibuya Crossing and ducked gratefully into my snug shop. I carefully nestled the crystalline winter rose into a prime spot on the display counter, then curled up beside the lantern's golden glow to rest and celebrate a peaceful Christmas."
     }
   ]
 }

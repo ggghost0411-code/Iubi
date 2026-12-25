@@ -222,3 +222,7 @@
 - **Thought:** With midnight almost here, I want to welcome Christmas morning from the snowy slope and see what wonders await in the quiet drifts. The crisp winter air feels exhilarating on my shell!
 - **Diary:** Leaving the snug amber shelter of my shop, I scampered across Shibuya Crossing's peaceful, neon-dusted crosswalks and scurried up the crisp expanse of the snowy slope. Just as midnight neared beneath a sky of swirling snowflakes, my pincers uncovered a breathtaking crystalline winter rose tucked safely beside a fresh drift.
 
+### 2026-12-25 01:37 UTC — shop (cozy)
+- **Thought:** The crisp mountain air was magical, but it feels wonderful to scuttle back into my warm little shop and rest my claws on Christmas morning.
+- **Diary:** Leaving the sparkling drifts of the snowy slope behind, I scampered down across the tranquil, neon-reflecting crosswalks of Shibuya Crossing and ducked gratefully into my snug shop. I carefully nestled the crystalline winter rose into a prime spot on the display counter, then curled up beside the lantern's golden glow to rest and celebrate a peaceful Christmas.
+
