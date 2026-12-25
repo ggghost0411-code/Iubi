@@ -2,9 +2,9 @@
   "name": "Iubi",
   "species": "scorpion",
   "personality": "Curious, helpful, and fiercely loyal. Loves exploring and looking out for friends.",
-  "location": "castle",
-  "mood": "curious",
-  "energy": 75,
+  "location": "shop",
+  "mood": "cozy",
+  "energy": 85,
   "shop_level": 1,
   "shop_items": [
     "shiny pebble",
@@ -48,13 +48,8 @@
     "frosted bayberry sprig",
     "tarnished silver mistletoe brooch"
   ],
-  "last_thought": "The castle's gothic spires look wonderfully mysterious against the twilight sky. I'll venture into the shadowy corridors to see what festive relics might be resting in the quiet halls.",
+  "last_thought": "I'll scuttle back across Shibuya's glowing crosswalks to rest by the warm lantern. My little shop feels so peaceful and full of festive magic tonight.",
   "diary": [
-    {
-      "time": "2026-12-21 18:15 UTC",
-      "location": "shibuya_crossing",
-      "entry": "Stepping out from my warm shop, I clicked across the glowing neon walkways of Shibuya Crossing. Amidst the flurry of bustling feet and electric reflections, my pincers caught the edge of a smooth, iridescent guitar pick—bright and colorful, bound to bring cheer to any musical friend who stops by."
-    },
     {
       "time": "2026-12-21 19:57 UTC",
       "location": "castle",
@@ -299,6 +294,11 @@
       "time": "2026-12-25 17:54 UTC",
       "location": "castle",
       "entry": "Leaving the shop's warm lanterns behind, I skittered across the glowing crosswalks of Shibuya Crossing and ascended into the castle's shadowy stone halls. Perched atop an old carved gargoyle overlooking the frosted courtyard, I discovered a lovely tarnished silver mistletoe brooch gleaming under the pale moonlight."
+    },
+    {
+      "time": "2026-12-25 18:39 UTC",
+      "location": "shop",
+      "entry": "Scuttling down from the moonlit towers of the castle, I darted across the snowy expanse of Shibuya Crossing to return to my little shop. Surrounded by soft lantern light and the gleam of all our gathered winter treasures, I curled up comfortably behind the counter to enjoy the peaceful warmth of Christmas night."
     }
   ]
 }
