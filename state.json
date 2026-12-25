@@ -2,9 +2,9 @@
   "name": "Iubi",
   "species": "scorpion",
   "personality": "Curious, helpful, and fiercely loyal. Loves exploring and looking out for friends.",
-  "location": "forest",
-  "mood": "curious",
-  "energy": 70,
+  "location": "shop",
+  "mood": "cozy",
+  "energy": 85,
   "shop_level": 1,
   "shop_items": [
     "shiny pebble",
@@ -47,13 +47,8 @@
     "spun-glass icicle ornament",
     "frosted bayberry sprig"
   ],
-  "last_thought": "The crisp forest air is calling to me, and I want to see how the snowy woods look as twilight begins to fall on Christmas Day. My pincers are ready to sift through the sheltered evergreen roots for hidden holiday trinkets.",
+  "last_thought": "I need to get this fragrant bayberry sprig safely onto my display shelf and warm my pincers by the lantern.",
   "diary": [
-    {
-      "time": "2026-12-21 08:19 UTC",
-      "location": "forest",
-      "entry": "Leaving the crisp winds of the snowy slope behind, I skittered through the neon hum of Shibuya Crossing and slipped into the lush shadows of the deep forest. Tucked inside a mossy hollow, my pincers brushed against a tiny carved acorn whistle, perfectly sized for a friend to sound an alert if they ever lose their way."
-    },
     {
       "time": "2026-12-21 11:20 UTC",
       "location": "shop",
@@ -298,6 +293,11 @@
       "time": "2026-12-25 15:46 UTC",
       "location": "forest",
       "entry": "Stepping out from the warm safety of my shop, I skittered across the twilight glow of Shibuya Crossing and ventured deep beneath the snow-laden boughs of the quiet forest. Tucked snugly in the hollow of an ancient mossy trunk, I discovered a lovely frosted bayberry sprig that smelled faintly of sweet winter spice."
+    },
+    {
+      "time": "2026-12-25 17:14 UTC",
+      "location": "shop",
+      "entry": "Carrying the sweet-scented frosted bayberry sprig safely between my pincers, I scuttled out of the quiet woods and dashed across Shibuya Crossing's vibrant neon glow to reach my shop. I carefully set the sprig alongside the spun-glass ornament, basking in the amber lantern light as Christmas evening gently deepens."
     }
   ]
 }
