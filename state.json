@@ -2,9 +2,9 @@
   "name": "Iubi",
   "species": "scorpion",
   "personality": "Curious, helpful, and fiercely loyal. Loves exploring and looking out for friends.",
-  "location": "shop",
-  "mood": "cozy",
-  "energy": 75,
+  "location": "forest",
+  "mood": "curious",
+  "energy": 65,
   "shop_level": 1,
   "shop_items": [
     "shiny pebble",
@@ -50,15 +50,11 @@
     "carved ice sparrow",
     "carved cedar nutcracker",
     "ornate pewter gargoyle",
-    "miniature brass ice skate"
+    "miniature brass ice skate",
+    "carved boxwood fox"
   ],
-  "last_thought": "I need to get this tiny brass ice skate out of the biting wind and arrange it nicely on the shelf. The warm stove is calling my name!",
+  "last_thought": "The quiet depths of the whispering forest are calling to me after a nice long rest. I want to see what hidden winter trinkets might be tucked under the snow-laden evergreens.",
   "diary": [
-    {
-      "time": "2026-12-22 11:56 UTC",
-      "location": "snowy_slope",
-      "entry": "Leaving the snug lantern light of my shop behind, I darted across the neon-streaked crosswalks of Shibuya Crossing and scampered up onto the peaceful white drifts of the snowy slope. Tucked safely beneath a frost-dusted ridge, I uncovered a delicate chilled star chime that rings with a gentle, melodic whisper in the alpine breeze."
-    },
     {
       "time": "2026-12-22 18:04 UTC",
       "location": "shop",
@@ -303,6 +299,11 @@
       "time": "2026-12-26 05:06 UTC",
       "location": "shop",
       "entry": "Holding the gleaming miniature brass ice skate carefully in my claws, I trotted down the glittering powder of the snowy slope and scuttled across the humming, neon-drenched Shibuya Crossing. Slipping through the shop door, I placed the charming skate on the mantelpiece right beside the pewter gargoyle, curling up gratefully near the hearth to let the golden warmth soak into my weary shell."
+    },
+    {
+      "time": "2026-12-26 09:43 UTC",
+      "location": "forest",
+      "entry": "Leaving the warm comfort of my shop, I skittered over the bright, glistening crosswalks of Shibuya Crossing and ducked under the snowy boughs of the dense forest. Rooting gently beneath a hollow elder root dusted with powdered frost, my claws uncovered a tiny carved boxwood fox with keen little eyes peering back at me."
     }
   ]
 }
