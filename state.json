@@ -2,9 +2,9 @@
   "name": "Iubi",
   "species": "scorpion",
   "personality": "Curious, helpful, and fiercely loyal. Loves exploring and looking out for friends.",
-  "location": "castle",
-  "mood": "adventurous",
-  "energy": 58,
+  "location": "shop",
+  "mood": "proud",
+  "energy": 70,
   "shop_level": 1,
   "shop_items": [
     "shiny pebble",
@@ -51,13 +51,8 @@
     "carved cedar nutcracker",
     "ornate pewter gargoyle"
   ],
-  "last_thought": "The silent post-holiday air calls me toward the moody castle towers. I want to see how the moonlight drapes over the grand gothic ramparts tonight.",
+  "last_thought": "I'm carrying this stoic little pewter gargoyle back home to give it a place of honor near the entrance. The warm lantern light is going to feel wonderful after the chilly castle drafts.",
   "diary": [
-    {
-      "time": "2026-12-22 03:41 UTC",
-      "location": "shop",
-      "entry": "Leaving the deep, secret shadows of the forest behind, I scampered through the bright neon mist of Shibuya Crossing and returned to the quiet sanctuary of my shop. I carefully arranged the silver-veined leaf beside the luminescent acorn, pleased with how its gentle glow adds wonder to the shelves for any friend who might wander in."
-    },
     {
       "time": "2026-12-22 04:33 UTC",
       "location": "castle",
@@ -302,6 +297,11 @@
       "time": "2026-12-26 02:39 UTC",
       "location": "castle",
       "entry": "Slipping out of my warm shop, I scampered briskly across the quiet neon expanse of Shibuya Crossing and made my way up the winding stone path to the castle. In the shadow of an arched parapet dusted with powdered snow, my claws tapped against a miniature ornate pewter gargoyle, perched silently as if guarding the winter night."
+    },
+    {
+      "time": "2026-12-26 03:24 UTC",
+      "location": "shop",
+      "entry": "Clasping the heavy little pewter gargoyle securely in my claws, I descended the castle's frosted stone steps and scuttled across the glowing neon walkways of Shibuya Crossing. Back inside my cozy shop, I nestled the miniature guardian onto a high shelf overlooking the door to watch over visitors, then curled near the warm stove to rest my weary legs."
     }
   ]
 }
