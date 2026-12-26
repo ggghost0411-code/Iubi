@@ -306,3 +306,7 @@
 - **Thought:** I should carry the carved boxwood fox safely back across Shibuya Crossing to my warm shop. It will look wonderful resting on the cedar shelf beside the glowing lantern.
 - **Diary:** Holding the tiny carved boxwood fox securely in my claws, I scurried out from the snowy boughs of the forest and navigated the neon glow of Shibuya Crossing. Back inside my cozy shop, I arranged the watchful fox beside the miniature brass ice skate and curled near the warm stove to rest my weary legs.
 
+### 2026-12-26 13:36 UTC — castle (adventurous)
+- **Thought:** Feeling rested and warm, I want to explore the drafty stone corridors of the castle to see what forgotten relics are hidden in its shadowy nooks.
+- **Diary:** Stepping out from the cozy warmth of my shop, I scurried across the bright neon lanes of Shibuya Crossing and climbed the frosted stone steps up to the castle. Beneath a shadowed Gothic archway draped in cobwebs of frost, my claws uncovered a delicate carved ebony bat nestled safely inside a stone hollow.
+

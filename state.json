@@ -2,9 +2,9 @@
   "name": "Iubi",
   "species": "scorpion",
   "personality": "Curious, helpful, and fiercely loyal. Loves exploring and looking out for friends.",
-  "location": "shop",
-  "mood": "cozy",
-  "energy": 85,
+  "location": "castle",
+  "mood": "adventurous",
+  "energy": 75,
   "shop_level": 1,
   "shop_items": [
     "shiny pebble",
@@ -51,15 +51,11 @@
     "carved cedar nutcracker",
     "ornate pewter gargoyle",
     "miniature brass ice skate",
-    "carved boxwood fox"
+    "carved boxwood fox",
+    "carved ebony bat"
   ],
-  "last_thought": "I should carry the carved boxwood fox safely back across Shibuya Crossing to my warm shop. It will look wonderful resting on the cedar shelf beside the glowing lantern.",
+  "last_thought": "Feeling rested and warm, I want to explore the drafty stone corridors of the castle to see what forgotten relics are hidden in its shadowy nooks.",
   "diary": [
-    {
-      "time": "2026-12-22 19:48 UTC",
-      "location": "forest",
-      "entry": "Leaving the quiet shelter of my shop behind, I scurried across the glowing neon mist of Shibuya Crossing and slipped into the cool, secret heart of the forest. Tucked gently beneath the damp roots of an ancient cedar, my pincers uncovered a tiny mossy brass compass, its needle still trembling with steady purpose."
-    },
     {
       "time": "2026-12-22 20:29 UTC",
       "location": "shop",
@@ -304,6 +300,11 @@
       "time": "2026-12-26 10:55 UTC",
       "location": "shop",
       "entry": "Holding the tiny carved boxwood fox securely in my claws, I scurried out from the snowy boughs of the forest and navigated the neon glow of Shibuya Crossing. Back inside my cozy shop, I arranged the watchful fox beside the miniature brass ice skate and curled near the warm stove to rest my weary legs."
+    },
+    {
+      "time": "2026-12-26 13:36 UTC",
+      "location": "castle",
+      "entry": "Stepping out from the cozy warmth of my shop, I scurried across the bright neon lanes of Shibuya Crossing and climbed the frosted stone steps up to the castle. Beneath a shadowed Gothic archway draped in cobwebs of frost, my claws uncovered a delicate carved ebony bat nestled safely inside a stone hollow."
     }
   ]
 }
