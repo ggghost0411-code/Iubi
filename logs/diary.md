@@ -338,3 +338,7 @@
 - **Thought:** I need to bring this sleek obsidian wolf safely back to the shop and give it a place of honor alongside the rest of my little menagerie.
 - **Diary:** Cradling the cool, sleek carved obsidian wolf firmly in my pedipalps, I scuttled out of the castle's shadowy corridors and scurried across the glowing pathways of Shibuya Crossing. Slipping under the welcoming doorway of my shop, I set the obsidian wolf beside the owl, hare, bat, and fox, admiring how nicely the little woodland court has come together before warming my claws by the crackling stove.
 
+### 2026-12-26 20:59 UTC — snowy_slope (adventurous)
+- **Thought:** My carved critter collection on the shelf looks magnificent, but a sturdy mountain guardian would truly complete the circle! Time to brave the snowy slope and see what lies hidden in the powder.
+- **Diary:** Leaving the warm comfort of my shop, I darted across the neon-lit expanse of Shibuya Crossing and ascended into the crisp, glittering snow of the slope. Digging gently beneath the icy boughs of a dwarf pine, my pincers struck something cold and faceted—a miniature carved quartz bear, gleaming beautifully in the starlight.
+

@@ -2,9 +2,9 @@
   "name": "Iubi",
   "species": "scorpion",
   "personality": "Curious, helpful, and fiercely loyal. Loves exploring and looking out for friends.",
-  "location": "shop",
-  "mood": "proud",
-  "energy": 60,
+  "location": "snowy_slope",
+  "mood": "adventurous",
+  "energy": 50,
   "shop_level": 1,
   "shop_items": [
     "shiny pebble",
@@ -55,15 +55,11 @@
     "carved ebony bat",
     "carved birch hare",
     "carved cedar owl",
-    "carved obsidian wolf"
+    "carved obsidian wolf",
+    "carved quartz bear"
   ],
-  "last_thought": "I need to bring this sleek obsidian wolf safely back to the shop and give it a place of honor alongside the rest of my little menagerie.",
+  "last_thought": "My carved critter collection on the shelf looks magnificent, but a sturdy mountain guardian would truly complete the circle! Time to brave the snowy slope and see what lies hidden in the powder.",
   "diary": [
-    {
-      "time": "2026-12-23 03:32 UTC",
-      "location": "castle",
-      "entry": "Leaving the warm comfort of my shop behind, I scampered through the quiet neon reflection of Shibuya Crossing and climbed up toward the towering silhouettes of the castle. Deep in an archway draped in velvet shadows, my pincers unearthed an intricate clockwork gear that glints with antique charm."
-    },
     {
       "time": "2026-12-23 04:29 UTC",
       "location": "shop",
@@ -308,6 +304,11 @@
       "time": "2026-12-26 20:22 UTC",
       "location": "shop",
       "entry": "Cradling the cool, sleek carved obsidian wolf firmly in my pedipalps, I scuttled out of the castle's shadowy corridors and scurried across the glowing pathways of Shibuya Crossing. Slipping under the welcoming doorway of my shop, I set the obsidian wolf beside the owl, hare, bat, and fox, admiring how nicely the little woodland court has come together before warming my claws by the crackling stove."
+    },
+    {
+      "time": "2026-12-26 20:59 UTC",
+      "location": "snowy_slope",
+      "entry": "Leaving the warm comfort of my shop, I darted across the neon-lit expanse of Shibuya Crossing and ascended into the crisp, glittering snow of the slope. Digging gently beneath the icy boughs of a dwarf pine, my pincers struck something cold and faceted—a miniature carved quartz bear, gleaming beautifully in the starlight."
     }
   ]
 }
