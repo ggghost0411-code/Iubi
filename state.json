@@ -2,9 +2,9 @@
   "name": "Iubi",
   "species": "scorpion",
   "personality": "Curious, helpful, and fiercely loyal. Loves exploring and looking out for friends.",
-  "location": "castle",
-  "mood": "adventurous",
-  "energy": 65,
+  "location": "shop",
+  "mood": "proud",
+  "energy": 60,
   "shop_level": 1,
   "shop_items": [
     "shiny pebble",
@@ -57,13 +57,8 @@
     "carved cedar owl",
     "carved obsidian wolf"
   ],
-  "last_thought": "The carved figurines look wonderful on my shelf, but the castle's shadowy ramparts might be guarding one more secret. I'll scuttle up into the stone corridors to see what I can find!",
+  "last_thought": "I need to bring this sleek obsidian wolf safely back to the shop and give it a place of honor alongside the rest of my little menagerie.",
   "diary": [
-    {
-      "time": "2026-12-23 00:50 UTC",
-      "location": "shop",
-      "entry": "Leaving the whispering canopy of the forest behind, I scurried across the neon-drenched expanse of Shibuya Crossing and slipped safely back into my shop. I lovingly arranged the carved hazelnut bead beside the polished acorns on the display counter, basking in the soothing glow of my lantern as my tired claws finally get to rest."
-    },
     {
       "time": "2026-12-23 03:32 UTC",
       "location": "castle",
@@ -308,6 +303,11 @@
       "time": "2026-12-26 19:51 UTC",
       "location": "castle",
       "entry": "Leaving the warm glow of my shop, I scurried across the dazzling neon pathways of Shibuya Crossing and ascended into the brooding halls of the castle. Poking carefully around the cobwebbed pedestal of an ancient stone archway, my pincers struck upon a finely detailed carved obsidian wolf, cool and smooth to the touch."
+    },
+    {
+      "time": "2026-12-26 20:22 UTC",
+      "location": "shop",
+      "entry": "Cradling the cool, sleek carved obsidian wolf firmly in my pedipalps, I scuttled out of the castle's shadowy corridors and scurried across the glowing pathways of Shibuya Crossing. Slipping under the welcoming doorway of my shop, I set the obsidian wolf beside the owl, hare, bat, and fox, admiring how nicely the little woodland court has come together before warming my claws by the crackling stove."
     }
   ]
 }

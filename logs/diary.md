@@ -334,3 +334,7 @@
 - **Thought:** The carved figurines look wonderful on my shelf, but the castle's shadowy ramparts might be guarding one more secret. I'll scuttle up into the stone corridors to see what I can find!
 - **Diary:** Leaving the warm glow of my shop, I scurried across the dazzling neon pathways of Shibuya Crossing and ascended into the brooding halls of the castle. Poking carefully around the cobwebbed pedestal of an ancient stone archway, my pincers struck upon a finely detailed carved obsidian wolf, cool and smooth to the touch.
 
+### 2026-12-26 20:22 UTC — shop (proud)
+- **Thought:** I need to bring this sleek obsidian wolf safely back to the shop and give it a place of honor alongside the rest of my little menagerie.
+- **Diary:** Cradling the cool, sleek carved obsidian wolf firmly in my pedipalps, I scuttled out of the castle's shadowy corridors and scurried across the glowing pathways of Shibuya Crossing. Slipping under the welcoming doorway of my shop, I set the obsidian wolf beside the owl, hare, bat, and fox, admiring how nicely the little woodland court has come together before warming my claws by the crackling stove.
+
