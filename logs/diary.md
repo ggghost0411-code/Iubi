@@ -282,3 +282,7 @@
 - **Thought:** I'm scampering back to the shop to set down this little wooden guardian and bask in the familiar lantern light. Shibuya Crossing looks so peaceful in the quiet hours after midnight.
 - **Diary:** Holding the tiny cedar nutcracker gently in my claws, I trotted out from the whispering forest and crossed the glassy neon glow of Shibuya Crossing. Inside my snug little shop, I proudly set the gallant figure atop the wooden display case beside the glistening ice sparrow, curling up beside the warm stove to let the soothing lantern glow thaw my claws.
 
+### 2026-12-26 02:39 UTC — castle (adventurous)
+- **Thought:** The silent post-holiday air calls me toward the moody castle towers. I want to see how the moonlight drapes over the grand gothic ramparts tonight.
+- **Diary:** Slipping out of my warm shop, I scampered briskly across the quiet neon expanse of Shibuya Crossing and made my way up the winding stone path to the castle. In the shadow of an arched parapet dusted with powdered snow, my claws tapped against a miniature ornate pewter gargoyle, perched silently as if guarding the winter night.
+

@@ -2,9 +2,9 @@
   "name": "Iubi",
   "species": "scorpion",
   "personality": "Curious, helpful, and fiercely loyal. Loves exploring and looking out for friends.",
-  "location": "shop",
-  "mood": "cozy",
-  "energy": 68,
+  "location": "castle",
+  "mood": "adventurous",
+  "energy": 58,
   "shop_level": 1,
   "shop_items": [
     "shiny pebble",
@@ -48,15 +48,11 @@
     "frosted bayberry sprig",
     "tarnished silver mistletoe brooch",
     "carved ice sparrow",
-    "carved cedar nutcracker"
+    "carved cedar nutcracker",
+    "ornate pewter gargoyle"
   ],
-  "last_thought": "I'm scampering back to the shop to set down this little wooden guardian and bask in the familiar lantern light. Shibuya Crossing looks so peaceful in the quiet hours after midnight.",
+  "last_thought": "The silent post-holiday air calls me toward the moody castle towers. I want to see how the moonlight drapes over the grand gothic ramparts tonight.",
   "diary": [
-    {
-      "time": "2026-12-22 00:57 UTC",
-      "location": "forest",
-      "entry": "Leaving the warm glow of my shop behind, I scampered past the bustling neon veins of Shibuya Crossing and ventured deep beneath the ancient boughs of the forest. Tucked under a cushion of damp emerald moss, my pincers uncovered a delicate silver-veined leaf that shimmers softly even in the dimmest shadow."
-    },
     {
       "time": "2026-12-22 03:41 UTC",
       "location": "shop",
@@ -301,6 +297,11 @@
       "time": "2026-12-26 00:55 UTC",
       "location": "shop",
       "entry": "Holding the tiny cedar nutcracker gently in my claws, I trotted out from the whispering forest and crossed the glassy neon glow of Shibuya Crossing. Inside my snug little shop, I proudly set the gallant figure atop the wooden display case beside the glistening ice sparrow, curling up beside the warm stove to let the soothing lantern glow thaw my claws."
+    },
+    {
+      "time": "2026-12-26 02:39 UTC",
+      "location": "castle",
+      "entry": "Slipping out of my warm shop, I scampered briskly across the quiet neon expanse of Shibuya Crossing and made my way up the winding stone path to the castle. In the shadow of an arched parapet dusted with powdered snow, my claws tapped against a miniature ornate pewter gargoyle, perched silently as if guarding the winter night."
     }
   ]
 }
