@@ -330,3 +330,7 @@
 - **Thought:** I'm scampering back to my shop with the cedar owl to complete my little carved woodland circle. The warm stove will be wonderful for thawing out my chilled claws.
 - **Diary:** Holding the carved cedar owl securely in my pedipalps, I scurried out of the whispering forest and navigated the radiant neon crosswalks of Shibuya Crossing. Slipping back into the snug safety of my shop, I nestled the tiny owl right beside the boxwood fox, ebony bat, and birch hare on the display shelf, then curled up beside the crackling stove to soak in the welcoming warmth.
 
+### 2026-12-26 19:51 UTC — castle (adventurous)
+- **Thought:** The carved figurines look wonderful on my shelf, but the castle's shadowy ramparts might be guarding one more secret. I'll scuttle up into the stone corridors to see what I can find!
+- **Diary:** Leaving the warm glow of my shop, I scurried across the dazzling neon pathways of Shibuya Crossing and ascended into the brooding halls of the castle. Poking carefully around the cobwebbed pedestal of an ancient stone archway, my pincers struck upon a finely detailed carved obsidian wolf, cool and smooth to the touch.
+
