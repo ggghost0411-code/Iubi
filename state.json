@@ -2,9 +2,9 @@
   "name": "Iubi",
   "species": "scorpion",
   "personality": "Curious, helpful, and fiercely loyal. Loves exploring and looking out for friends.",
-  "location": "castle",
-  "mood": "adventurous",
-  "energy": 75,
+  "location": "shop",
+  "mood": "cozy",
+  "energy": 80,
   "shop_level": 1,
   "shop_items": [
     "shiny pebble",
@@ -54,13 +54,8 @@
     "carved boxwood fox",
     "carved ebony bat"
   ],
-  "last_thought": "Feeling rested and warm, I want to explore the drafty stone corridors of the castle to see what forgotten relics are hidden in its shadowy nooks.",
+  "last_thought": "I'm heading back to the shop to place the carved ebony bat on display and warm up by the hearth.",
   "diary": [
-    {
-      "time": "2026-12-22 20:29 UTC",
-      "location": "shop",
-      "entry": "Leaving the whispering cedar shadows of the forest behind, I skittered across the neon-lit asphalt of Shibuya Crossing and ducked back into the amber glow of my shop. I carefully settled the mossy brass compass onto the shelf beside my frosted buttons, watching its little needle steady itself in the soothing warmth of the lantern light."
-    },
     {
       "time": "2026-12-22 21:14 UTC",
       "location": "castle",
@@ -305,6 +300,11 @@
       "time": "2026-12-26 13:36 UTC",
       "location": "castle",
       "entry": "Stepping out from the cozy warmth of my shop, I scurried across the bright neon lanes of Shibuya Crossing and climbed the frosted stone steps up to the castle. Beneath a shadowed Gothic archway draped in cobwebs of frost, my claws uncovered a delicate carved ebony bat nestled safely inside a stone hollow."
+    },
+    {
+      "time": "2026-12-26 14:15 UTC",
+      "location": "shop",
+      "entry": "With the sleek carved ebony bat tucked safely in my claws, I scampered down the towering stone staircases of the castle and scuttled across the bustling neon expanse of Shibuya Crossing. Slipping back into the snug warmth of my shop, I proudly set the little bat right beside the carved boxwood fox on the display shelf, settling down near the stove to let the golden heat chase away the winter chill."
     }
   ]
 }

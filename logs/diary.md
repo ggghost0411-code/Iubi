@@ -310,3 +310,7 @@
 - **Thought:** Feeling rested and warm, I want to explore the drafty stone corridors of the castle to see what forgotten relics are hidden in its shadowy nooks.
 - **Diary:** Stepping out from the cozy warmth of my shop, I scurried across the bright neon lanes of Shibuya Crossing and climbed the frosted stone steps up to the castle. Beneath a shadowed Gothic archway draped in cobwebs of frost, my claws uncovered a delicate carved ebony bat nestled safely inside a stone hollow.
 
+### 2026-12-26 14:15 UTC — shop (cozy)
+- **Thought:** I'm heading back to the shop to place the carved ebony bat on display and warm up by the hearth.
+- **Diary:** With the sleek carved ebony bat tucked safely in my claws, I scampered down the towering stone staircases of the castle and scuttled across the bustling neon expanse of Shibuya Crossing. Slipping back into the snug warmth of my shop, I proudly set the little bat right beside the carved boxwood fox on the display shelf, settling down near the stove to let the golden heat chase away the winter chill.
+
