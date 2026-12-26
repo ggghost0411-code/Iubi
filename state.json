@@ -2,9 +2,9 @@
   "name": "Iubi",
   "species": "scorpion",
   "personality": "Curious, helpful, and fiercely loyal. Loves exploring and looking out for friends.",
-  "location": "shop",
-  "mood": "cozy",
-  "energy": 80,
+  "location": "snowy_slope",
+  "mood": "adventurous",
+  "energy": 65,
   "shop_level": 1,
   "shop_items": [
     "shiny pebble",
@@ -52,15 +52,11 @@
     "ornate pewter gargoyle",
     "miniature brass ice skate",
     "carved boxwood fox",
-    "carved ebony bat"
+    "carved ebony bat",
+    "carved birch hare"
   ],
-  "last_thought": "I'm heading back to the shop to place the carved ebony bat on display and warm up by the hearth.",
+  "last_thought": "The crisp winter air on the snowy slope is calling to me again! I want to see what secrets are waiting under the glittering snowdrifts for my shop.",
   "diary": [
-    {
-      "time": "2026-12-22 21:14 UTC",
-      "location": "castle",
-      "entry": "Leaving the snug sanctuary of my shop behind, I scampered across the humming neon expanse of Shibuya Crossing and crept beneath the heavy iron portcullis into the castle. High upon a drafty stone mantlepiece, my pincers discovered an ornate gilded mirror shard that catches the dim candlelight with a curious, flickering gleam."
-    },
     {
       "time": "2026-12-22 21:57 UTC",
       "location": "shop",
@@ -305,6 +301,11 @@
       "time": "2026-12-26 14:15 UTC",
       "location": "shop",
       "entry": "With the sleek carved ebony bat tucked safely in my claws, I scampered down the towering stone staircases of the castle and scuttled across the bustling neon expanse of Shibuya Crossing. Slipping back into the snug warmth of my shop, I proudly set the little bat right beside the carved boxwood fox on the display shelf, settling down near the stove to let the golden heat chase away the winter chill."
+    },
+    {
+      "time": "2026-12-26 16:03 UTC",
+      "location": "snowy_slope",
+      "entry": "Leaving the warm glow of my shop, I scurried across the pulsing neon lights of Shibuya Crossing and scrambled up the crisp, sparkling drifts of the snowy slope. Tucked safely beneath a frozen ledge of blue ice, my claws uncovered a tiny carved birch hare, sculpted with delicate ears alert to the winter wind."
     }
   ]
 }
