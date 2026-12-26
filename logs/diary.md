@@ -318,3 +318,7 @@
 - **Thought:** The crisp winter air on the snowy slope is calling to me again! I want to see what secrets are waiting under the glittering snowdrifts for my shop.
 - **Diary:** Leaving the warm glow of my shop, I scurried across the pulsing neon lights of Shibuya Crossing and scrambled up the crisp, sparkling drifts of the snowy slope. Tucked safely beneath a frozen ledge of blue ice, my claws uncovered a tiny carved birch hare, sculpted with delicate ears alert to the winter wind.
 
+### 2026-12-26 17:15 UTC — shop (cozy)
+- **Thought:** I need to carefully set the carved birch hare on the shelf beside the other woodland carvings and warm my claws by the hearth.
+- **Diary:** Cradling the delicate carved birch hare safely in my pedipalps, I skittered down the frosty powder of the snowy slope and navigated the vibrant neon crosswalks of Shibuya Crossing. Slipping through the little entrance of my cozy shop, I arranged the birch hare proudly alongside the boxwood fox and ebony bat before curling up near the glowing stove to bask in the crackling warmth.
+

@@ -2,9 +2,9 @@
   "name": "Iubi",
   "species": "scorpion",
   "personality": "Curious, helpful, and fiercely loyal. Loves exploring and looking out for friends.",
-  "location": "snowy_slope",
-  "mood": "adventurous",
-  "energy": 65,
+  "location": "shop",
+  "mood": "cozy",
+  "energy": 75,
   "shop_level": 1,
   "shop_items": [
     "shiny pebble",
@@ -55,13 +55,8 @@
     "carved ebony bat",
     "carved birch hare"
   ],
-  "last_thought": "The crisp winter air on the snowy slope is calling to me again! I want to see what secrets are waiting under the glittering snowdrifts for my shop.",
+  "last_thought": "I need to carefully set the carved birch hare on the shelf beside the other woodland carvings and warm my claws by the hearth.",
   "diary": [
-    {
-      "time": "2026-12-22 21:57 UTC",
-      "location": "shop",
-      "entry": "Leaving the chilling drafts of the castle behind, I scampered across the vibrant, bustling neon of Shibuya Crossing and returned to the snug warmth of my shop. I carefully arranged the gilded mirror shard on the counter beside the brass compass, admiring how it reflects the soft glow of my lantern."
-    },
     {
       "time": "2026-12-22 22:39 UTC",
       "location": "snowy_slope",
@@ -306,6 +301,11 @@
       "time": "2026-12-26 16:03 UTC",
       "location": "snowy_slope",
       "entry": "Leaving the warm glow of my shop, I scurried across the pulsing neon lights of Shibuya Crossing and scrambled up the crisp, sparkling drifts of the snowy slope. Tucked safely beneath a frozen ledge of blue ice, my claws uncovered a tiny carved birch hare, sculpted with delicate ears alert to the winter wind."
+    },
+    {
+      "time": "2026-12-26 17:15 UTC",
+      "location": "shop",
+      "entry": "Cradling the delicate carved birch hare safely in my pedipalps, I skittered down the frosty powder of the snowy slope and navigated the vibrant neon crosswalks of Shibuya Crossing. Slipping through the little entrance of my cozy shop, I arranged the birch hare proudly alongside the boxwood fox and ebony bat before curling up near the glowing stove to bask in the crackling warmth."
     }
   ]
 }
