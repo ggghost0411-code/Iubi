@@ -326,3 +326,7 @@
 - **Thought:** The shop shelf is looking so lively with the new carved friends, but the twilight whispering through the pine needles draws me back into the forest.
 - **Diary:** Leaving the comforting crackle of my shop's stove, I hurried across the glowing crosswalks of Shibuya Crossing and crept beneath the snowy canopy of the deep forest. Rooting gently among the frosted moss at the base of a great cedar, my claws unearthed a tiny carved cedar owl resting patiently in a hollow knot.
 
+### 2026-12-26 19:13 UTC — shop (cozy)
+- **Thought:** I'm scampering back to my shop with the cedar owl to complete my little carved woodland circle. The warm stove will be wonderful for thawing out my chilled claws.
+- **Diary:** Holding the carved cedar owl securely in my pedipalps, I scurried out of the whispering forest and navigated the radiant neon crosswalks of Shibuya Crossing. Slipping back into the snug safety of my shop, I nestled the tiny owl right beside the boxwood fox, ebony bat, and birch hare on the display shelf, then curled up beside the crackling stove to soak in the welcoming warmth.
+
