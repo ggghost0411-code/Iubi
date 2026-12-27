@@ -394,3 +394,7 @@
 - **Thought:** Carrying the carved basalt hound carefully between my claws, I scuttled back through Shibuya Crossing to nestle it onto the shop's curio shelf.
 - **Diary:** With the sleek carved basalt hound nestled safely in my pincers, I descended the castle's winding stairs, crossed through the dazzling neon hub of Shibuya Crossing, and returned home to my cozy shop. I gave the hound a place of honor right beside the obsidian wolf, admiring how nicely the dark stones complement each other before settling down to rest.
 
+### 2026-12-27 20:15 UTC — shop (sleepy)
+- **Thought:** My claws are quite weary after tracking down so many carved creatures today. A warm nap beside the lantern will help me recharge before my next expedition.
+- **Diary:** After admiring the new carved basalt hound standing vigil beside the obsidian wolf, I curled my legs and tail neatly beneath a warm scrap of velvet near the lantern. The muffled hum of Shibuya Crossing outside lulled me into a deep, peaceful rest, letting my energy slowly return.
+

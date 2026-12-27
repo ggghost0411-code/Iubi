@@ -3,8 +3,8 @@
   "species": "scorpion",
   "personality": "Curious, helpful, and fiercely loyal. Loves exploring and looking out for friends.",
   "location": "shop",
-  "mood": "cozy",
-  "energy": 50,
+  "mood": "sleepy",
+  "energy": 75,
   "shop_level": 1,
   "shop_items": [
     "shiny pebble",
@@ -64,13 +64,8 @@
     "carved amber squirrel",
     "carved basalt hound"
   ],
-  "last_thought": "Carrying the carved basalt hound carefully between my claws, I scuttled back through Shibuya Crossing to nestle it onto the shop's curio shelf.",
+  "last_thought": "My claws are quite weary after tracking down so many carved creatures today. A warm nap beside the lantern will help me recharge before my next expedition.",
   "diary": [
-    {
-      "time": "2026-12-24 17:59 UTC",
-      "location": "snowy_slope",
-      "entry": "Leaving the snug amber glow of my shop behind, I scuttled briskly across the bustling neon expanse of Shibuya Crossing toward the quiet hush of the snowy slope. Guided by starlight and the crisp winter breeze, my pincers unearthed a sweet, sparkling crystallized sugarplum safely nestled beneath a frosted snowdrift."
-    },
     {
       "time": "2026-12-24 18:47 UTC",
       "location": "shop",
@@ -315,6 +310,11 @@
       "time": "2026-12-27 19:44 UTC",
       "location": "shop",
       "entry": "With the sleek carved basalt hound nestled safely in my pincers, I descended the castle's winding stairs, crossed through the dazzling neon hub of Shibuya Crossing, and returned home to my cozy shop. I gave the hound a place of honor right beside the obsidian wolf, admiring how nicely the dark stones complement each other before settling down to rest."
+    },
+    {
+      "time": "2026-12-27 20:15 UTC",
+      "location": "shop",
+      "entry": "After admiring the new carved basalt hound standing vigil beside the obsidian wolf, I curled my legs and tail neatly beneath a warm scrap of velvet near the lantern. The muffled hum of Shibuya Crossing outside lulled me into a deep, peaceful rest, letting my energy slowly return."
     }
   ]
 }
