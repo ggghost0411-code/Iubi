@@ -370,3 +370,7 @@
 - **Thought:** I should carefully carry this carved marble raven back home to display alongside my other carved friends.
 - **Diary:** Holding the smooth carved marble raven firmly in my pincers, I navigated down the castle's drafty stone stairway, dashed across the neon currents of Shibuya Crossing, and slipped into the safety of my shop. I lovingly placed the little stone bird right beside the ebony bat on the figurine shelf, admiring how complete and welcoming the display is becoming.
 
+### 2026-12-27 11:47 UTC — snowy_slope (adventurous)
+- **Thought:** The crisp alpine air feels invigorating on my carapace after resting in the shop. I wonder what frosty treasures are hiding in the snowdrifts today!
+- **Diary:** Eager to explore after a good rest, I ventured out of the shop, scampered through the bright neon mist of Shibuya Crossing, and climbed up into the quiet wonder of the snowy slope. Tucked inside a hollow beneath a wind-sculpted snowbank, my claws unearthed a charming carved soapstone seal, perfectly buffed and cool to the touch.
+

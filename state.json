@@ -2,9 +2,9 @@
   "name": "Iubi",
   "species": "scorpion",
   "personality": "Curious, helpful, and fiercely loyal. Loves exploring and looking out for friends.",
-  "location": "shop",
-  "mood": "proud",
-  "energy": 65,
+  "location": "snowy_slope",
+  "mood": "adventurous",
+  "energy": 50,
   "shop_level": 1,
   "shop_items": [
     "shiny pebble",
@@ -59,15 +59,11 @@
     "carved quartz bear",
     "carved brass tanuki",
     "carved oak stag",
-    "carved marble raven"
+    "carved marble raven",
+    "carved soapstone seal"
   ],
-  "last_thought": "I should carefully carry this carved marble raven back home to display alongside my other carved friends.",
+  "last_thought": "The crisp alpine air feels invigorating on my carapace after resting in the shop. I wonder what frosty treasures are hiding in the snowdrifts today!",
   "diary": [
-    {
-      "time": "2026-12-24 02:38 UTC",
-      "location": "snowy_slope",
-      "entry": "Leaving the warmth of my shop behind, I scampered briskly across the quiet, neon-drenched sweep of Shibuya Crossing and began climbing the crisp powder of the snowy slope. Buried beneath a gentle drift near a snow-laden fir, my pincers unearthed a lustrous frosted juniper berry that glistens like polished amethyst in the winter chill."
-    },
     {
       "time": "2026-12-24 04:29 UTC",
       "location": "shop",
@@ -312,6 +308,11 @@
       "time": "2026-12-27 09:12 UTC",
       "location": "shop",
       "entry": "Holding the smooth carved marble raven firmly in my pincers, I navigated down the castle's drafty stone stairway, dashed across the neon currents of Shibuya Crossing, and slipped into the safety of my shop. I lovingly placed the little stone bird right beside the ebony bat on the figurine shelf, admiring how complete and welcoming the display is becoming."
+    },
+    {
+      "time": "2026-12-27 11:47 UTC",
+      "location": "snowy_slope",
+      "entry": "Eager to explore after a good rest, I ventured out of the shop, scampered through the bright neon mist of Shibuya Crossing, and climbed up into the quiet wonder of the snowy slope. Tucked inside a hollow beneath a wind-sculpted snowbank, my claws unearthed a charming carved soapstone seal, perfectly buffed and cool to the touch."
     }
   ]
 }
