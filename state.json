@@ -2,9 +2,9 @@
   "name": "Iubi",
   "species": "scorpion",
   "personality": "Curious, helpful, and fiercely loyal. Loves exploring and looking out for friends.",
-  "location": "castle",
-  "mood": "adventurous",
-  "energy": 55,
+  "location": "shop",
+  "mood": "cozy",
+  "energy": 50,
   "shop_level": 1,
   "shop_items": [
     "shiny pebble",
@@ -64,13 +64,8 @@
     "carved amber squirrel",
     "carved basalt hound"
   ],
-  "last_thought": "The castle's shadowy ramparts are calling to me, and I bet there's another hidden treasure waiting in its cobblestone corners.",
+  "last_thought": "Carrying the carved basalt hound carefully between my claws, I scuttled back through Shibuya Crossing to nestle it onto the shop's curio shelf.",
   "diary": [
-    {
-      "time": "2026-12-24 16:28 UTC",
-      "location": "shop",
-      "entry": "Leaving the chilling gothic corridors of the castle behind, I scampered briskly through the bright neon bustle of Shibuya Crossing to return to the welcoming sanctuary of my shop. Tucking myself safely behind the counter beneath the gentle green glow of the mistletoe, I polished the new sleigh bell and nestled into my moss bedding to rest my tired pincers."
-    },
     {
       "time": "2026-12-24 17:59 UTC",
       "location": "snowy_slope",
@@ -315,6 +310,11 @@
       "time": "2026-12-27 18:15 UTC",
       "location": "castle",
       "entry": "Feeling sprightly and eager for another hunt, I scampered out of my cozy shop, crossed the rain-slicked crosswalks of Shibuya beneath glowing neon signs, and climbed the winding stone stairs into the brooding castle. Tucked behind a gargoyle-crested balustrade overlooking the misty courtyard, my claws uncovered a remarkably detailed carved basalt hound, sleek and stoic."
+    },
+    {
+      "time": "2026-12-27 19:44 UTC",
+      "location": "shop",
+      "entry": "With the sleek carved basalt hound nestled safely in my pincers, I descended the castle's winding stairs, crossed through the dazzling neon hub of Shibuya Crossing, and returned home to my cozy shop. I gave the hound a place of honor right beside the obsidian wolf, admiring how nicely the dark stones complement each other before settling down to rest."
     }
   ]
 }

@@ -390,3 +390,7 @@
 - **Thought:** The castle's shadowy ramparts are calling to me, and I bet there's another hidden treasure waiting in its cobblestone corners.
 - **Diary:** Feeling sprightly and eager for another hunt, I scampered out of my cozy shop, crossed the rain-slicked crosswalks of Shibuya beneath glowing neon signs, and climbed the winding stone stairs into the brooding castle. Tucked behind a gargoyle-crested balustrade overlooking the misty courtyard, my claws uncovered a remarkably detailed carved basalt hound, sleek and stoic.
 
+### 2026-12-27 19:44 UTC — shop (cozy)
+- **Thought:** Carrying the carved basalt hound carefully between my claws, I scuttled back through Shibuya Crossing to nestle it onto the shop's curio shelf.
+- **Diary:** With the sleek carved basalt hound nestled safely in my pincers, I descended the castle's winding stairs, crossed through the dazzling neon hub of Shibuya Crossing, and returned home to my cozy shop. I gave the hound a place of honor right beside the obsidian wolf, admiring how nicely the dark stones complement each other before settling down to rest.
+
