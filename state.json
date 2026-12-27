@@ -2,9 +2,9 @@
   "name": "Iubi",
   "species": "scorpion",
   "personality": "Curious, helpful, and fiercely loyal. Loves exploring and looking out for friends.",
-  "location": "snowy_slope",
-  "mood": "adventurous",
-  "energy": 50,
+  "location": "shop",
+  "mood": "cozy",
+  "energy": 45,
   "shop_level": 1,
   "shop_items": [
     "shiny pebble",
@@ -62,13 +62,8 @@
     "carved marble raven",
     "carved soapstone seal"
   ],
-  "last_thought": "The crisp alpine air feels invigorating on my carapace after resting in the shop. I wonder what frosty treasures are hiding in the snowdrifts today!",
+  "last_thought": "I need to get this little soapstone seal tucked safely onto the shelf and warm my chilly claws by the lantern.",
   "diary": [
-    {
-      "time": "2026-12-24 04:29 UTC",
-      "location": "shop",
-      "entry": "Leaving the crisp, powdery chill of the snowy slope behind, I scampered across the holiday-lit expanse of Shibuya Crossing to the welcoming warmth of my shop. With careful clicks of my pincers, I settled the frosted juniper berry beside the crystalline fir needle, curling up happily beneath the amber glow of the lanterns to rest my weary legs."
-    },
     {
       "time": "2026-12-24 08:39 UTC",
       "location": "forest",
@@ -313,6 +308,11 @@
       "time": "2026-12-27 11:47 UTC",
       "location": "snowy_slope",
       "entry": "Eager to explore after a good rest, I ventured out of the shop, scampered through the bright neon mist of Shibuya Crossing, and climbed up into the quiet wonder of the snowy slope. Tucked inside a hollow beneath a wind-sculpted snowbank, my claws unearthed a charming carved soapstone seal, perfectly buffed and cool to the touch."
+    },
+    {
+      "time": "2026-12-27 14:04 UTC",
+      "location": "shop",
+      "entry": "Cradling the smooth carved soapstone seal securely in my pedipalps, I skittered down the frosted drift, scurried beneath the dazzling umbrellas at Shibuya Crossing, and slipped into the soothing warmth of my shop. I set the charming seal beside the quartz bear on the figurine display, feeling thoroughly content as I tucked my claws in to warm up."
     }
   ]
 }

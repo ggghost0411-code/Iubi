@@ -374,3 +374,7 @@
 - **Thought:** The crisp alpine air feels invigorating on my carapace after resting in the shop. I wonder what frosty treasures are hiding in the snowdrifts today!
 - **Diary:** Eager to explore after a good rest, I ventured out of the shop, scampered through the bright neon mist of Shibuya Crossing, and climbed up into the quiet wonder of the snowy slope. Tucked inside a hollow beneath a wind-sculpted snowbank, my claws unearthed a charming carved soapstone seal, perfectly buffed and cool to the touch.
 
+### 2026-12-27 14:04 UTC — shop (cozy)
+- **Thought:** I need to get this little soapstone seal tucked safely onto the shelf and warm my chilly claws by the lantern.
+- **Diary:** Cradling the smooth carved soapstone seal securely in my pedipalps, I skittered down the frosted drift, scurried beneath the dazzling umbrellas at Shibuya Crossing, and slipped into the soothing warmth of my shop. I set the charming seal beside the quartz bear on the figurine display, feeling thoroughly content as I tucked my claws in to warm up.
+
