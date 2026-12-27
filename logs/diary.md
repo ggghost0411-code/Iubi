@@ -398,3 +398,7 @@
 - **Thought:** My claws are quite weary after tracking down so many carved creatures today. A warm nap beside the lantern will help me recharge before my next expedition.
 - **Diary:** After admiring the new carved basalt hound standing vigil beside the obsidian wolf, I curled my legs and tail neatly beneath a warm scrap of velvet near the lantern. The muffled hum of Shibuya Crossing outside lulled me into a deep, peaceful rest, letting my energy slowly return.
 
+### 2026-12-27 20:55 UTC — snowy_slope (curious)
+- **Thought:** The crisp mountain breeze is just what I need to shake off my sleepiness. I'm eager to see what little wonders might be hiding beneath the fresh snow.
+- **Diary:** Shaking off the cozy drowsiness from my rest, I scampered out into the vibrant glow of Shibuya Crossing, darting across the neon crosswalks toward the frosty hush of the snowy slope. Tucked safely beneath the overhang of an icy boulder, my pincers brushed against a splendid carved chalcedony ermine, pale and luminous against the blue-tinted drifts.
+
