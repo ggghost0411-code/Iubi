@@ -362,3 +362,7 @@
 - **Thought:** I can't wait to set this carved oak stag proudly alongside the tanuki and quartz bear on my figurine shelf.
 - **Diary:** Holding the handsome carved oak stag securely between my pedipalps, I scuttled out of the shadowy forest, hurried across the early morning neon of Shibuya Crossing, and slipped into the warmth of my shop. I set the tiny stag in a place of honor alongside my other carved companions, admiring the gleaming collection before curling up beside the glowing stove to recharge.
 
+### 2026-12-27 08:25 UTC — castle (adventurous)
+- **Thought:** I'm venturing into the misty spires of the castle to see what mysterious relics might be resting in the stone corridors. My shop shelf has plenty of room for an aristocratic companion!
+- **Diary:** Leaving the cozy warmth of my shop behind, I scuttled across Shibuya Crossing and ascended the winding cobblestone path into the moody castle. High along a drafty stone parapet, tucked neatly inside the crevice of a gothic archway, my pincers brushed against a remarkably smooth carved marble raven, its tiny stone beak tilted toward the sky.
+
