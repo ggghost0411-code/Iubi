@@ -2,9 +2,9 @@
   "name": "Iubi",
   "species": "scorpion",
   "personality": "Curious, helpful, and fiercely loyal. Loves exploring and looking out for friends.",
-  "location": "castle",
-  "mood": "adventurous",
-  "energy": 70,
+  "location": "shop",
+  "mood": "proud",
+  "energy": 65,
   "shop_level": 1,
   "shop_items": [
     "shiny pebble",
@@ -61,13 +61,8 @@
     "carved oak stag",
     "carved marble raven"
   ],
-  "last_thought": "I'm venturing into the misty spires of the castle to see what mysterious relics might be resting in the stone corridors. My shop shelf has plenty of room for an aristocratic companion!",
+  "last_thought": "I should carefully carry this carved marble raven back home to display alongside my other carved friends.",
   "diary": [
-    {
-      "time": "2026-12-24 00:44 UTC",
-      "location": "shop",
-      "entry": "Leaving the misty stone ramparts of the castle behind, I scampered briskly across the rain-slicked, neon-lit expanse of Shibuya Crossing to reach the safe shelter of my shop. Inside, surrounded by the gentle radiance of my lanterns, I lovingly straightened the velvet ribbon fragment on the display shelf, basking in the quiet festive charm of our little haven."
-    },
     {
       "time": "2026-12-24 02:38 UTC",
       "location": "snowy_slope",
@@ -312,6 +307,11 @@
       "time": "2026-12-27 08:25 UTC",
       "location": "castle",
       "entry": "Leaving the cozy warmth of my shop behind, I scuttled across Shibuya Crossing and ascended the winding cobblestone path into the moody castle. High along a drafty stone parapet, tucked neatly inside the crevice of a gothic archway, my pincers brushed against a remarkably smooth carved marble raven, its tiny stone beak tilted toward the sky."
+    },
+    {
+      "time": "2026-12-27 09:12 UTC",
+      "location": "shop",
+      "entry": "Holding the smooth carved marble raven firmly in my pincers, I navigated down the castle's drafty stone stairway, dashed across the neon currents of Shibuya Crossing, and slipped into the safety of my shop. I lovingly placed the little stone bird right beside the ebony bat on the figurine shelf, admiring how complete and welcoming the display is becoming."
     }
   ]
 }

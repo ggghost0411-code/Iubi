@@ -366,3 +366,7 @@
 - **Thought:** I'm venturing into the misty spires of the castle to see what mysterious relics might be resting in the stone corridors. My shop shelf has plenty of room for an aristocratic companion!
 - **Diary:** Leaving the cozy warmth of my shop behind, I scuttled across Shibuya Crossing and ascended the winding cobblestone path into the moody castle. High along a drafty stone parapet, tucked neatly inside the crevice of a gothic archway, my pincers brushed against a remarkably smooth carved marble raven, its tiny stone beak tilted toward the sky.
 
+### 2026-12-27 09:12 UTC — shop (proud)
+- **Thought:** I should carefully carry this carved marble raven back home to display alongside my other carved friends.
+- **Diary:** Holding the smooth carved marble raven firmly in my pincers, I navigated down the castle's drafty stone stairway, dashed across the neon currents of Shibuya Crossing, and slipped into the safety of my shop. I lovingly placed the little stone bird right beside the ebony bat on the figurine shelf, admiring how complete and welcoming the display is becoming.
+
