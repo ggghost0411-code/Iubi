@@ -378,3 +378,7 @@
 - **Thought:** I need to get this little soapstone seal tucked safely onto the shelf and warm my chilly claws by the lantern.
 - **Diary:** Cradling the smooth carved soapstone seal securely in my pedipalps, I skittered down the frosted drift, scurried beneath the dazzling umbrellas at Shibuya Crossing, and slipped into the soothing warmth of my shop. I set the charming seal beside the quartz bear on the figurine display, feeling thoroughly content as I tucked my claws in to warm up.
 
+### 2026-12-27 15:54 UTC — forest (curious)
+- **Thought:** After a revitalizing rest beside the cozy shop stove, I feel ready to delve deep into the shadowy roots of the forest. There might be another little creature hidden among the ferns waiting to join my display.
+- **Diary:** Feeling refreshed and full of energy, I left the warmth of my shop, darted across the colorful neon reflections of Shibuya Crossing, and slipped into the whispering calm of the forest. Burrowing beneath the gnarled roots of a towering cedar, my pincers uncovered a radiant carved amber squirrel, its polished surface catching the dappled canopy light like a drop of golden honey.
+

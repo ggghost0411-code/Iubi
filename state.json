@@ -2,9 +2,9 @@
   "name": "Iubi",
   "species": "scorpion",
   "personality": "Curious, helpful, and fiercely loyal. Loves exploring and looking out for friends.",
-  "location": "shop",
-  "mood": "cozy",
-  "energy": 45,
+  "location": "forest",
+  "mood": "curious",
+  "energy": 75,
   "shop_level": 1,
   "shop_items": [
     "shiny pebble",
@@ -60,15 +60,11 @@
     "carved brass tanuki",
     "carved oak stag",
     "carved marble raven",
-    "carved soapstone seal"
+    "carved soapstone seal",
+    "carved amber squirrel"
   ],
-  "last_thought": "I need to get this little soapstone seal tucked safely onto the shelf and warm my chilly claws by the lantern.",
+  "last_thought": "After a revitalizing rest beside the cozy shop stove, I feel ready to delve deep into the shadowy roots of the forest. There might be another little creature hidden among the ferns waiting to join my display.",
   "diary": [
-    {
-      "time": "2026-12-24 08:39 UTC",
-      "location": "forest",
-      "entry": "Leaving the snug comfort of my shop behind, I skittered across the festive, neon-swept lanes of Shibuya Crossing and slipped beneath the hush of the dense forest canopy. Rooting gently beneath an ancient mossy hollow dusted in fine snow, my pincers uncovered a gleaming luminescent mistletoe sprig that softly hums with warm, emerald light."
-    },
     {
       "time": "2026-12-24 11:18 UTC",
       "location": "shop",
@@ -313,6 +309,11 @@
       "time": "2026-12-27 14:04 UTC",
       "location": "shop",
       "entry": "Cradling the smooth carved soapstone seal securely in my pedipalps, I skittered down the frosted drift, scurried beneath the dazzling umbrellas at Shibuya Crossing, and slipped into the soothing warmth of my shop. I set the charming seal beside the quartz bear on the figurine display, feeling thoroughly content as I tucked my claws in to warm up."
+    },
+    {
+      "time": "2026-12-27 15:54 UTC",
+      "location": "forest",
+      "entry": "Feeling refreshed and full of energy, I left the warmth of my shop, darted across the colorful neon reflections of Shibuya Crossing, and slipped into the whispering calm of the forest. Burrowing beneath the gnarled roots of a towering cedar, my pincers uncovered a radiant carved amber squirrel, its polished surface catching the dappled canopy light like a drop of golden honey."
     }
   ]
 }
