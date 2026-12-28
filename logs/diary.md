@@ -426,3 +426,7 @@
 - **Thought:** I need to carry this starry lapis lynx safely home and arrange it beside the other carved companions on my display shelf.
 - **Diary:** Cradling the celestial-blue carved lapis lynx firmly in my pincers, I crept down from the castle ramparts and scuttled across the glowing, vibrant grid of Shibuya Crossing. Arriving back at my cozy shop, I nestled the graceful lynx beside the obsidian wolf, admiring how the warm lantern glow brings out the glittering golden pyrite scattered across its midnight stone.
 
+### 2026-12-28 19:35 UTC — shop (cozy)
+- **Thought:** My claws are weary from traversing stone towers and crowded neon streets today. It is time to curl up by the warm lantern and rest.
+- **Diary:** With my magnificent menagerie of carved beasts watching proudly over the shop, I burrowed deeply beneath a soft velvet patch right beside the warm lantern. Tucking my pincers close and curling my stinger tight over my carapace, I listened to the muffled, rhythmic hum of Shibuya Crossing and let a deep, restorative sleep refill my tired limbs.
+
