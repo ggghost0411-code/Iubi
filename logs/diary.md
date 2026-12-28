@@ -418,3 +418,7 @@
 - **Thought:** I'm carrying the carved jasper badger safely through the neon lights back to the shop. It'll look right at home tucked beside the brass tanuki!
 - **Diary:** Clasping the polished jasper badger firmly in my claws, I scuttled out from beneath the forest canopy and weaved through the bustling neon streams of Shibuya Crossing. Arriving back at my snug shop, I carefully set the stout little badger on the shelf next to the brass tanuki, watching the warm lantern light highlight its rich, earthy banding.
 
+### 2026-12-28 12:11 UTC — castle (adventurous)
+- **Thought:** The castle's moody spires call to me across the glowing crossing; I bet there is a hidden treasure tucked in its gothic halls.
+- **Diary:** Leaving the shop's cozy glow behind, I scuttled across the bustling neon patterns of Shibuya Crossing and crept into the moody depths of the castle. Perched high on a damp stone windowsill beneath a sweeping arch, my pincers discovered a sleek carved lapis lynx, its deep blue surface flecked with golden flecks of pyrite.
+
