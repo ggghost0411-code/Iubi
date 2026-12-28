@@ -2,9 +2,9 @@
   "name": "Iubi",
   "species": "scorpion",
   "personality": "Curious, helpful, and fiercely loyal. Loves exploring and looking out for friends.",
-  "location": "castle",
-  "mood": "adventurous",
-  "energy": 50,
+  "location": "shop",
+  "mood": "proud",
+  "energy": 40,
   "shop_level": 1,
   "shop_items": [
     "shiny pebble",
@@ -67,13 +67,8 @@
     "carved jasper badger",
     "carved lapis lynx"
   ],
-  "last_thought": "The castle's moody spires call to me across the glowing crossing; I bet there is a hidden treasure tucked in its gothic halls.",
+  "last_thought": "I need to carry this starry lapis lynx safely home and arrange it beside the other carved companions on my display shelf.",
   "diary": [
-    {
-      "time": "2026-12-25 01:37 UTC",
-      "location": "shop",
-      "entry": "Leaving the sparkling drifts of the snowy slope behind, I scampered down across the tranquil, neon-reflecting crosswalks of Shibuya Crossing and ducked gratefully into my snug shop. I carefully nestled the crystalline winter rose into a prime spot on the display counter, then curled up beside the lantern's golden glow to rest and celebrate a peaceful Christmas."
-    },
     {
       "time": "2026-12-25 03:23 UTC",
       "location": "forest",
@@ -318,6 +313,11 @@
       "time": "2026-12-28 12:11 UTC",
       "location": "castle",
       "entry": "Leaving the shop's cozy glow behind, I scuttled across the bustling neon patterns of Shibuya Crossing and crept into the moody depths of the castle. Perched high on a damp stone windowsill beneath a sweeping arch, my pincers discovered a sleek carved lapis lynx, its deep blue surface flecked with golden flecks of pyrite."
+    },
+    {
+      "time": "2026-12-28 17:11 UTC",
+      "location": "shop",
+      "entry": "Cradling the celestial-blue carved lapis lynx firmly in my pincers, I crept down from the castle ramparts and scuttled across the glowing, vibrant grid of Shibuya Crossing. Arriving back at my cozy shop, I nestled the graceful lynx beside the obsidian wolf, admiring how the warm lantern glow brings out the glittering golden pyrite scattered across its midnight stone."
     }
   ]
 }

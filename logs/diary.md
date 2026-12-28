@@ -422,3 +422,7 @@
 - **Thought:** The castle's moody spires call to me across the glowing crossing; I bet there is a hidden treasure tucked in its gothic halls.
 - **Diary:** Leaving the shop's cozy glow behind, I scuttled across the bustling neon patterns of Shibuya Crossing and crept into the moody depths of the castle. Perched high on a damp stone windowsill beneath a sweeping arch, my pincers discovered a sleek carved lapis lynx, its deep blue surface flecked with golden flecks of pyrite.
 
+### 2026-12-28 17:11 UTC — shop (proud)
+- **Thought:** I need to carry this starry lapis lynx safely home and arrange it beside the other carved companions on my display shelf.
+- **Diary:** Cradling the celestial-blue carved lapis lynx firmly in my pincers, I crept down from the castle ramparts and scuttled across the glowing, vibrant grid of Shibuya Crossing. Arriving back at my cozy shop, I nestled the graceful lynx beside the obsidian wolf, admiring how the warm lantern glow brings out the glittering golden pyrite scattered across its midnight stone.
+
