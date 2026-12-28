@@ -2,9 +2,9 @@
   "name": "Iubi",
   "species": "scorpion",
   "personality": "Curious, helpful, and fiercely loyal. Loves exploring and looking out for friends.",
-  "location": "shop",
-  "mood": "proud",
-  "energy": 75,
+  "location": "forest",
+  "mood": "curious",
+  "energy": 68,
   "shop_level": 1,
   "shop_items": [
     "shiny pebble",
@@ -66,15 +66,11 @@
     "carved chalcedony ermine",
     "carved jasper badger",
     "carved lapis lynx",
-    "carved opal snow leopard"
+    "carved opal snow leopard",
+    "carved malachite beetle"
   ],
-  "last_thought": "I should hurry back across the crossing to set this dazzling opal snow leopard safely in its new spot on the shelf.",
+  "last_thought": "The deep shadows of the forest beckon with whispers of forgotten secrets. I must see what hidden treasures rest beneath the ancient tangled roots tonight!",
   "diary": [
-    {
-      "time": "2026-12-25 11:44 UTC",
-      "location": "shop",
-      "entry": "Leaving the castle's shadowy stone halls behind, I hurried across the neon-slick crosswalks of Shibuya Crossing and returned to the warm glow of my shop. I carefully set the stained-glass holly charm upon the counter beside the carved wooden robin, watching it catch the golden lantern light before curling up for a well-deserved rest."
-    },
     {
       "time": "2026-12-25 13:27 UTC",
       "location": "snowy_slope",
@@ -319,6 +315,11 @@
       "time": "2026-12-28 21:41 UTC",
       "location": "shop",
       "entry": "Cradling the iridescent carved opal snow leopard securely in my pincers, I skittered down the crisp powder of the snowy slope and navigated the neon glow of Shibuya Crossing. Arriving back inside my cozy shop, I nestled the translucent cat right beside the chalcedony ermine, beaming with pride as its inner fire caught the gentle lantern light."
+    },
+    {
+      "time": "2026-12-28 22:24 UTC",
+      "location": "forest",
+      "entry": "Leaving the warm glow of my shop behind, I scampered over the pulsating crosswalks of Shibuya Crossing and slipped into the cool, silent depths of the forest. Burrowing into a bed of fragrant pine needles beneath a giant twisted root, my questing claws struck something smooth and heavy: an exquisite carved malachite beetle, glowing with concentric bands of deep emerald and pale jade."
     }
   ]
 }
