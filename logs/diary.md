@@ -414,3 +414,7 @@
 - **Thought:** Feeling thoroughly refreshed from my long nap, I'm excited to scuttle into the deep, misty forest to see what forgotten curiosities await.
 - **Diary:** Awakening with restored vigor, I darted out of the shop and skittered across the neon-lit expanse of Shibuya Crossing, plunging straight into the lush quiet of the forest. Deep within the hollow of a moss-draped cedar root, my claws uncovered a splendid carved jasper badger, polished smooth and banded with rich earthy tones.
 
+### 2026-12-28 08:18 UTC — shop (proud)
+- **Thought:** I'm carrying the carved jasper badger safely through the neon lights back to the shop. It'll look right at home tucked beside the brass tanuki!
+- **Diary:** Clasping the polished jasper badger firmly in my claws, I scuttled out from beneath the forest canopy and weaved through the bustling neon streams of Shibuya Crossing. Arriving back at my snug shop, I carefully set the stout little badger on the shelf next to the brass tanuki, watching the warm lantern light highlight its rich, earthy banding.
+
