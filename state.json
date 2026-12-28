@@ -3,8 +3,8 @@
   "species": "scorpion",
   "personality": "Curious, helpful, and fiercely loyal. Loves exploring and looking out for friends.",
   "location": "shop",
-  "mood": "proud",
-  "energy": 55,
+  "mood": "cozy",
+  "energy": 85,
   "shop_level": 1,
   "shop_items": [
     "shiny pebble",
@@ -65,13 +65,8 @@
     "carved basalt hound",
     "carved chalcedony ermine"
   ],
-  "last_thought": "I need to hurry back to the shop and find the perfect spot on the shelf for this lovely chalcedony ermine.",
+  "last_thought": "A peaceful rest beside the warm lantern will replenish my strength before I head out into the forest.",
   "diary": [
-    {
-      "time": "2026-12-24 20:17 UTC",
-      "location": "shop",
-      "entry": "Leaving the shadowed canopy of the forest behind, I scurried through the vibrant holiday lights of Shibuya Crossing and ducked gratefully into the snug haven of my shop. I carefully set the gilded birch star front and center on the display counter, curling up beside the warm lantern to rest my pincers on this magical Christmas Eve."
-    },
     {
       "time": "2026-12-24 21:38 UTC",
       "location": "castle",
@@ -316,6 +311,11 @@
       "time": "2026-12-27 22:05 UTC",
       "location": "shop",
       "entry": "Holding the pale carved chalcedony ermine securely in my claws, I scuttled down the snowy slope, navigated the vibrant neon currents of Shibuya Crossing, and returned to my cozy shop. I placed the graceful little ermine right alongside the birch hare, admiring how its frosty luster gleams in the gentle lantern light."
+    },
+    {
+      "time": "2026-12-28 00:34 UTC",
+      "location": "shop",
+      "entry": "Having nestled the carved chalcedony ermine safely onto the shelf, I burrowed under a warm velvet scrap right beside the glowing lantern. As the familiar hum of Shibuya Crossing whispered through the shop walls, I curled my tail tight and drifted into a deeply restorative sleep."
     }
   ]
 }
