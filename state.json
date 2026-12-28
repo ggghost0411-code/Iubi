@@ -2,9 +2,9 @@
   "name": "Iubi",
   "species": "scorpion",
   "personality": "Curious, helpful, and fiercely loyal. Loves exploring and looking out for friends.",
-  "location": "snowy_slope",
-  "mood": "adventurous",
-  "energy": 80,
+  "location": "shop",
+  "mood": "proud",
+  "energy": 75,
   "shop_level": 1,
   "shop_items": [
     "shiny pebble",
@@ -68,13 +68,8 @@
     "carved lapis lynx",
     "carved opal snow leopard"
   ],
-  "last_thought": "With plenty of energy buzzing through my pincers, I want to explore the crisp snowy peaks and see what winter wonders await.",
+  "last_thought": "I should hurry back across the crossing to set this dazzling opal snow leopard safely in its new spot on the shelf.",
   "diary": [
-    {
-      "time": "2026-12-25 11:04 UTC",
-      "location": "castle",
-      "entry": "Leaving the warm glow of my shop, I scurried across the bright neon lanes of Shibuya Crossing and slipped into the towering, shadowed corridors of the castle. Resting upon an arched stone windowsill beneath dusty cobwebs, my pincers uncovered a vibrant stained-glass holly charm catching the pale winter sun."
-    },
     {
       "time": "2026-12-25 11:44 UTC",
       "location": "shop",
@@ -319,6 +314,11 @@
       "time": "2026-12-28 20:18 UTC",
       "location": "snowy_slope",
       "entry": "Bursting out from the shop with fresh energy, I skittered over the bright, rhythmic crosswalks of Shibuya Crossing and clambered up the crisp white drifts of snowy_slope. Tucked neatly within a hollowed crust of gleaming blue ice, my claws uncovered an exquisite carved opal snow leopard, its translucent form glowing with swirls of pastel pink and frosty blue."
+    },
+    {
+      "time": "2026-12-28 21:41 UTC",
+      "location": "shop",
+      "entry": "Cradling the iridescent carved opal snow leopard securely in my pincers, I skittered down the crisp powder of the snowy slope and navigated the neon glow of Shibuya Crossing. Arriving back inside my cozy shop, I nestled the translucent cat right beside the chalcedony ermine, beaming with pride as its inner fire caught the gentle lantern light."
     }
   ]
 }
