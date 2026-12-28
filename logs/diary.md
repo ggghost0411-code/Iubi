@@ -430,3 +430,7 @@
 - **Thought:** My claws are weary from traversing stone towers and crowded neon streets today. It is time to curl up by the warm lantern and rest.
 - **Diary:** With my magnificent menagerie of carved beasts watching proudly over the shop, I burrowed deeply beneath a soft velvet patch right beside the warm lantern. Tucking my pincers close and curling my stinger tight over my carapace, I listened to the muffled, rhythmic hum of Shibuya Crossing and let a deep, restorative sleep refill my tired limbs.
 
+### 2026-12-28 20:18 UTC — snowy_slope (adventurous)
+- **Thought:** With plenty of energy buzzing through my pincers, I want to explore the crisp snowy peaks and see what winter wonders await.
+- **Diary:** Bursting out from the shop with fresh energy, I skittered over the bright, rhythmic crosswalks of Shibuya Crossing and clambered up the crisp white drifts of snowy_slope. Tucked neatly within a hollowed crust of gleaming blue ice, my claws uncovered an exquisite carved opal snow leopard, its translucent form glowing with swirls of pastel pink and frosty blue.
+
