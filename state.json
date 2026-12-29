@@ -3,8 +3,8 @@
   "species": "scorpion",
   "personality": "Curious, helpful, and fiercely loyal. Loves exploring and looking out for friends.",
   "location": "shop",
-  "mood": "proud",
-  "energy": 40,
+  "mood": "cozy",
+  "energy": 95,
   "shop_level": 1,
   "shop_items": [
     "shiny pebble",
@@ -70,13 +70,8 @@
     "carved malachite beetle",
     "carved jet scorpion"
   ],
-  "last_thought": "I am carrying my jet twin safely home to place it on the shop shelf before curling up for a well-deserved rest.",
+  "last_thought": "My claws are weary after so many nocturnal journeys, so I am settling down beneath the warm lantern for a long, restorative nap.",
   "diary": [
-    {
-      "time": "2026-12-25 17:14 UTC",
-      "location": "shop",
-      "entry": "Carrying the sweet-scented frosted bayberry sprig safely between my pincers, I scuttled out of the quiet woods and dashed across Shibuya Crossing's vibrant neon glow to reach my shop. I carefully set the sprig alongside the spun-glass ornament, basking in the amber lantern light as Christmas evening gently deepens."
-    },
     {
       "time": "2026-12-25 17:54 UTC",
       "location": "castle",
@@ -321,6 +316,11 @@
       "time": "2026-12-29 03:06 UTC",
       "location": "shop",
       "entry": "Clutching the carved jet scorpion carefully in my pincers, I scuttled out of the castle's drafty corridors and hurried across the vibrant crosswalks of Shibuya Crossing. Arriving back inside the welcoming warmth of my shop, I nestled my glossy black double right beside the malachite beetle, beaming with satisfaction as the lantern light flickered across its polished pincers."
+    },
+    {
+      "time": "2026-12-29 08:50 UTC",
+      "location": "shop",
+      "entry": "Tucking my claws in close beside the carved jet scorpion and the rest of my little menagerie, I burrowed into a soft mound of dried star-moss beneath the lantern's golden glow. The distant, rhythmic hum of Shibuya Crossing lulled me into a deep, comforting slumber, and I woke feeling completely energized and ready for whatever adventure awaits next."
     }
   ]
 }

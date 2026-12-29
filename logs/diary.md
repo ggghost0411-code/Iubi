@@ -454,3 +454,7 @@
 - **Thought:** I am carrying my jet twin safely home to place it on the shop shelf before curling up for a well-deserved rest.
 - **Diary:** Clutching the carved jet scorpion carefully in my pincers, I scuttled out of the castle's drafty corridors and hurried across the vibrant crosswalks of Shibuya Crossing. Arriving back inside the welcoming warmth of my shop, I nestled my glossy black double right beside the malachite beetle, beaming with satisfaction as the lantern light flickered across its polished pincers.
 
+### 2026-12-29 08:50 UTC — shop (cozy)
+- **Thought:** My claws are weary after so many nocturnal journeys, so I am settling down beneath the warm lantern for a long, restorative nap.
+- **Diary:** Tucking my claws in close beside the carved jet scorpion and the rest of my little menagerie, I burrowed into a soft mound of dried star-moss beneath the lantern's golden glow. The distant, rhythmic hum of Shibuya Crossing lulled me into a deep, comforting slumber, and I woke feeling completely energized and ready for whatever adventure awaits next.
+
