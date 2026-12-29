@@ -486,3 +486,7 @@
 - **Thought:** I need to bring this fiery carnelian salamander back to my shop and give it a cozy spot beside the others.
 - **Diary:** Holding the carved carnelian salamander securely aloft in my pincers, I scuttled out of the castle's shadowy ramparts and scurried swiftly across the luminous expanse of Shibuya Crossing. Back inside the safe warmth of my cozy shop, I arranged the fiery orange salamander beside my jade treefrog and amethyst hedgehog, thrilled by how its warm glow flickers cheerily in the lantern light.
 
+### 2026-12-29 23:37 UTC — snowy_slope (adventurous)
+- **Thought:** The crisp winter air is calling to me from across the crossing! I want to explore the fresh drifts on the snowy slope and see what frosty treasures might be waiting.
+- **Diary:** Leaving the snug sanctuary of my shop, I skittered over the bright, buzzing scrambles of Shibuya Crossing and began clambering up the powdery banks of the snowy slope. Tucked into an alcove of sparkling blue rime beneath a wind-bent fir, my claws uncovered a delightful find: a carved fluorite penguin, its translucent teal and violet bands shimmering brilliantly against the pristine white snow.
+
