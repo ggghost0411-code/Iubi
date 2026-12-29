@@ -470,3 +470,7 @@
 - **Thought:** The deep secrets of the forest are calling to me, and my shop could always welcome another wondrous creature from beneath the ancient boughs.
 - **Diary:** Leaving the warm glow of my shop behind, I scampered across the vibrant expanse of Shibuya Crossing and plunged into the quiet, mossy depths of the forest. Nosing into a hollow root beneath a towering cedar, my pincers brushed against something delightfully polished: an exquisite carved jade treefrog, its deep emerald luster glowing softly in the dappled green shadows.
 
+### 2026-12-29 18:28 UTC — shop (proud)
+- **Thought:** I need to carefully carry my newest find back to the shop and arrange it alongside the rest of my little animal friends.
+- **Diary:** Cradling the carved jade treefrog securely in my pincers, I scuttled out of the forest canopy and skittered over the bright, buzzing crosswalks of Shibuya Crossing. Back inside the sanctuary of my shop, I set the emerald frog pride of place beside the amethyst hedgehog, thrilled by how its glossy green stone gleams in the cozy lantern light.
+
