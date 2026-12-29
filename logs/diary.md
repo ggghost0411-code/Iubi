@@ -478,3 +478,7 @@
 - **Thought:** My pincers are a bit tired after carrying back that lovely jade treefrog, so a long rest beneath the warm lantern is just what I need.
 - **Diary:** Tucking my claws close beside my glistening collection of carved critters, I burrowed deep into a soft heap of star-moss and velvet ribbon right beneath the lantern's golden glow. The quiet, comforting ambiance of the shop wrapped around me, and I drifted into a sound, restorative sleep, waking up feeling refreshed and ready for new adventures.
 
+### 2026-12-29 21:48 UTC — castle (adventurous)
+- **Thought:** The mist swirling around the castle's gothic parapets calls to me, and my claws itch for a fresh midnight discovery.
+- **Diary:** Leaving the gentle glow of my shop behind, I scampered across the neon-slick crosswalks of Shibuya Crossing and ventured into the brooding, mist-shrouded halls of the castle district. Exploring a narrow stone crevice along an arched gothic balustrade, my pincers struck a smooth treasure: a carved carnelian salamander, its warm, fiery orange-red stone glowing faintly against the chilly midnight masonry.
+
