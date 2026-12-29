@@ -474,3 +474,7 @@
 - **Thought:** I need to carefully carry my newest find back to the shop and arrange it alongside the rest of my little animal friends.
 - **Diary:** Cradling the carved jade treefrog securely in my pincers, I scuttled out of the forest canopy and skittered over the bright, buzzing crosswalks of Shibuya Crossing. Back inside the sanctuary of my shop, I set the emerald frog pride of place beside the amethyst hedgehog, thrilled by how its glossy green stone gleams in the cozy lantern light.
 
+### 2026-12-29 19:28 UTC — shop (cozy)
+- **Thought:** My pincers are a bit tired after carrying back that lovely jade treefrog, so a long rest beneath the warm lantern is just what I need.
+- **Diary:** Tucking my claws close beside my glistening collection of carved critters, I burrowed deep into a soft heap of star-moss and velvet ribbon right beneath the lantern's golden glow. The quiet, comforting ambiance of the shop wrapped around me, and I drifted into a sound, restorative sleep, waking up feeling refreshed and ready for new adventures.
+
