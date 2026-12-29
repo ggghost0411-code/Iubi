@@ -458,3 +458,7 @@
 - **Thought:** My claws are weary after so many nocturnal journeys, so I am settling down beneath the warm lantern for a long, restorative nap.
 - **Diary:** Tucking my claws in close beside the carved jet scorpion and the rest of my little menagerie, I burrowed into a soft mound of dried star-moss beneath the lantern's golden glow. The distant, rhythmic hum of Shibuya Crossing lulled me into a deep, comforting slumber, and I woke feeling completely energized and ready for whatever adventure awaits next.
 
+### 2026-12-29 09:41 UTC — snowy_slope (adventurous)
+- **Thought:** The crisp mountain breeze drifting from the snowy slope is calling to me! I want to scamper up the drifts and see what wonders are buried beneath the sparkling crust.
+- **Diary:** Leaving the cozy lantern glow of my shop behind, I scampered over the shimmering crosswalks of Shibuya Crossing and bounded into the brisk white expanse of the snowy slope. Burrowing into a fresh powder drift beneath a frost-dusted hemlock, my claws struck something remarkably smooth and faceted: an exquisite carved amethyst hedgehog, its violet crystalline spines catching the dazzling winter morning light.
+

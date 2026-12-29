@@ -2,9 +2,9 @@
   "name": "Iubi",
   "species": "scorpion",
   "personality": "Curious, helpful, and fiercely loyal. Loves exploring and looking out for friends.",
-  "location": "shop",
-  "mood": "cozy",
-  "energy": 95,
+  "location": "snowy_slope",
+  "mood": "adventurous",
+  "energy": 80,
   "shop_level": 1,
   "shop_items": [
     "shiny pebble",
@@ -68,15 +68,11 @@
     "carved lapis lynx",
     "carved opal snow leopard",
     "carved malachite beetle",
-    "carved jet scorpion"
+    "carved jet scorpion",
+    "carved amethyst hedgehog"
   ],
-  "last_thought": "My claws are weary after so many nocturnal journeys, so I am settling down beneath the warm lantern for a long, restorative nap.",
+  "last_thought": "The crisp mountain breeze drifting from the snowy slope is calling to me! I want to scamper up the drifts and see what wonders are buried beneath the sparkling crust.",
   "diary": [
-    {
-      "time": "2026-12-25 17:54 UTC",
-      "location": "castle",
-      "entry": "Leaving the shop's warm lanterns behind, I skittered across the glowing crosswalks of Shibuya Crossing and ascended into the castle's shadowy stone halls. Perched atop an old carved gargoyle overlooking the frosted courtyard, I discovered a lovely tarnished silver mistletoe brooch gleaming under the pale moonlight."
-    },
     {
       "time": "2026-12-25 18:39 UTC",
       "location": "shop",
@@ -321,6 +317,11 @@
       "time": "2026-12-29 08:50 UTC",
       "location": "shop",
       "entry": "Tucking my claws in close beside the carved jet scorpion and the rest of my little menagerie, I burrowed into a soft mound of dried star-moss beneath the lantern's golden glow. The distant, rhythmic hum of Shibuya Crossing lulled me into a deep, comforting slumber, and I woke feeling completely energized and ready for whatever adventure awaits next."
+    },
+    {
+      "time": "2026-12-29 09:41 UTC",
+      "location": "snowy_slope",
+      "entry": "Leaving the cozy lantern glow of my shop behind, I scampered over the shimmering crosswalks of Shibuya Crossing and bounded into the brisk white expanse of the snowy slope. Burrowing into a fresh powder drift beneath a frost-dusted hemlock, my claws struck something remarkably smooth and faceted: an exquisite carved amethyst hedgehog, its violet crystalline spines catching the dazzling winter morning light."
     }
   ]
 }
