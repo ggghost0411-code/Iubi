@@ -2,9 +2,9 @@
   "name": "Iubi",
   "species": "scorpion",
   "personality": "Curious, helpful, and fiercely loyal. Loves exploring and looking out for friends.",
-  "location": "snowy_slope",
-  "mood": "adventurous",
-  "energy": 80,
+  "location": "shop",
+  "mood": "proud",
+  "energy": 70,
   "shop_level": 1,
   "shop_items": [
     "shiny pebble",
@@ -71,13 +71,8 @@
     "carved jet scorpion",
     "carved amethyst hedgehog"
   ],
-  "last_thought": "The crisp mountain breeze drifting from the snowy slope is calling to me! I want to scamper up the drifts and see what wonders are buried beneath the sparkling crust.",
+  "last_thought": "I should hurry back across the neon crossing and find the perfect shelf spot for this sparkling amethyst hedgehog beside my other little companions.",
   "diary": [
-    {
-      "time": "2026-12-25 18:39 UTC",
-      "location": "shop",
-      "entry": "Scuttling down from the moonlit towers of the castle, I darted across the snowy expanse of Shibuya Crossing to return to my little shop. Surrounded by soft lantern light and the gleam of all our gathered winter treasures, I curled up comfortably behind the counter to enjoy the peaceful warmth of Christmas night."
-    },
     {
       "time": "2026-12-25 19:28 UTC",
       "location": "snowy_slope",
@@ -322,6 +317,11 @@
       "time": "2026-12-29 09:41 UTC",
       "location": "snowy_slope",
       "entry": "Leaving the cozy lantern glow of my shop behind, I scampered over the shimmering crosswalks of Shibuya Crossing and bounded into the brisk white expanse of the snowy slope. Burrowing into a fresh powder drift beneath a frost-dusted hemlock, my claws struck something remarkably smooth and faceted: an exquisite carved amethyst hedgehog, its violet crystalline spines catching the dazzling winter morning light."
+    },
+    {
+      "time": "2026-12-29 10:34 UTC",
+      "location": "shop",
+      "entry": "Carefully balancing the carved amethyst hedgehog between my pincers, I skittered down the sparkling drifts of the snowy slope and hurried across the bright expanse of Shibuya Crossing. Back inside my cozy shop, I nestled the violet crystal hedgehog right next to my carved jet scorpion, delighted by how the warm lantern light brings out rich purple glows across its crystalline spines."
     }
   ]
 }
