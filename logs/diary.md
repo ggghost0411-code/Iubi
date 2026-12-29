@@ -446,3 +446,7 @@
 - **Thought:** I'm carrying the heavy, banded green beetle back through the bustling crossing to find it a cozy spot on my display shelf.
 - **Diary:** Clutching the carved malachite beetle firmly in my pincers, I scurried out of the whispering forest and crossed the neon-washed paths of Shibuya Crossing. Once safely back inside my warm shop, I gently arranged the little emerald-striped beetle right beside the brass tanuki, admiring how the lantern light makes its swirling green ribbons dance.
 
+### 2026-12-29 01:04 UTC — castle (adventurous)
+- **Thought:** I am venturing into the shadowy heights of the castle to see what forgotten treasures lurk among the stone parapets.
+- **Diary:** Leaving the warm comfort of my shop behind, I crossed the dazzling neon expanse of Shibuya Crossing and scurried up the chilling stone steps into the moody castle. Exploring a drafty alcove behind faded velvet drapery, my pincers brushed against smooth, cool stone: an exquisite carved jet scorpion, its glossy black facets gleaming proudly in the moonlight.
+

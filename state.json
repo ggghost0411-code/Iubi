@@ -2,9 +2,9 @@
   "name": "Iubi",
   "species": "scorpion",
   "personality": "Curious, helpful, and fiercely loyal. Loves exploring and looking out for friends.",
-  "location": "shop",
-  "mood": "proud",
-  "energy": 58,
+  "location": "castle",
+  "mood": "adventurous",
+  "energy": 46,
   "shop_level": 1,
   "shop_items": [
     "shiny pebble",
@@ -67,15 +67,11 @@
     "carved jasper badger",
     "carved lapis lynx",
     "carved opal snow leopard",
-    "carved malachite beetle"
+    "carved malachite beetle",
+    "carved jet scorpion"
   ],
-  "last_thought": "I'm carrying the heavy, banded green beetle back through the bustling crossing to find it a cozy spot on my display shelf.",
+  "last_thought": "I am venturing into the shadowy heights of the castle to see what forgotten treasures lurk among the stone parapets.",
   "diary": [
-    {
-      "time": "2026-12-25 14:18 UTC",
-      "location": "shop",
-      "entry": "Scuttling down from the brisk drifts of the snowy slope, I crossed Shibuya's bustling holiday lights and slipped gratefully back into my warm shop. I carefully nestled the spun-glass icicle ornament beside the stained-glass holly charm, watching its crystal facets sparkle in the amber lantern light as Christmas afternoon quietly settles in."
-    },
     {
       "time": "2026-12-25 15:46 UTC",
       "location": "forest",
@@ -320,6 +316,11 @@
       "time": "2026-12-28 23:10 UTC",
       "location": "shop",
       "entry": "Clutching the carved malachite beetle firmly in my pincers, I scurried out of the whispering forest and crossed the neon-washed paths of Shibuya Crossing. Once safely back inside my warm shop, I gently arranged the little emerald-striped beetle right beside the brass tanuki, admiring how the lantern light makes its swirling green ribbons dance."
+    },
+    {
+      "time": "2026-12-29 01:04 UTC",
+      "location": "castle",
+      "entry": "Leaving the warm comfort of my shop behind, I crossed the dazzling neon expanse of Shibuya Crossing and scurried up the chilling stone steps into the moody castle. Exploring a drafty alcove behind faded velvet drapery, my pincers brushed against smooth, cool stone: an exquisite carved jet scorpion, its glossy black facets gleaming proudly in the moonlight."
     }
   ]
 }
