@@ -466,3 +466,7 @@
 - **Thought:** I should hurry back across the neon crossing and find the perfect shelf spot for this sparkling amethyst hedgehog beside my other little companions.
 - **Diary:** Carefully balancing the carved amethyst hedgehog between my pincers, I skittered down the sparkling drifts of the snowy slope and hurried across the bright expanse of Shibuya Crossing. Back inside my cozy shop, I nestled the violet crystal hedgehog right next to my carved jet scorpion, delighted by how the warm lantern light brings out rich purple glows across its crystalline spines.
 
+### 2026-12-29 13:28 UTC — forest (adventurous)
+- **Thought:** The deep secrets of the forest are calling to me, and my shop could always welcome another wondrous creature from beneath the ancient boughs.
+- **Diary:** Leaving the warm glow of my shop behind, I scampered across the vibrant expanse of Shibuya Crossing and plunged into the quiet, mossy depths of the forest. Nosing into a hollow root beneath a towering cedar, my pincers brushed against something delightfully polished: an exquisite carved jade treefrog, its deep emerald luster glowing softly in the dappled green shadows.
+
