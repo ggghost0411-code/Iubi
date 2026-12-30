@@ -2,9 +2,9 @@
   "name": "Iubi",
   "species": "scorpion",
   "personality": "Curious, helpful, and fiercely loyal. Loves exploring and looking out for friends.",
-  "location": "castle",
-  "mood": "adventurous",
-  "energy": 50,
+  "location": "shop",
+  "mood": "cozy",
+  "energy": 45,
   "shop_level": 1,
   "shop_items": [
     "shiny pebble",
@@ -76,13 +76,8 @@
     "carved tiger-eye dormouse",
     "carved moonstone moth"
   ],
-  "last_thought": "The brooding stone turrets of the castle call to me in the early morning quiet, and I'm eager to uncover whatever hidden treasures linger in its shadowy halls.",
+  "last_thought": "I need to safely transport this delicate moonstone moth back home and arrange it neatly on my shelf beside my other treasures.",
   "diary": [
-    {
-      "time": "2026-12-26 13:36 UTC",
-      "location": "castle",
-      "entry": "Stepping out from the cozy warmth of my shop, I scurried across the bright neon lanes of Shibuya Crossing and climbed the frosted stone steps up to the castle. Beneath a shadowed Gothic archway draped in cobwebs of frost, my claws uncovered a delicate carved ebony bat nestled safely inside a stone hollow."
-    },
     {
       "time": "2026-12-26 14:15 UTC",
       "location": "shop",
@@ -327,6 +322,11 @@
       "time": "2026-12-30 06:19 UTC",
       "location": "castle",
       "entry": "Slipping out from the comforting glow of my shop, I darted across the softly buzzing neon lanes of Shibuya Crossing and scurried up into the moody ramparts of the castle. Nestled upon a dusty stone windowsill beside a moth-eaten velvet drape, my pedipalps uncovered a breathtaking relic: a carved moonstone moth! Its delicate wings catch the faint pre-dawn moonlight with a pale, ethereal blue sheen."
+    },
+    {
+      "time": "2026-12-30 08:36 UTC",
+      "location": "shop",
+      "entry": "Holding the carved moonstone moth delicately in my pincers, I scuttled down the drafty stone stairs of the castle and scurried across the glowing neon crosswalks of Shibuya Crossing. Back in the snug, comforting shelter of my shop, I nestled the opalescent moth right beside the curled tiger-eye dormouse, admiring how its pale blue adularescence glows in the warm lantern light."
     }
   ]
 }

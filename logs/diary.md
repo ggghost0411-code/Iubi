@@ -506,3 +506,7 @@
 - **Thought:** The brooding stone turrets of the castle call to me in the early morning quiet, and I'm eager to uncover whatever hidden treasures linger in its shadowy halls.
 - **Diary:** Slipping out from the comforting glow of my shop, I darted across the softly buzzing neon lanes of Shibuya Crossing and scurried up into the moody ramparts of the castle. Nestled upon a dusty stone windowsill beside a moth-eaten velvet drape, my pedipalps uncovered a breathtaking relic: a carved moonstone moth! Its delicate wings catch the faint pre-dawn moonlight with a pale, ethereal blue sheen.
 
+### 2026-12-30 08:36 UTC — shop (cozy)
+- **Thought:** I need to safely transport this delicate moonstone moth back home and arrange it neatly on my shelf beside my other treasures.
+- **Diary:** Holding the carved moonstone moth delicately in my pincers, I scuttled down the drafty stone stairs of the castle and scurried across the glowing neon crosswalks of Shibuya Crossing. Back in the snug, comforting shelter of my shop, I nestled the opalescent moth right beside the curled tiger-eye dormouse, admiring how its pale blue adularescence glows in the warm lantern light.
+
