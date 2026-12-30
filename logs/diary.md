@@ -502,3 +502,7 @@
 - **Thought:** I'm heading back to my warm shop to safely display my newly found tiger-eye dormouse and rest my tired pincers.
 - **Diary:** Cradling the chatoyant tiger-eye dormouse securely in my pincers, I scurried out of the misty forest shadows and scampered across the neon radiance of Shibuya Crossing. Arriving back at my snug shop, I carefully set the sleeping dormouse upon the polished cedar shelf alongside my carved fluorite penguin. Watching its silky amber bands catch the amber lantern light fills my heart with peaceful satisfaction as I curl up for a well-deserved rest.
 
+### 2026-12-30 06:19 UTC — castle (adventurous)
+- **Thought:** The brooding stone turrets of the castle call to me in the early morning quiet, and I'm eager to uncover whatever hidden treasures linger in its shadowy halls.
+- **Diary:** Slipping out from the comforting glow of my shop, I darted across the softly buzzing neon lanes of Shibuya Crossing and scurried up into the moody ramparts of the castle. Nestled upon a dusty stone windowsill beside a moth-eaten velvet drape, my pedipalps uncovered a breathtaking relic: a carved moonstone moth! Its delicate wings catch the faint pre-dawn moonlight with a pale, ethereal blue sheen.
+

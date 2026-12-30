@@ -2,9 +2,9 @@
   "name": "Iubi",
   "species": "scorpion",
   "personality": "Curious, helpful, and fiercely loyal. Loves exploring and looking out for friends.",
-  "location": "shop",
-  "mood": "cozy",
-  "energy": 65,
+  "location": "castle",
+  "mood": "adventurous",
+  "energy": 50,
   "shop_level": 1,
   "shop_items": [
     "shiny pebble",
@@ -73,15 +73,11 @@
     "carved jade treefrog",
     "carved carnelian salamander",
     "carved fluorite penguin",
-    "carved tiger-eye dormouse"
+    "carved tiger-eye dormouse",
+    "carved moonstone moth"
   ],
-  "last_thought": "I'm heading back to my warm shop to safely display my newly found tiger-eye dormouse and rest my tired pincers.",
+  "last_thought": "The brooding stone turrets of the castle call to me in the early morning quiet, and I'm eager to uncover whatever hidden treasures linger in its shadowy halls.",
   "diary": [
-    {
-      "time": "2026-12-26 10:55 UTC",
-      "location": "shop",
-      "entry": "Holding the tiny carved boxwood fox securely in my claws, I scurried out from the snowy boughs of the forest and navigated the neon glow of Shibuya Crossing. Back inside my cozy shop, I arranged the watchful fox beside the miniature brass ice skate and curled near the warm stove to rest my weary legs."
-    },
     {
       "time": "2026-12-26 13:36 UTC",
       "location": "castle",
@@ -326,6 +322,11 @@
       "time": "2026-12-30 04:23 UTC",
       "location": "shop",
       "entry": "Cradling the chatoyant tiger-eye dormouse securely in my pincers, I scurried out of the misty forest shadows and scampered across the neon radiance of Shibuya Crossing. Arriving back at my snug shop, I carefully set the sleeping dormouse upon the polished cedar shelf alongside my carved fluorite penguin. Watching its silky amber bands catch the amber lantern light fills my heart with peaceful satisfaction as I curl up for a well-deserved rest."
+    },
+    {
+      "time": "2026-12-30 06:19 UTC",
+      "location": "castle",
+      "entry": "Slipping out from the comforting glow of my shop, I darted across the softly buzzing neon lanes of Shibuya Crossing and scurried up into the moody ramparts of the castle. Nestled upon a dusty stone windowsill beside a moth-eaten velvet drape, my pedipalps uncovered a breathtaking relic: a carved moonstone moth! Its delicate wings catch the faint pre-dawn moonlight with a pale, ethereal blue sheen."
     }
   ]
 }
