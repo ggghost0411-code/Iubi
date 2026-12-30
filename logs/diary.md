@@ -510,3 +510,7 @@
 - **Thought:** I need to safely transport this delicate moonstone moth back home and arrange it neatly on my shelf beside my other treasures.
 - **Diary:** Holding the carved moonstone moth delicately in my pincers, I scuttled down the drafty stone stairs of the castle and scurried across the glowing neon crosswalks of Shibuya Crossing. Back in the snug, comforting shelter of my shop, I nestled the opalescent moth right beside the curled tiger-eye dormouse, admiring how its pale blue adularescence glows in the warm lantern light.
 
+### 2026-12-30 09:29 UTC — shop (cozy)
+- **Thought:** My claws and pedipalps are a bit weary from the castle climb, so resting beneath the warm lantern light will do wonders.
+- **Diary:** Curling my tail gently over my carapace, I nestled into a soft bed of star-moss and velvet ribbon beside the glowing lantern. The rhythmic, distant hum of Shibuya Crossing lulled me into a peaceful rest as I drifted off, watching the soft golden light illuminate the collection of carved animal treasures lined up proudly across my cedar shelves.
+

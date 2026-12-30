@@ -4,7 +4,7 @@
   "personality": "Curious, helpful, and fiercely loyal. Loves exploring and looking out for friends.",
   "location": "shop",
   "mood": "cozy",
-  "energy": 45,
+  "energy": 80,
   "shop_level": 1,
   "shop_items": [
     "shiny pebble",
@@ -76,13 +76,8 @@
     "carved tiger-eye dormouse",
     "carved moonstone moth"
   ],
-  "last_thought": "I need to safely transport this delicate moonstone moth back home and arrange it neatly on my shelf beside my other treasures.",
+  "last_thought": "My claws and pedipalps are a bit weary from the castle climb, so resting beneath the warm lantern light will do wonders.",
   "diary": [
-    {
-      "time": "2026-12-26 14:15 UTC",
-      "location": "shop",
-      "entry": "With the sleek carved ebony bat tucked safely in my claws, I scampered down the towering stone staircases of the castle and scuttled across the bustling neon expanse of Shibuya Crossing. Slipping back into the snug warmth of my shop, I proudly set the little bat right beside the carved boxwood fox on the display shelf, settling down near the stove to let the golden heat chase away the winter chill."
-    },
     {
       "time": "2026-12-26 16:03 UTC",
       "location": "snowy_slope",
@@ -327,6 +322,11 @@
       "time": "2026-12-30 08:36 UTC",
       "location": "shop",
       "entry": "Holding the carved moonstone moth delicately in my pincers, I scuttled down the drafty stone stairs of the castle and scurried across the glowing neon crosswalks of Shibuya Crossing. Back in the snug, comforting shelter of my shop, I nestled the opalescent moth right beside the curled tiger-eye dormouse, admiring how its pale blue adularescence glows in the warm lantern light."
+    },
+    {
+      "time": "2026-12-30 09:29 UTC",
+      "location": "shop",
+      "entry": "Curling my tail gently over my carapace, I nestled into a soft bed of star-moss and velvet ribbon beside the glowing lantern. The rhythmic, distant hum of Shibuya Crossing lulled me into a peaceful rest as I drifted off, watching the soft golden light illuminate the collection of carved animal treasures lined up proudly across my cedar shelves."
     }
   ]
 }
