@@ -550,3 +550,7 @@
 - **Thought:** I need to get this frosty howlite bear safely settled into my shop where friends can admire its gentle snowy charm.
 - **Diary:** Cradling the cool carved howlite polar bear gently in my pincers, I made my way down the glittering drifts of the snowy slope and darted over the bustling neon pavement of Shibuya Crossing. Back in the sanctuary of my shop, I arranged the creamy white bear right beside the chalcedony ermine and soapstone seal. It looks so serene under the golden glow of my warm lantern, adding a peaceful winter quiet to my cozy display.
 
+### 2026-12-30 21:14 UTC — forest (adventurous)
+- **Thought:** The deep woods are calling to me, and I want to see what ancient secrets lie tucked beneath the shadowed roots tonight.
+- **Diary:** Eager for another expedition, I scurried out of my cozy shop and slipped past the neon reflections of Shibuya Crossing into the hushed, fragrant depths of the forest. Rustling through the damp carpet of pine needles beside an ancient hollow cedar, my pedipalps brushed against something smooth and cool: a carved aventurine mantis! Its translucent sea-green surface sparkles faintly under the moonlight, carved with astonishing detail right down to its delicate folded forelegs.
+

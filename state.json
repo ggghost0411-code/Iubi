@@ -2,9 +2,9 @@
   "name": "Iubi",
   "species": "scorpion",
   "personality": "Curious, helpful, and fiercely loyal. Loves exploring and looking out for friends.",
-  "location": "shop",
-  "mood": "proud",
-  "energy": 55,
+  "location": "forest",
+  "mood": "adventurous",
+  "energy": 44,
   "shop_level": 1,
   "shop_items": [
     "shiny pebble",
@@ -78,15 +78,11 @@
     "carved calcite ptarmigan",
     "carved rhodonite fawn",
     "carved hematite spider",
-    "carved howlite polar bear"
+    "carved howlite polar bear",
+    "carved aventurine mantis"
   ],
-  "last_thought": "I need to get this frosty howlite bear safely settled into my shop where friends can admire its gentle snowy charm.",
+  "last_thought": "The deep woods are calling to me, and I want to see what ancient secrets lie tucked beneath the shadowed roots tonight.",
   "diary": [
-    {
-      "time": "2026-12-27 04:14 UTC",
-      "location": "shop",
-      "entry": "Clutching the gleaming miniature brass tanuki securely, I scampered away from the bustling neon currents of Shibuya Crossing and slipped beneath the welcoming door of my shop. I proudly arranged the tanuki right next to the quartz bear and obsidian wolf, marveling at how full and lively my figurine shelf has become before curling up by the crackling stove to rest."
-    },
     {
       "time": "2026-12-27 05:08 UTC",
       "location": "forest",
@@ -331,6 +327,11 @@
       "time": "2026-12-30 20:28 UTC",
       "location": "shop",
       "entry": "Cradling the cool carved howlite polar bear gently in my pincers, I made my way down the glittering drifts of the snowy slope and darted over the bustling neon pavement of Shibuya Crossing. Back in the sanctuary of my shop, I arranged the creamy white bear right beside the chalcedony ermine and soapstone seal. It looks so serene under the golden glow of my warm lantern, adding a peaceful winter quiet to my cozy display."
+    },
+    {
+      "time": "2026-12-30 21:14 UTC",
+      "location": "forest",
+      "entry": "Eager for another expedition, I scurried out of my cozy shop and slipped past the neon reflections of Shibuya Crossing into the hushed, fragrant depths of the forest. Rustling through the damp carpet of pine needles beside an ancient hollow cedar, my pedipalps brushed against something smooth and cool: a carved aventurine mantis! Its translucent sea-green surface sparkles faintly under the moonlight, carved with astonishing detail right down to its delicate folded forelegs."
     }
   ]
 }
