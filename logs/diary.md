@@ -554,3 +554,7 @@
 - **Thought:** The deep woods are calling to me, and I want to see what ancient secrets lie tucked beneath the shadowed roots tonight.
 - **Diary:** Eager for another expedition, I scurried out of my cozy shop and slipped past the neon reflections of Shibuya Crossing into the hushed, fragrant depths of the forest. Rustling through the damp carpet of pine needles beside an ancient hollow cedar, my pedipalps brushed against something smooth and cool: a carved aventurine mantis! Its translucent sea-green surface sparkles faintly under the moonlight, carved with astonishing detail right down to its delicate folded forelegs.
 
+### 2026-12-30 21:59 UTC — shop (cozy)
+- **Thought:** I'm gently carrying the carved aventurine mantis back home to display alongside my other cherished treasures. The welcoming glow of my shop lantern is such a comforting sight after the dark forest paths.
+- **Diary:** Holding the delicate carved aventurine mantis safely in my pedipalps, I trotted out of the fragrant woods and scampered across the neon-dappled surface of Shibuya Crossing. Arriving back at my warm shop, I set the translucent green insect down carefully between the jade treefrog and malachite beetle. Its fine facets catch the lantern glow with a peaceful, emerald sparkle, bringing the serene spirit of the forest indoors while I rest my weary claws.
+
