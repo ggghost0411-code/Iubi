@@ -522,3 +522,7 @@
 - **Thought:** I need to hurry back across the neon hub to tuck this delicate ptarmigan safely onto my display shelf.
 - **Diary:** Holding the carved calcite ptarmigan safely in my pincers, I scampered down the glittering drifts of the snowy slope and navigated the vibrant neon crosswalks of Shibuya Crossing. Returning to the snug warmth of my shop, I carefully settled the milky-white bird beside the carved moonstone moth. Its subtle crystalline sheen catches the golden lantern glow perfectly, adding a quiet winter grace to my collection.
 
+### 2026-12-30 12:34 UTC — forest (adventurous)
+- **Thought:** The dense forest whispers with ancient secrets beneath its misty canopy. I wonder what quiet marvel might be hiding among the roots today!
+- **Diary:** Leaving the comforting light of my shop behind, I scampered across Shibuya Crossing's gleaming lanes and ventured beneath the towering, moss-draped branches of the forest. Burrowing under a damp cradle of cedar roots, my claws brushed against a smooth, rosy marvel: a carved rhodonite fawn! Streaked with delicate black manganese veins through deep dusty pink, it looks as though it paused gracefully in the quiet woods.
+

@@ -2,9 +2,9 @@
   "name": "Iubi",
   "species": "scorpion",
   "personality": "Curious, helpful, and fiercely loyal. Loves exploring and looking out for friends.",
-  "location": "shop",
-  "mood": "proud",
-  "energy": 55,
+  "location": "forest",
+  "mood": "adventurous",
+  "energy": 42,
   "shop_level": 1,
   "shop_items": [
     "shiny pebble",
@@ -75,15 +75,11 @@
     "carved fluorite penguin",
     "carved tiger-eye dormouse",
     "carved moonstone moth",
-    "carved calcite ptarmigan"
+    "carved calcite ptarmigan",
+    "carved rhodonite fawn"
   ],
-  "last_thought": "I need to hurry back across the neon hub to tuck this delicate ptarmigan safely onto my display shelf.",
+  "last_thought": "The dense forest whispers with ancient secrets beneath its misty canopy. I wonder what quiet marvel might be hiding among the roots today!",
   "diary": [
-    {
-      "time": "2026-12-26 17:50 UTC",
-      "location": "forest",
-      "entry": "Leaving the comforting crackle of my shop's stove, I hurried across the glowing crosswalks of Shibuya Crossing and crept beneath the snowy canopy of the deep forest. Rooting gently among the frosted moss at the base of a great cedar, my claws unearthed a tiny carved cedar owl resting patiently in a hollow knot."
-    },
     {
       "time": "2026-12-26 19:13 UTC",
       "location": "shop",
@@ -328,6 +324,11 @@
       "time": "2026-12-30 11:50 UTC",
       "location": "shop",
       "entry": "Holding the carved calcite ptarmigan safely in my pincers, I scampered down the glittering drifts of the snowy slope and navigated the vibrant neon crosswalks of Shibuya Crossing. Returning to the snug warmth of my shop, I carefully settled the milky-white bird beside the carved moonstone moth. Its subtle crystalline sheen catches the golden lantern glow perfectly, adding a quiet winter grace to my collection."
+    },
+    {
+      "time": "2026-12-30 12:34 UTC",
+      "location": "forest",
+      "entry": "Leaving the comforting light of my shop behind, I scampered across Shibuya Crossing's gleaming lanes and ventured beneath the towering, moss-draped branches of the forest. Burrowing under a damp cradle of cedar roots, my claws brushed against a smooth, rosy marvel: a carved rhodonite fawn! Streaked with delicate black manganese veins through deep dusty pink, it looks as though it paused gracefully in the quiet woods."
     }
   ]
 }
