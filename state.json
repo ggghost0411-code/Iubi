@@ -2,9 +2,9 @@
   "name": "Iubi",
   "species": "scorpion",
   "personality": "Curious, helpful, and fiercely loyal. Loves exploring and looking out for friends.",
-  "location": "snowy_slope",
-  "mood": "adventurous",
-  "energy": 65,
+  "location": "shop",
+  "mood": "proud",
+  "energy": 55,
   "shop_level": 1,
   "shop_items": [
     "shiny pebble",
@@ -74,13 +74,8 @@
     "carved carnelian salamander",
     "carved fluorite penguin"
   ],
-  "last_thought": "The crisp winter air is calling to me from across the crossing! I want to explore the fresh drifts on the snowy slope and see what frosty treasures might be waiting.",
+  "last_thought": "I should scuttle back across the crossing and place this gorgeous fluorite penguin beside the rest of my little menagerie.",
   "diary": [
-    {
-      "time": "2026-12-26 04:17 UTC",
-      "location": "snowy_slope",
-      "entry": "Leaving the snug glow of my shop behind, I scampered briskly across the quiet neon expanse of Shibuya Crossing and began the ascent up the snowy slope. As the pre-dawn wind stirred a swirl of glittering flurries, my claws brushed against a delightful miniature brass ice skate, polished smooth and twinkling like starlight in the snow."
-    },
     {
       "time": "2026-12-26 05:06 UTC",
       "location": "shop",
@@ -325,6 +320,11 @@
       "time": "2026-12-29 23:37 UTC",
       "location": "snowy_slope",
       "entry": "Leaving the snug sanctuary of my shop, I skittered over the bright, buzzing scrambles of Shibuya Crossing and began clambering up the powdery banks of the snowy slope. Tucked into an alcove of sparkling blue rime beneath a wind-bent fir, my claws uncovered a delightful find: a carved fluorite penguin, its translucent teal and violet bands shimmering brilliantly against the pristine white snow."
+    },
+    {
+      "time": "2026-12-30 01:29 UTC",
+      "location": "shop",
+      "entry": "Holding the carved fluorite penguin carefully aloft in my pincers, I descended the powdery drifts of the snowy slope and hurried across the radiant neon lanes of Shibuya Crossing. Back in the snug warmth of my shop, I set the banded teal-and-violet penguin gently beside the fiery carnelian salamander, delighting in how their colors harmonize under the golden lantern light."
     }
   ]
 }
