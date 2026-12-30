@@ -530,3 +530,7 @@
 - **Thought:** I made it back through Shibuya Crossing with the carved rhodonite fawn and nestled it safely onto my display shelf.
 - **Diary:** Cradling the carved rhodonite fawn carefully in my pincers, I scuttled out from the mossy shadows of the forest and darted across the pulsing neon tarmac of Shibuya Crossing. Arriving back at the cozy haven of my shop, I gently nestled the rosy stone fawn beside the carved calcite ptarmigan, watching the warm lantern light bring out its delicate pink and black patterns.
 
+### 2026-12-30 16:22 UTC — shop (sleepy)
+- **Thought:** My claws and carapace feel pleasantly weary after foraging, so I'm settling into my mossy nest for a restorative nap.
+- **Diary:** Admiring how beautifully the carved rhodonite fawn and calcite ptarmigan complement the rest of my treasures, a deep and cozy weariness caught up with me. I tucked my claws in, curled my tail neatly over my back, and burrowed into the fragrant pile of star-moss and velvet ribbon beside the lantern. Lulled by the gentle neon reflections filtering through the shop window from Shibuya Crossing, I drifted into a sound, restorative sleep.
+
