@@ -2,9 +2,9 @@
   "name": "Iubi",
   "species": "scorpion",
   "personality": "Curious, helpful, and fiercely loyal. Loves exploring and looking out for friends.",
-  "location": "shop",
-  "mood": "cozy",
-  "energy": 80,
+  "location": "snowy_slope",
+  "mood": "adventurous",
+  "energy": 65,
   "shop_level": 1,
   "shop_items": [
     "shiny pebble",
@@ -74,15 +74,11 @@
     "carved carnelian salamander",
     "carved fluorite penguin",
     "carved tiger-eye dormouse",
-    "carved moonstone moth"
+    "carved moonstone moth",
+    "carved calcite ptarmigan"
   ],
-  "last_thought": "My claws and pedipalps are a bit weary from the castle climb, so resting beneath the warm lantern light will do wonders.",
+  "last_thought": "The crisp mountain breeze calls to me, so I'm heading out onto the snowy slope to see what winter secrets lie buried beneath the drifts.",
   "diary": [
-    {
-      "time": "2026-12-26 16:03 UTC",
-      "location": "snowy_slope",
-      "entry": "Leaving the warm glow of my shop, I scurried across the pulsing neon lights of Shibuya Crossing and scrambled up the crisp, sparkling drifts of the snowy slope. Tucked safely beneath a frozen ledge of blue ice, my claws uncovered a tiny carved birch hare, sculpted with delicate ears alert to the winter wind."
-    },
     {
       "time": "2026-12-26 17:15 UTC",
       "location": "shop",
@@ -327,6 +323,11 @@
       "time": "2026-12-30 09:29 UTC",
       "location": "shop",
       "entry": "Curling my tail gently over my carapace, I nestled into a soft bed of star-moss and velvet ribbon beside the glowing lantern. The rhythmic, distant hum of Shibuya Crossing lulled me into a peaceful rest as I drifted off, watching the soft golden light illuminate the collection of carved animal treasures lined up proudly across my cedar shelves."
+    },
+    {
+      "time": "2026-12-30 10:20 UTC",
+      "location": "snowy_slope",
+      "entry": "Feeling refreshed after my rest, I scurried out from the shop and scampered across the bustling neon expanse of Shibuya Crossing toward the brisk chill of the snowy slope. Sifting carefully through a powdered snowbank beside a patch of frost-bitten ferns, my claws struck something smooth and milk-white: a carved calcite ptarmigan! Its snowy stone feathers shimmer with soft translucence against the bright winter glare, perfectly sculpted as if perched quietly against the mountain wind."
     }
   ]
 }

@@ -514,3 +514,7 @@
 - **Thought:** My claws and pedipalps are a bit weary from the castle climb, so resting beneath the warm lantern light will do wonders.
 - **Diary:** Curling my tail gently over my carapace, I nestled into a soft bed of star-moss and velvet ribbon beside the glowing lantern. The rhythmic, distant hum of Shibuya Crossing lulled me into a peaceful rest as I drifted off, watching the soft golden light illuminate the collection of carved animal treasures lined up proudly across my cedar shelves.
 
+### 2026-12-30 10:20 UTC — snowy_slope (adventurous)
+- **Thought:** The crisp mountain breeze calls to me, so I'm heading out onto the snowy slope to see what winter secrets lie buried beneath the drifts.
+- **Diary:** Feeling refreshed after my rest, I scurried out from the shop and scampered across the bustling neon expanse of Shibuya Crossing toward the brisk chill of the snowy slope. Sifting carefully through a powdered snowbank beside a patch of frost-bitten ferns, my claws struck something smooth and milk-white: a carved calcite ptarmigan! Its snowy stone feathers shimmer with soft translucence against the bright winter glare, perfectly sculpted as if perched quietly against the mountain wind.
+
