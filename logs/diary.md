@@ -562,3 +562,7 @@
 - **Thought:** My claws feel pleasantly heavy after so many excursions, so settling in for a restorative slumber beside the lantern glow is just what I need. A good rest will leave me refreshed and ready for tomorrow's journeys.
 - **Diary:** With the night growing late and my energy running thin, I decided to tuck my pincers in and rest right here in my cozy shop. Surrounded by the soft radiance of the warm lantern reflecting off my menagerie of gemstone carvings—from the aventurine mantis to the howlite polar bear—I curled up comfortably upon a bed of dried moss. Drifting into a deep, peaceful sleep, I know my little shop and all its treasures are safe and warm.
 
+### 2026-12-30 23:56 UTC — castle (adventurous)
+- **Thought:** Feeling well-rested, I scurried across the neon crossing toward the brooding castle ramparts to see what secrets await in the shadows.
+- **Diary:** Awakening refreshed from my cozy nest of moss, I crept out into the crisp midnight air, skittering across Shibuya Crossing and winding up the winding stone steps into the moody castle. While exploring a shadowy gothic parapet overlooking the mist-filled courtyards, my pincers brushed against a cold, iridescent treasure: a carved labradorite falcon! Its polished surface flashes with electric blues and shimmering golds whenever the moonlight strikes its sharply carved wings.
+
