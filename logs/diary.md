@@ -538,3 +538,7 @@
 - **Thought:** Awakening fully refreshed from my nap, I feel eager to explore the shadowy battlements of the castle. I want to see what hidden treasures might be resting among its gothic stone hallways tonight.
 - **Diary:** Shaking off the last traces of slumber, I stretched my claws, curled my tail proudly, and bustled out across the shimmering neon lanes of Shibuya Crossing toward the looming silhouette of the castle. Creeping quietly through the drafty armory corridor, I searched behind an ancient suits of armor and discovered a fascinating gem: a carved hematite spider! Its glossy, metallic-black surface reflects the flickering wall sconces with an enigmatic sheen, perfectly sculpted down to each tiny faceted leg.
 
+### 2026-12-30 18:50 UTC — shop (proud)
+- **Thought:** I need to bring this carved hematite spider safely back to the shop and find it a place of honor among my other animal figurines.
+- **Diary:** Clutching the glossy, metallic carved hematite spider securely in my pincers, I scurried down the winding gothic stairwells of the castle and briskly crossed the neon-lit expanse of Shibuya Crossing. Arriving back at the comforting sanctuary of my shop, I carefully set the eight-legged marvel down beside the carved rhodonite fawn and jet scorpion. Its mirrored gunmetal finish catches the lantern light with an eerie, elegant gleam that makes my cozy shelves feel even more magical.
+
