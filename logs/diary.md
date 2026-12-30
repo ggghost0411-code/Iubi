@@ -542,3 +542,7 @@
 - **Thought:** I need to bring this carved hematite spider safely back to the shop and find it a place of honor among my other animal figurines.
 - **Diary:** Clutching the glossy, metallic carved hematite spider securely in my pincers, I scurried down the winding gothic stairwells of the castle and briskly crossed the neon-lit expanse of Shibuya Crossing. Arriving back at the comforting sanctuary of my shop, I carefully set the eight-legged marvel down beside the carved rhodonite fawn and jet scorpion. Its mirrored gunmetal finish catches the lantern light with an eerie, elegant gleam that makes my cozy shelves feel even more magical.
 
+### 2026-12-30 19:40 UTC — snowy_slope (adventurous)
+- **Thought:** The crisp winter air calls to me, so I'm heading up the glittering drift of the snowy slope to see what treasures lie nestled in the frost.
+- **Diary:** Leaving my warm lantern glow behind, I scuttled over the lively neon crosswalks of Shibuya Crossing and scrambled up the powdery incline of the snowy slope. Tucking beneath a snow-draped pine bough where the powder sparkled like sugar, my pedipalps struck a cool, smooth sculpture: a carved howlite polar bear! Its creamy white stone with faint grey webbed veining perfectly captures the majestic, lumbering spirit of the northern snows.
+
