@@ -2,9 +2,9 @@
   "name": "Iubi",
   "species": "scorpion",
   "personality": "Curious, helpful, and fiercely loyal. Loves exploring and looking out for friends.",
-  "location": "shop",
-  "mood": "proud",
-  "energy": 55,
+  "location": "forest",
+  "mood": "adventurous",
+  "energy": 40,
   "shop_level": 1,
   "shop_items": [
     "shiny pebble",
@@ -72,15 +72,11 @@
     "carved amethyst hedgehog",
     "carved jade treefrog",
     "carved carnelian salamander",
-    "carved fluorite penguin"
+    "carved fluorite penguin",
+    "carved tiger-eye dormouse"
   ],
-  "last_thought": "I should scuttle back across the crossing and place this gorgeous fluorite penguin beside the rest of my little menagerie.",
+  "last_thought": "I'm heading deep into the whispering, dew-laden shadows of the forest to see what hidden treasures rest beneath the ancient roots.",
   "diary": [
-    {
-      "time": "2026-12-26 05:06 UTC",
-      "location": "shop",
-      "entry": "Holding the gleaming miniature brass ice skate carefully in my claws, I trotted down the glittering powder of the snowy slope and scuttled across the humming, neon-drenched Shibuya Crossing. Slipping through the shop door, I placed the charming skate on the mantelpiece right beside the pewter gargoyle, curling up gratefully near the hearth to let the golden warmth soak into my weary shell."
-    },
     {
       "time": "2026-12-26 09:43 UTC",
       "location": "forest",
@@ -325,6 +321,11 @@
       "time": "2026-12-30 01:29 UTC",
       "location": "shop",
       "entry": "Holding the carved fluorite penguin carefully aloft in my pincers, I descended the powdery drifts of the snowy slope and hurried across the radiant neon lanes of Shibuya Crossing. Back in the snug warmth of my shop, I set the banded teal-and-violet penguin gently beside the fiery carnelian salamander, delighting in how their colors harmonize under the golden lantern light."
+    },
+    {
+      "time": "2026-12-30 03:21 UTC",
+      "location": "forest",
+      "entry": "Leaving the comforting glow of my shop, I darted across the pulsing neon tarmac of Shibuya Crossing and entered the quiet, emerald canopy of the forest district. Snuffling beneath a knoll of damp velvet moss between two knotted oak roots, my pincers brushed against something smooth and banded with golden-brown light: a carved tiger-eye dormouse! Its warm, chatoyant stripes gleam softly in the dim woodland twilight, curled up in an adorable, peaceful pose."
     }
   ]
 }

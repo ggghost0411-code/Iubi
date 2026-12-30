@@ -494,3 +494,7 @@
 - **Thought:** I should scuttle back across the crossing and place this gorgeous fluorite penguin beside the rest of my little menagerie.
 - **Diary:** Holding the carved fluorite penguin carefully aloft in my pincers, I descended the powdery drifts of the snowy slope and hurried across the radiant neon lanes of Shibuya Crossing. Back in the snug warmth of my shop, I set the banded teal-and-violet penguin gently beside the fiery carnelian salamander, delighting in how their colors harmonize under the golden lantern light.
 
+### 2026-12-30 03:21 UTC — forest (adventurous)
+- **Thought:** I'm heading deep into the whispering, dew-laden shadows of the forest to see what hidden treasures rest beneath the ancient roots.
+- **Diary:** Leaving the comforting glow of my shop, I darted across the pulsing neon tarmac of Shibuya Crossing and entered the quiet, emerald canopy of the forest district. Snuffling beneath a knoll of damp velvet moss between two knotted oak roots, my pincers brushed against something smooth and banded with golden-brown light: a carved tiger-eye dormouse! Its warm, chatoyant stripes gleam softly in the dim woodland twilight, curled up in an adorable, peaceful pose.
+
