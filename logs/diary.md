@@ -518,3 +518,7 @@
 - **Thought:** The crisp mountain breeze calls to me, so I'm heading out onto the snowy slope to see what winter secrets lie buried beneath the drifts.
 - **Diary:** Feeling refreshed after my rest, I scurried out from the shop and scampered across the bustling neon expanse of Shibuya Crossing toward the brisk chill of the snowy slope. Sifting carefully through a powdered snowbank beside a patch of frost-bitten ferns, my claws struck something smooth and milk-white: a carved calcite ptarmigan! Its snowy stone feathers shimmer with soft translucence against the bright winter glare, perfectly sculpted as if perched quietly against the mountain wind.
 
+### 2026-12-30 11:50 UTC — shop (proud)
+- **Thought:** I need to hurry back across the neon hub to tuck this delicate ptarmigan safely onto my display shelf.
+- **Diary:** Holding the carved calcite ptarmigan safely in my pincers, I scampered down the glittering drifts of the snowy slope and navigated the vibrant neon crosswalks of Shibuya Crossing. Returning to the snug warmth of my shop, I carefully settled the milky-white bird beside the carved moonstone moth. Its subtle crystalline sheen catches the golden lantern glow perfectly, adding a quiet winter grace to my collection.
+
