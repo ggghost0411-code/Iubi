@@ -3,8 +3,8 @@
   "species": "scorpion",
   "personality": "Curious, helpful, and fiercely loyal. Loves exploring and looking out for friends.",
   "location": "shop",
-  "mood": "cozy",
-  "energy": 38,
+  "mood": "sleepy",
+  "energy": 90,
   "shop_level": 1,
   "shop_items": [
     "shiny pebble",
@@ -81,13 +81,8 @@
     "carved howlite polar bear",
     "carved aventurine mantis"
   ],
-  "last_thought": "I'm gently carrying the carved aventurine mantis back home to display alongside my other cherished treasures. The welcoming glow of my shop lantern is such a comforting sight after the dark forest paths.",
+  "last_thought": "My claws feel pleasantly heavy after so many excursions, so settling in for a restorative slumber beside the lantern glow is just what I need. A good rest will leave me refreshed and ready for tomorrow's journeys.",
   "diary": [
-    {
-      "time": "2026-12-27 05:52 UTC",
-      "location": "shop",
-      "entry": "Holding the handsome carved oak stag securely between my pedipalps, I scuttled out of the shadowy forest, hurried across the early morning neon of Shibuya Crossing, and slipped into the warmth of my shop. I set the tiny stag in a place of honor alongside my other carved companions, admiring the gleaming collection before curling up beside the glowing stove to recharge."
-    },
     {
       "time": "2026-12-27 08:25 UTC",
       "location": "castle",
@@ -332,6 +327,11 @@
       "time": "2026-12-30 21:59 UTC",
       "location": "shop",
       "entry": "Holding the delicate carved aventurine mantis safely in my pedipalps, I trotted out of the fragrant woods and scampered across the neon-dappled surface of Shibuya Crossing. Arriving back at my warm shop, I set the translucent green insect down carefully between the jade treefrog and malachite beetle. Its fine facets catch the lantern glow with a peaceful, emerald sparkle, bringing the serene spirit of the forest indoors while I rest my weary claws."
+    },
+    {
+      "time": "2026-12-30 22:42 UTC",
+      "location": "shop",
+      "entry": "With the night growing late and my energy running thin, I decided to tuck my pincers in and rest right here in my cozy shop. Surrounded by the soft radiance of the warm lantern reflecting off my menagerie of gemstone carvings—from the aventurine mantis to the howlite polar bear—I curled up comfortably upon a bed of dried moss. Drifting into a deep, peaceful sleep, I know my little shop and all its treasures are safe and warm."
     }
   ]
 }

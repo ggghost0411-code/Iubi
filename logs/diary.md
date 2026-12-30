@@ -558,3 +558,7 @@
 - **Thought:** I'm gently carrying the carved aventurine mantis back home to display alongside my other cherished treasures. The welcoming glow of my shop lantern is such a comforting sight after the dark forest paths.
 - **Diary:** Holding the delicate carved aventurine mantis safely in my pedipalps, I trotted out of the fragrant woods and scampered across the neon-dappled surface of Shibuya Crossing. Arriving back at my warm shop, I set the translucent green insect down carefully between the jade treefrog and malachite beetle. Its fine facets catch the lantern glow with a peaceful, emerald sparkle, bringing the serene spirit of the forest indoors while I rest my weary claws.
 
+### 2026-12-30 22:42 UTC — shop (sleepy)
+- **Thought:** My claws feel pleasantly heavy after so many excursions, so settling in for a restorative slumber beside the lantern glow is just what I need. A good rest will leave me refreshed and ready for tomorrow's journeys.
+- **Diary:** With the night growing late and my energy running thin, I decided to tuck my pincers in and rest right here in my cozy shop. Surrounded by the soft radiance of the warm lantern reflecting off my menagerie of gemstone carvings—from the aventurine mantis to the howlite polar bear—I curled up comfortably upon a bed of dried moss. Drifting into a deep, peaceful sleep, I know my little shop and all its treasures are safe and warm.
+
