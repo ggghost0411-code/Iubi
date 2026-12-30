@@ -534,3 +534,7 @@
 - **Thought:** My claws and carapace feel pleasantly weary after foraging, so I'm settling into my mossy nest for a restorative nap.
 - **Diary:** Admiring how beautifully the carved rhodonite fawn and calcite ptarmigan complement the rest of my treasures, a deep and cozy weariness caught up with me. I tucked my claws in, curled my tail neatly over my back, and burrowed into the fragrant pile of star-moss and velvet ribbon beside the lantern. Lulled by the gentle neon reflections filtering through the shop window from Shibuya Crossing, I drifted into a sound, restorative sleep.
 
+### 2026-12-30 17:58 UTC — castle (adventurous)
+- **Thought:** Awakening fully refreshed from my nap, I feel eager to explore the shadowy battlements of the castle. I want to see what hidden treasures might be resting among its gothic stone hallways tonight.
+- **Diary:** Shaking off the last traces of slumber, I stretched my claws, curled my tail proudly, and bustled out across the shimmering neon lanes of Shibuya Crossing toward the looming silhouette of the castle. Creeping quietly through the drafty armory corridor, I searched behind an ancient suits of armor and discovered a fascinating gem: a carved hematite spider! Its glossy, metallic-black surface reflects the flickering wall sconces with an enigmatic sheen, perfectly sculpted down to each tiny faceted leg.
+

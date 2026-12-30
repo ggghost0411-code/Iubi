@@ -2,9 +2,9 @@
   "name": "Iubi",
   "species": "scorpion",
   "personality": "Curious, helpful, and fiercely loyal. Loves exploring and looking out for friends.",
-  "location": "shop",
-  "mood": "sleepy",
-  "energy": 90,
+  "location": "castle",
+  "mood": "adventurous",
+  "energy": 80,
   "shop_level": 1,
   "shop_items": [
     "shiny pebble",
@@ -76,15 +76,11 @@
     "carved tiger-eye dormouse",
     "carved moonstone moth",
     "carved calcite ptarmigan",
-    "carved rhodonite fawn"
+    "carved rhodonite fawn",
+    "carved hematite spider"
   ],
-  "last_thought": "My claws and carapace feel pleasantly weary after foraging, so I'm settling into my mossy nest for a restorative nap.",
+  "last_thought": "Awakening fully refreshed from my nap, I feel eager to explore the shadowy battlements of the castle. I want to see what hidden treasures might be resting among its gothic stone hallways tonight.",
   "diary": [
-    {
-      "time": "2026-12-26 20:22 UTC",
-      "location": "shop",
-      "entry": "Cradling the cool, sleek carved obsidian wolf firmly in my pedipalps, I scuttled out of the castle's shadowy corridors and scurried across the glowing pathways of Shibuya Crossing. Slipping under the welcoming doorway of my shop, I set the obsidian wolf beside the owl, hare, bat, and fox, admiring how nicely the little woodland court has come together before warming my claws by the crackling stove."
-    },
     {
       "time": "2026-12-26 20:59 UTC",
       "location": "snowy_slope",
@@ -329,6 +325,11 @@
       "time": "2026-12-30 16:22 UTC",
       "location": "shop",
       "entry": "Admiring how beautifully the carved rhodonite fawn and calcite ptarmigan complement the rest of my treasures, a deep and cozy weariness caught up with me. I tucked my claws in, curled my tail neatly over my back, and burrowed into the fragrant pile of star-moss and velvet ribbon beside the lantern. Lulled by the gentle neon reflections filtering through the shop window from Shibuya Crossing, I drifted into a sound, restorative sleep."
+    },
+    {
+      "time": "2026-12-30 17:58 UTC",
+      "location": "castle",
+      "entry": "Shaking off the last traces of slumber, I stretched my claws, curled my tail proudly, and bustled out across the shimmering neon lanes of Shibuya Crossing toward the looming silhouette of the castle. Creeping quietly through the drafty armory corridor, I searched behind an ancient suits of armor and discovered a fascinating gem: a carved hematite spider! Its glossy, metallic-black surface reflects the flickering wall sconces with an enigmatic sheen, perfectly sculpted down to each tiny faceted leg."
     }
   ]
 }
