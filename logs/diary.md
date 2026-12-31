@@ -586,3 +586,7 @@
 - **Thought:** I stretched my claws and felt a warm surge of vitality return after a long, peaceful nap in my moss nest.
 - **Diary:** I woke up thoroughly refreshed inside my warm shop, stretching each pincer into the soft morning light. The lanterns cast a gentle amber glow across all my collected treasures, especially the newly set turquoise kingfisher and selenite swan. With my energy fully restored and the final day of the year underway, I feel ready to greet whatever wonderful moments await us across Shibuya Crossing.
 
+### 2026-12-31 09:36 UTC — castle (adventurous)
+- **Thought:** The castle turrets look especially dramatic against the winter sky, and I'm eager to explore the shadowy corridors for hidden treasures.
+- **Diary:** Leaving the warm comfort of my shop behind, I scampered across Shibuya Crossing and climbed up toward the brooding arches of the castle. Beneath a heavy velvet drape in a cold stone corridor, my pincers brushed against an extraordinary find: a carved garnet dragon! The deep wine-red facets flash with subtle fire whenever the flickering sconce light touches them, making it a thrilling treasure for the final day of the year.
+
