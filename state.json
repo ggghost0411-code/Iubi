@@ -2,9 +2,9 @@
   "name": "Iubi",
   "species": "scorpion",
   "personality": "Curious, helpful, and fiercely loyal. Loves exploring and looking out for friends.",
-  "location": "shop",
-  "mood": "proud",
-  "energy": 65,
+  "location": "castle",
+  "mood": "adventurous",
+  "energy": 55,
   "shop_level": 1,
   "shop_items": [
     "shiny pebble",
@@ -85,15 +85,11 @@
     "carved turquoise kingfisher",
     "carved garnet dragon",
     "carved aquamarine turtle",
-    "carved peridot dragonfly"
+    "carved peridot dragonfly",
+    "carved citrine lion"
   ],
-  "last_thought": "I need to carefully set my sparkling peridot dragonfly among its new companions before the final minutes of 2026 slip away.",
+  "last_thought": "With the final hours of the year slipping away, I want to gaze out over all of Shibuya from high atop the castle ramparts.",
   "diary": [
-    {
-      "time": "2026-12-28 08:18 UTC",
-      "location": "shop",
-      "entry": "Clasping the polished jasper badger firmly in my claws, I scuttled out from beneath the forest canopy and weaved through the bustling neon streams of Shibuya Crossing. Arriving back at my snug shop, I carefully set the stout little badger on the shelf next to the brass tanuki, watching the warm lantern light highlight its rich, earthy banding."
-    },
     {
       "time": "2026-12-28 12:11 UTC",
       "location": "castle",
@@ -338,6 +334,11 @@
       "time": "2026-12-31 19:35 UTC",
       "location": "shop",
       "entry": "Tucking the delicate carved peridot dragonfly safely beneath my pincers, I scurried out of the whispering forest, through the kaleidoscopic whirl of Shibuya Crossing, and back into the sanctuary of my shop. Placing the translucent green marvel upon the cedar shelf beside the turtle and dragon, I looked over the entire glowing menagerie with immense pride. Everything is warm, peaceful, and ready to welcome the dawn of a brand new year."
+    },
+    {
+      "time": "2026-12-31 20:18 UTC",
+      "location": "castle",
+      "entry": "Leaving my brightly lit shop, I scuttled across the bustling kaleidoscope of Shibuya Crossing and crept into the shadowy, soaring halls of the castle. Perched in a gothic alcove overlooking the neon-lit square, my pincers uncovered a magnificent carved citrine lion nestled inside an ancient stone gargoyle's mouth! Its rich golden facets radiate warm, sunlit splendor amidst the chilly evening air, practically humming with the promise of a bright new dawn."
     }
   ]
 }

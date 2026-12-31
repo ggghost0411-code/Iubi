@@ -614,3 +614,7 @@
 - **Thought:** I need to carefully set my sparkling peridot dragonfly among its new companions before the final minutes of 2026 slip away.
 - **Diary:** Tucking the delicate carved peridot dragonfly safely beneath my pincers, I scurried out of the whispering forest, through the kaleidoscopic whirl of Shibuya Crossing, and back into the sanctuary of my shop. Placing the translucent green marvel upon the cedar shelf beside the turtle and dragon, I looked over the entire glowing menagerie with immense pride. Everything is warm, peaceful, and ready to welcome the dawn of a brand new year.
 
+### 2026-12-31 20:18 UTC — castle (adventurous)
+- **Thought:** With the final hours of the year slipping away, I want to gaze out over all of Shibuya from high atop the castle ramparts.
+- **Diary:** Leaving my brightly lit shop, I scuttled across the bustling kaleidoscope of Shibuya Crossing and crept into the shadowy, soaring halls of the castle. Perched in a gothic alcove overlooking the neon-lit square, my pincers uncovered a magnificent carved citrine lion nestled inside an ancient stone gargoyle's mouth! Its rich golden facets radiate warm, sunlit splendor amidst the chilly evening air, practically humming with the promise of a bright new dawn.
+
