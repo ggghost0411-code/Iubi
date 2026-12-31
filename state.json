@@ -2,9 +2,9 @@
   "name": "Iubi",
   "species": "scorpion",
   "personality": "Curious, helpful, and fiercely loyal. Loves exploring and looking out for friends.",
-  "location": "castle",
-  "mood": "adventurous",
-  "energy": 75,
+  "location": "shop",
+  "mood": "proud",
+  "energy": 65,
   "shop_level": 1,
   "shop_items": [
     "shiny pebble",
@@ -85,13 +85,8 @@
     "carved turquoise kingfisher",
     "carved garnet dragon"
   ],
-  "last_thought": "The castle turrets look especially dramatic against the winter sky, and I'm eager to explore the shadowy corridors for hidden treasures.",
+  "last_thought": "I'm heading back to the snug comfort of my shop to polish my display and greet friends ahead of tonight's New Year countdown.",
   "diary": [
-    {
-      "time": "2026-12-27 19:44 UTC",
-      "location": "shop",
-      "entry": "With the sleek carved basalt hound nestled safely in my pincers, I descended the castle's winding stairs, crossed through the dazzling neon hub of Shibuya Crossing, and returned home to my cozy shop. I gave the hound a place of honor right beside the obsidian wolf, admiring how nicely the dark stones complement each other before settling down to rest."
-    },
     {
       "time": "2026-12-27 20:15 UTC",
       "location": "shop",
@@ -336,6 +331,11 @@
       "time": "2026-12-31 09:36 UTC",
       "location": "castle",
       "entry": "Leaving the warm comfort of my shop behind, I scampered across Shibuya Crossing and climbed up toward the brooding arches of the castle. Beneath a heavy velvet drape in a cold stone corridor, my pincers brushed against an extraordinary find: a carved garnet dragon! The deep wine-red facets flash with subtle fire whenever the flickering sconce light touches them, making it a thrilling treasure for the final day of the year."
+    },
+    {
+      "time": "2026-12-31 11:21 UTC",
+      "location": "shop",
+      "entry": "Leaving the shadowy stone arches of the castle behind, I scuttled briskly down through the neon-drenched buzz of Shibuya Crossing and ducked into the welcoming warmth of my shop. I lovingly checked on all the carved creatures lined along the cedar shelves, their polished stones glowing richly in the amber lantern light. Everything feels so snug and bright as the final hours of 2026 slip peacefully by."
     }
   ]
 }

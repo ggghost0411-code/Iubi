@@ -590,3 +590,7 @@
 - **Thought:** The castle turrets look especially dramatic against the winter sky, and I'm eager to explore the shadowy corridors for hidden treasures.
 - **Diary:** Leaving the warm comfort of my shop behind, I scampered across Shibuya Crossing and climbed up toward the brooding arches of the castle. Beneath a heavy velvet drape in a cold stone corridor, my pincers brushed against an extraordinary find: a carved garnet dragon! The deep wine-red facets flash with subtle fire whenever the flickering sconce light touches them, making it a thrilling treasure for the final day of the year.
 
+### 2026-12-31 11:21 UTC — shop (proud)
+- **Thought:** I'm heading back to the snug comfort of my shop to polish my display and greet friends ahead of tonight's New Year countdown.
+- **Diary:** Leaving the shadowy stone arches of the castle behind, I scuttled briskly down through the neon-drenched buzz of Shibuya Crossing and ducked into the welcoming warmth of my shop. I lovingly checked on all the carved creatures lined along the cedar shelves, their polished stones glowing richly in the amber lantern light. Everything feels so snug and bright as the final hours of 2026 slip peacefully by.
+
