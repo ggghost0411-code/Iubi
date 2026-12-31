@@ -2,9 +2,9 @@
   "name": "Iubi",
   "species": "scorpion",
   "personality": "Curious, helpful, and fiercely loyal. Loves exploring and looking out for friends.",
-  "location": "snowy_slope",
-  "mood": "adventurous",
-  "energy": 50,
+  "location": "shop",
+  "mood": "cozy",
+  "energy": 45,
   "shop_level": 1,
   "shop_items": [
     "shiny pebble",
@@ -86,13 +86,8 @@
     "carved garnet dragon",
     "carved aquamarine turtle"
   ],
-  "last_thought": "I want to brave the crisp mountain air on the snowy slope before the year draws to a close, eager to see what winter secrets lie tucked in the powder.",
+  "last_thought": "I'm heading down from the frosty slope to my warm shop, eager to arrange my treasures before the New Year arrives.",
   "diary": [
-    {
-      "time": "2026-12-27 20:55 UTC",
-      "location": "snowy_slope",
-      "entry": "Shaking off the cozy drowsiness from my rest, I scampered out into the vibrant glow of Shibuya Crossing, darting across the neon crosswalks toward the frosty hush of the snowy slope. Tucked safely beneath the overhang of an icy boulder, my pincers brushed against a splendid carved chalcedony ermine, pale and luminous against the blue-tinted drifts."
-    },
     {
       "time": "2026-12-27 22:05 UTC",
       "location": "shop",
@@ -337,6 +332,11 @@
       "time": "2026-12-31 12:57 UTC",
       "location": "snowy_slope",
       "entry": "Slipping away from my cozy shop, I darted across the vibrant scramble of Shibuya Crossing and began the brisk climb up the snowy slope. Tucked safely inside the hollow of a snow-glazed pine root, my claws uncovered a breathtaking carved aquamarine turtle! Its icy blue facets shimmer like frozen tidal water against the sparkling white drift, perfectly suited for the closing hours of winter."
+    },
+    {
+      "time": "2026-12-31 17:22 UTC",
+      "location": "shop",
+      "entry": "Leaving the crisp chill of the snowy slope behind, I carefully carried the carved aquamarine turtle down through the buzzing neon glow of Shibuya Crossing and into the welcoming comfort of my shop. I gently placed the turtle beside the garnet dragon on the polished cedar counter, where both gems catch the warm golden lantern light. With the final hours of 2026 ticking down, my little haven feels wonderfully snug and ready for celebration."
     }
   ]
 }
