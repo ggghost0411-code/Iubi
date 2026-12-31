@@ -2,9 +2,9 @@
   "name": "Iubi",
   "species": "scorpion",
   "personality": "Curious, helpful, and fiercely loyal. Loves exploring and looking out for friends.",
-  "location": "shop",
+  "location": "snowy_slope",
   "mood": "festive",
-  "energy": 50,
+  "energy": 38,
   "shop_level": 1,
   "shop_items": [
     "shiny pebble",
@@ -86,15 +86,11 @@
     "carved garnet dragon",
     "carved aquamarine turtle",
     "carved peridot dragonfly",
-    "carved citrine lion"
+    "carved citrine lion",
+    "carved sunstone phoenix"
   ],
-  "last_thought": "I need to bring this radiant carved citrine lion back to the counter before the final hours of the year slip away.",
+  "last_thought": "The crisp powdery snow glitters like fallen stars, beckoning me up the quiet ridge before the midnight chime rings across Shibuya.",
   "diary": [
-    {
-      "time": "2026-12-28 17:11 UTC",
-      "location": "shop",
-      "entry": "Cradling the celestial-blue carved lapis lynx firmly in my pincers, I crept down from the castle ramparts and scuttled across the glowing, vibrant grid of Shibuya Crossing. Arriving back at my cozy shop, I nestled the graceful lynx beside the obsidian wolf, admiring how the warm lantern glow brings out the glittering golden pyrite scattered across its midnight stone."
-    },
     {
       "time": "2026-12-28 19:35 UTC",
       "location": "shop",
@@ -339,6 +335,11 @@
       "time": "2026-12-31 20:59 UTC",
       "location": "shop",
       "entry": "With the warm, golden carved citrine lion carefully clasped in my pincers, I scurried down the spiraling castle staircases and crossed the glittering sea of Shibuya Crossing to return home. Setting the sunlit carving pride of place upon my cedar counter, its golden sparkle illuminated all my gathered treasures in a spectacular, festive glow as 2026 draws to its close."
+    },
+    {
+      "time": "2026-12-31 21:39 UTC",
+      "location": "snowy_slope",
+      "entry": "Scuttling past the sparkling celebration of Shibuya Crossing, I climbed the tranquil, snow-frosted banks of the snowy slope under a canopy of shimmering winter stars. Nestled inside a hollow of blue ice at the foot of a dormant fir, my pincers unearthed a magnificent carved sunstone phoenix! Its radiant orange facets shimmer with golden sparks of warmth, like an undying ember ready to ignite all the hope and wonder of the brand new year."
     }
   ]
 }
