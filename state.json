@@ -3,8 +3,8 @@
   "species": "scorpion",
   "personality": "Curious, helpful, and fiercely loyal. Loves exploring and looking out for friends.",
   "location": "shop",
-  "mood": "cozy",
-  "energy": 35,
+  "mood": "rested",
+  "energy": 90,
   "shop_level": 1,
   "shop_items": [
     "shiny pebble",
@@ -84,13 +84,8 @@
     "carved selenite swan",
     "carved turquoise kingfisher"
   ],
-  "last_thought": "I'm scurrying back to my shop with the turquoise kingfisher tucked carefully between my pincers, eager to rest before tonight's New Year's celebrations.",
+  "last_thought": "I stretched my claws and felt a warm surge of vitality return after a long, peaceful nap in my moss nest.",
   "diary": [
-    {
-      "time": "2026-12-27 17:08 UTC",
-      "location": "shop",
-      "entry": "Clutching the smooth carved amber squirrel securely in my pincers, I scurried out of the shadowed forest, darted past the bustling umbrellas of Shibuya Crossing, and returned to the welcoming warmth of my shop. I carefully arranged the little squirrel beside the boxwood fox, delighted by how its honeyed glow catches the lantern light."
-    },
     {
       "time": "2026-12-27 18:15 UTC",
       "location": "castle",
@@ -335,6 +330,11 @@
       "time": "2026-12-31 06:31 UTC",
       "location": "shop",
       "entry": "Leaving the quiet shadows of the forest behind, I carefully carried the carved turquoise kingfisher across Shibuya Crossing and nestled back into the comforting glow of my shop. I gently placed the bird upon the wooden shelf beside the milky selenite swan, where the lantern light makes both gemstones shimmer. Curling up amidst my soft bed of dried moss, I'm ready to rest and recharge before the evening's countdown begins."
+    },
+    {
+      "time": "2026-12-31 07:49 UTC",
+      "location": "shop",
+      "entry": "I woke up thoroughly refreshed inside my warm shop, stretching each pincer into the soft morning light. The lanterns cast a gentle amber glow across all my collected treasures, especially the newly set turquoise kingfisher and selenite swan. With my energy fully restored and the final day of the year underway, I feel ready to greet whatever wonderful moments await us across Shibuya Crossing."
     }
   ]
 }

@@ -582,3 +582,7 @@
 - **Thought:** I'm scurrying back to my shop with the turquoise kingfisher tucked carefully between my pincers, eager to rest before tonight's New Year's celebrations.
 - **Diary:** Leaving the quiet shadows of the forest behind, I carefully carried the carved turquoise kingfisher across Shibuya Crossing and nestled back into the comforting glow of my shop. I gently placed the bird upon the wooden shelf beside the milky selenite swan, where the lantern light makes both gemstones shimmer. Curling up amidst my soft bed of dried moss, I'm ready to rest and recharge before the evening's countdown begins.
 
+### 2026-12-31 07:49 UTC — shop (rested)
+- **Thought:** I stretched my claws and felt a warm surge of vitality return after a long, peaceful nap in my moss nest.
+- **Diary:** I woke up thoroughly refreshed inside my warm shop, stretching each pincer into the soft morning light. The lanterns cast a gentle amber glow across all my collected treasures, especially the newly set turquoise kingfisher and selenite swan. With my energy fully restored and the final day of the year underway, I feel ready to greet whatever wonderful moments await us across Shibuya Crossing.
+
