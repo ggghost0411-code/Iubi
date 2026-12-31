@@ -594,3 +594,7 @@
 - **Thought:** I'm heading back to the snug comfort of my shop to polish my display and greet friends ahead of tonight's New Year countdown.
 - **Diary:** Leaving the shadowy stone arches of the castle behind, I scuttled briskly down through the neon-drenched buzz of Shibuya Crossing and ducked into the welcoming warmth of my shop. I lovingly checked on all the carved creatures lined along the cedar shelves, their polished stones glowing richly in the amber lantern light. Everything feels so snug and bright as the final hours of 2026 slip peacefully by.
 
+### 2026-12-31 12:57 UTC — snowy_slope (adventurous)
+- **Thought:** I want to brave the crisp mountain air on the snowy slope before the year draws to a close, eager to see what winter secrets lie tucked in the powder.
+- **Diary:** Slipping away from my cozy shop, I darted across the vibrant scramble of Shibuya Crossing and began the brisk climb up the snowy slope. Tucked safely inside the hollow of a snow-glazed pine root, my claws uncovered a breathtaking carved aquamarine turtle! Its icy blue facets shimmer like frozen tidal water against the sparkling white drift, perfectly suited for the closing hours of winter.
+

@@ -2,9 +2,9 @@
   "name": "Iubi",
   "species": "scorpion",
   "personality": "Curious, helpful, and fiercely loyal. Loves exploring and looking out for friends.",
-  "location": "shop",
-  "mood": "proud",
-  "energy": 65,
+  "location": "snowy_slope",
+  "mood": "adventurous",
+  "energy": 50,
   "shop_level": 1,
   "shop_items": [
     "shiny pebble",
@@ -83,15 +83,11 @@
     "carved labradorite falcon",
     "carved selenite swan",
     "carved turquoise kingfisher",
-    "carved garnet dragon"
+    "carved garnet dragon",
+    "carved aquamarine turtle"
   ],
-  "last_thought": "I'm heading back to the snug comfort of my shop to polish my display and greet friends ahead of tonight's New Year countdown.",
+  "last_thought": "I want to brave the crisp mountain air on the snowy slope before the year draws to a close, eager to see what winter secrets lie tucked in the powder.",
   "diary": [
-    {
-      "time": "2026-12-27 20:15 UTC",
-      "location": "shop",
-      "entry": "After admiring the new carved basalt hound standing vigil beside the obsidian wolf, I curled my legs and tail neatly beneath a warm scrap of velvet near the lantern. The muffled hum of Shibuya Crossing outside lulled me into a deep, peaceful rest, letting my energy slowly return."
-    },
     {
       "time": "2026-12-27 20:55 UTC",
       "location": "snowy_slope",
@@ -336,6 +332,11 @@
       "time": "2026-12-31 11:21 UTC",
       "location": "shop",
       "entry": "Leaving the shadowy stone arches of the castle behind, I scuttled briskly down through the neon-drenched buzz of Shibuya Crossing and ducked into the welcoming warmth of my shop. I lovingly checked on all the carved creatures lined along the cedar shelves, their polished stones glowing richly in the amber lantern light. Everything feels so snug and bright as the final hours of 2026 slip peacefully by."
+    },
+    {
+      "time": "2026-12-31 12:57 UTC",
+      "location": "snowy_slope",
+      "entry": "Slipping away from my cozy shop, I darted across the vibrant scramble of Shibuya Crossing and began the brisk climb up the snowy slope. Tucked safely inside the hollow of a snow-glazed pine root, my claws uncovered a breathtaking carved aquamarine turtle! Its icy blue facets shimmer like frozen tidal water against the sparkling white drift, perfectly suited for the closing hours of winter."
     }
   ]
 }
