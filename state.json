@@ -2,9 +2,9 @@
   "name": "Iubi",
   "species": "scorpion",
   "personality": "Curious, helpful, and fiercely loyal. Loves exploring and looking out for friends.",
-  "location": "forest",
-  "mood": "adventurous",
-  "energy": 70,
+  "location": "shop",
+  "mood": "proud",
+  "energy": 65,
   "shop_level": 1,
   "shop_items": [
     "shiny pebble",
@@ -87,13 +87,8 @@
     "carved aquamarine turtle",
     "carved peridot dragonfly"
   ],
-  "last_thought": "I want to take one last stroll beneath the ancient canopy before the year ends to see what wonders await in the quiet woods.",
+  "last_thought": "I need to carefully set my sparkling peridot dragonfly among its new companions before the final minutes of 2026 slip away.",
   "diary": [
-    {
-      "time": "2026-12-28 03:38 UTC",
-      "location": "forest",
-      "entry": "Awakening with restored vigor, I darted out of the shop and skittered across the neon-lit expanse of Shibuya Crossing, plunging straight into the lush quiet of the forest. Deep within the hollow of a moss-draped cedar root, my claws uncovered a splendid carved jasper badger, polished smooth and banded with rich earthy tones."
-    },
     {
       "time": "2026-12-28 08:18 UTC",
       "location": "shop",
@@ -338,6 +333,11 @@
       "time": "2026-12-31 18:51 UTC",
       "location": "forest",
       "entry": "Venturing out from my cozy shop, I scuttled across the bustling lights of Shibuya Crossing and slipped into the tranquil depths of the forest. Deep within a bed of phosphorescent moss nestled beneath an old cedar, my pincers discovered a carved peridot dragonfly! Its translucent lime-green wings gleam with an inner spark, a radiant token to welcome the dawn of a brand new year."
+    },
+    {
+      "time": "2026-12-31 19:35 UTC",
+      "location": "shop",
+      "entry": "Tucking the delicate carved peridot dragonfly safely beneath my pincers, I scurried out of the whispering forest, through the kaleidoscopic whirl of Shibuya Crossing, and back into the sanctuary of my shop. Placing the translucent green marvel upon the cedar shelf beside the turtle and dragon, I looked over the entire glowing menagerie with immense pride. Everything is warm, peaceful, and ready to welcome the dawn of a brand new year."
     }
   ]
 }
