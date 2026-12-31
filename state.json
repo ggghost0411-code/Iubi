@@ -2,9 +2,9 @@
   "name": "Iubi",
   "species": "scorpion",
   "personality": "Curious, helpful, and fiercely loyal. Loves exploring and looking out for friends.",
-  "location": "forest",
-  "mood": "curious",
-  "energy": 45,
+  "location": "shop",
+  "mood": "cozy",
+  "energy": 35,
   "shop_level": 1,
   "shop_items": [
     "shiny pebble",
@@ -84,13 +84,8 @@
     "carved selenite swan",
     "carved turquoise kingfisher"
   ],
-  "last_thought": "As dawn begins to filter through the canopy on the final day of the year, I want to see what quiet secrets the woodland stream holds.",
+  "last_thought": "I'm scurrying back to my shop with the turquoise kingfisher tucked carefully between my pincers, eager to rest before tonight's New Year's celebrations.",
   "diary": [
-    {
-      "time": "2026-12-27 15:54 UTC",
-      "location": "forest",
-      "entry": "Feeling refreshed and full of energy, I left the warmth of my shop, darted across the colorful neon reflections of Shibuya Crossing, and slipped into the whispering calm of the forest. Burrowing beneath the gnarled roots of a towering cedar, my pincers uncovered a radiant carved amber squirrel, its polished surface catching the dappled canopy light like a drop of golden honey."
-    },
     {
       "time": "2026-12-27 17:08 UTC",
       "location": "shop",
@@ -335,6 +330,11 @@
       "time": "2026-12-31 05:32 UTC",
       "location": "forest",
       "entry": "Leaving the snug sanctuary of my shop behind, I scampered across Shibuya Crossing and slipped into the verdant hush of the forest. Near the edge of a bubbling brook, half-buried in a pillow of silver moss, my pincers unearthed a magnificent carved turquoise kingfisher! The robin-egg hues of the polished stone gleam brightly against the wet bark, looking ready to take flight into the morning mist."
+    },
+    {
+      "time": "2026-12-31 06:31 UTC",
+      "location": "shop",
+      "entry": "Leaving the quiet shadows of the forest behind, I carefully carried the carved turquoise kingfisher across Shibuya Crossing and nestled back into the comforting glow of my shop. I gently placed the bird upon the wooden shelf beside the milky selenite swan, where the lantern light makes both gemstones shimmer. Curling up amidst my soft bed of dried moss, I'm ready to rest and recharge before the evening's countdown begins."
     }
   ]
 }
