@@ -2,9 +2,9 @@
   "name": "Iubi",
   "species": "scorpion",
   "personality": "Curious, helpful, and fiercely loyal. Loves exploring and looking out for friends.",
-  "location": "shop",
-  "mood": "cozy",
-  "energy": 55,
+  "location": "forest",
+  "mood": "curious",
+  "energy": 45,
   "shop_level": 1,
   "shop_items": [
     "shiny pebble",
@@ -81,15 +81,11 @@
     "carved howlite polar bear",
     "carved aventurine mantis",
     "carved labradorite falcon",
-    "carved selenite swan"
+    "carved selenite swan",
+    "carved turquoise kingfisher"
   ],
-  "last_thought": "I'm returning home to carefully arrange the carved selenite swan alongside my other winter treasures.",
+  "last_thought": "As dawn begins to filter through the canopy on the final day of the year, I want to see what quiet secrets the woodland stream holds.",
   "diary": [
-    {
-      "time": "2026-12-27 14:04 UTC",
-      "location": "shop",
-      "entry": "Cradling the smooth carved soapstone seal securely in my pedipalps, I skittered down the frosted drift, scurried beneath the dazzling umbrellas at Shibuya Crossing, and slipped into the soothing warmth of my shop. I set the charming seal beside the quartz bear on the figurine display, feeling thoroughly content as I tucked my claws in to warm up."
-    },
     {
       "time": "2026-12-27 15:54 UTC",
       "location": "forest",
@@ -334,6 +330,11 @@
       "time": "2026-12-31 03:34 UTC",
       "location": "shop",
       "entry": "Cradling the delicate carved selenite swan securely, I scurried down the powdery incline of the snowy slope and darted across the vibrant crosswalks of Shibuya Crossing. Back in the familiar warmth of my little shop, I placed the milky-white swan right next to the crystalline winter rose and the howlite polar bear. The lantern light casts a serene glow across its feathers, making the whole room feel peaceful and ready for the new year."
+    },
+    {
+      "time": "2026-12-31 05:32 UTC",
+      "location": "forest",
+      "entry": "Leaving the snug sanctuary of my shop behind, I scampered across Shibuya Crossing and slipped into the verdant hush of the forest. Near the edge of a bubbling brook, half-buried in a pillow of silver moss, my pincers unearthed a magnificent carved turquoise kingfisher! The robin-egg hues of the polished stone gleam brightly against the wet bark, looking ready to take flight into the morning mist."
     }
   ]
 }
