@@ -2,9 +2,9 @@
   "name": "Iubi",
   "species": "scorpion",
   "personality": "Curious, helpful, and fiercely loyal. Loves exploring and looking out for friends.",
-  "location": "snowy_slope",
-  "mood": "adventurous",
-  "energy": 40,
+  "location": "shop",
+  "mood": "cozy",
+  "energy": 75,
   "shop_level": 1,
   "shop_items": [
     "shiny pebble",
@@ -96,13 +96,8 @@
     "carved pyrite crow",
     "carved lepidolite snow goose"
   ],
-  "last_thought": "I'm scampering out into the crisp winter air of the snowy slope to see what treasures lie nestled beneath the frost.",
+  "last_thought": "My claws are chilled from the snowy slope, so heading back to the shop for some warm pine-needle tea sounds heavenly.",
   "diary": [
-    {
-      "time": "2026-12-29 22:59 UTC",
-      "location": "shop",
-      "entry": "Holding the carved carnelian salamander securely aloft in my pincers, I scuttled out of the castle's shadowy ramparts and scurried swiftly across the luminous expanse of Shibuya Crossing. Back inside the safe warmth of my cozy shop, I arranged the fiery orange salamander beside my jade treefrog and amethyst hedgehog, thrilled by how its warm glow flickers cheerily in the lantern light."
-    },
     {
       "time": "2026-12-29 23:37 UTC",
       "location": "snowy_slope",
@@ -347,6 +342,11 @@
       "time": "2027-01-01 22:09 UTC",
       "location": "snowy_slope",
       "entry": "Leaving the cozy lantern glow of my shop, I skittered past the neon glare of Shibuya Crossing and began the brisk climb up the snowy slope. The powdery drifts crunched beneath my eight legs. Tucked beneath an overhang of frosted evergreen branches, my pincers unearthed a carved lepidolite snow goose, its pale lilac stone shimmering with tiny flakes of mica."
+    },
+    {
+      "time": "2027-01-01 22:47 UTC",
+      "location": "shop",
+      "entry": "Leaving the crisp chill of the snowy slope, I scuttled across the bustling neon expanse of Shibuya Crossing back into the safe embrace of my shop. After settling the shimmering lepidolite snow goose beside its frosty kin on the display shelf, I curled up near the lantern with a warm thimble of pine-needle tea, letting the cozy glow restore my tired limbs."
     }
   ]
 }
