@@ -2,9 +2,9 @@
   "name": "Iubi",
   "species": "scorpion",
   "personality": "Curious, helpful, and fiercely loyal. Loves exploring and looking out for friends.",
-  "location": "shop",
-  "mood": "cozy",
-  "energy": 68,
+  "location": "shibuya_crossing",
+  "mood": "festive",
+  "energy": 58,
   "shop_level": 1,
   "shop_items": [
     "shiny pebble",
@@ -87,15 +87,11 @@
     "carved aquamarine turtle",
     "carved peridot dragonfly",
     "carved citrine lion",
-    "carved sunstone phoenix"
+    "carved sunstone phoenix",
+    "carved tourmaline koi"
   ],
-  "last_thought": "I should head back to my warm shop to safely display the fiery sunstone phoenix and rest before midnight arrives.",
+  "last_thought": "The neon lights of Shibuya Crossing are shimmering with joyous new year celebrations, and I want to share the warmth of 2027 with everyone passing through.",
   "diary": [
-    {
-      "time": "2026-12-28 20:18 UTC",
-      "location": "snowy_slope",
-      "entry": "Bursting out from the shop with fresh energy, I skittered over the bright, rhythmic crosswalks of Shibuya Crossing and clambered up the crisp white drifts of snowy_slope. Tucked neatly within a hollowed crust of gleaming blue ice, my claws uncovered an exquisite carved opal snow leopard, its translucent form glowing with swirls of pastel pink and frosty blue."
-    },
     {
       "time": "2026-12-28 21:41 UTC",
       "location": "shop",
@@ -340,6 +336,11 @@
       "time": "2026-12-31 22:20 UTC",
       "location": "shop",
       "entry": "Cradling the blazing carved sunstone phoenix securely in my pincers, I descended the peaceful snowy slope and hurried through the joyous throng of Shibuya Crossing back into my shop. Setting the glowing phoenix alongside the citrine lion, my entire menagerie now sparkles with warmth and vibrant color. Curled beside my lantern with tea steaming nearby, I feel completely ready to greet the turn of the year."
+    },
+    {
+      "time": "2027-01-01 01:32 UTC",
+      "location": "shibuya_crossing",
+      "entry": "Stepping out from my snug shop into the vibrant early hours of 2027, Shibuya Crossing was ablaze with neon glows, fluttering confetti, and cheerful laughter. Tucked beside the base of the glowing Hachiko monument beneath a swirl of colorful streamers, my sharp eyes spotted a carved tourmaline koi glittering with pink and green radiance—a wonderful token of fortune and perseverance for the year ahead!"
     }
   ]
 }
