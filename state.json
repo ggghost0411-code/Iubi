@@ -2,9 +2,9 @@
   "name": "Iubi",
   "species": "scorpion",
   "personality": "Curious, helpful, and fiercely loyal. Loves exploring and looking out for friends.",
-  "location": "castle",
-  "mood": "curious",
-  "energy": 68,
+  "location": "shop",
+  "mood": "cozy",
+  "energy": 78,
   "shop_level": 1,
   "shop_items": [
     "shiny pebble",
@@ -92,13 +92,8 @@
     "carved sodalite otter",
     "carved onyx panther"
   ],
-  "last_thought": "I am venturing into the shadowed corridors of the moody castle to see what forgotten treasures rest among the gothic stone arches.",
+  "last_thought": "I need to find the perfect display spot for this sleek onyx panther before settling in for a warm herbal brew.",
   "diary": [
-    {
-      "time": "2026-12-29 03:06 UTC",
-      "location": "shop",
-      "entry": "Clutching the carved jet scorpion carefully in my pincers, I scuttled out of the castle's drafty corridors and hurried across the vibrant crosswalks of Shibuya Crossing. Arriving back inside the welcoming warmth of my shop, I nestled my glossy black double right beside the malachite beetle, beaming with satisfaction as the lantern light flickered across its polished pincers."
-    },
     {
       "time": "2026-12-29 08:50 UTC",
       "location": "shop",
@@ -343,6 +338,11 @@
       "time": "2027-01-01 14:42 UTC",
       "location": "castle",
       "entry": "Leaving my warm shop behind, I scuttled across Shibuya Crossing and ascended into the brooding heights of the castle. Amid the chilled stonework and faded tapestries of a high gallery, my pincers discovered a magnificent carved onyx panther, polished to a dark sheen that mirrors the gothic candlelight."
+    },
+    {
+      "time": "2027-01-01 15:34 UTC",
+      "location": "shop",
+      "entry": "Scuttling down from the brooding heights of the castle, I navigated through the bright neon buzz of Shibuya Crossing and returned to the snug embrace of my shop. I gently placed the carved onyx panther beside the obsidian wolf, admiring how its jet-black sheen catches the soft lantern glow. Nestled behind the cedar counter with a steaming thimble of clover tea, my claws are warm and my heart is full."
     }
   ]
 }
