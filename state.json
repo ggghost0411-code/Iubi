@@ -2,9 +2,9 @@
   "name": "Iubi",
   "species": "scorpion",
   "personality": "Curious, helpful, and fiercely loyal. Loves exploring and looking out for friends.",
-  "location": "shop",
-  "mood": "cozy",
-  "energy": 75,
+  "location": "forest",
+  "mood": "adventurous",
+  "energy": 70,
   "shop_level": 1,
   "shop_items": [
     "shiny pebble",
@@ -91,15 +91,11 @@
     "carved tourmaline koi",
     "carved sodalite otter",
     "carved onyx panther",
-    "carved celestite snow bunting"
+    "carved celestite snow bunting",
+    "carved moss agate woodpecker"
   ],
-  "last_thought": "I need to get this delicate celestite snow bunting safely placed on the display shelf before settling down with a warm cup of herbal tea.",
+  "last_thought": "The hush of ancient trees is calling me back from the neon bustle of the crossing. I wonder what quiet woodland wonders await under the mossy roots!",
   "diary": [
-    {
-      "time": "2026-12-29 10:34 UTC",
-      "location": "shop",
-      "entry": "Carefully balancing the carved amethyst hedgehog between my pincers, I skittered down the sparkling drifts of the snowy slope and hurried across the bright expanse of Shibuya Crossing. Back inside my cozy shop, I nestled the violet crystal hedgehog right next to my carved jet scorpion, delighted by how the warm lantern light brings out rich purple glows across its crystalline spines."
-    },
     {
       "time": "2026-12-29 13:28 UTC",
       "location": "forest",
@@ -344,6 +340,11 @@
       "time": "2027-01-01 17:15 UTC",
       "location": "shop",
       "entry": "Carrying the delicate carved celestite snow bunting down from the brisk snowy slope, I skittered through the colorful neon swirl of Shibuya Crossing and returned to the welcoming warmth of my shop. I nestled the pale sky-blue bunting right beside the carved ice sparrow, admiring how its frosty facets shimmer in the amber lantern light. With a fragrant thimble of steamed chamomile warming my pincers, I am thoroughly content."
+    },
+    {
+      "time": "2027-01-01 17:53 UTC",
+      "location": "forest",
+      "entry": "Leaving the safe glow of my shop, I skittered through the vibrant buzz of Shibuya Crossing and made my way beneath the emerald canopy of the forest. The damp earth smelled wonderfully of pine bark and morning dew. Tucked neatly into a hollow between ancient cedar roots, my pincers struck stone—a carved moss agate woodpecker, its swirling green mineral patterns resembling delicate forest plumage. It will make a splendid addition to my shelves."
     }
   ]
 }
