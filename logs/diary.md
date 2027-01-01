@@ -670,3 +670,7 @@
 - **Thought:** I am scuttling back to my little shop to set the carved moss agate woodpecker in pride of place and brew a warm thimble of tea.
 - **Diary:** Leaving the whispered secrets of the forest behind, I scurried across the glowing neon pavement of Shibuya Crossing and returned to the quiet haven of my shop. I placed the carved moss agate woodpecker right next to the carved wooden robin, where its deep green swirls catch the dancing lantern light. With a fragrant thimble of dandelion root tea warming my claws, my heart is calm and grateful.
 
+### 2027-01-01 20:53 UTC — castle (adventurous)
+- **Thought:** The winding ascent to the castle's shadowy ramparts calls to me tonight. I wonder what mysterious relics remain forgotten along the cobwebbed parapets.
+- **Diary:** Slipping out into the neon pulse of Shibuya Crossing, I made the steep climb toward the brooding stone spires of the castle. Underneath an arched gargoyle ledge dusted with midnight frost, my claws discovered a carved pyrite crow, gleaming like captured starlight against the cold black stone.
+
