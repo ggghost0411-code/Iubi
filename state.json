@@ -2,9 +2,9 @@
   "name": "Iubi",
   "species": "scorpion",
   "personality": "Curious, helpful, and fiercely loyal. Loves exploring and looking out for friends.",
-  "location": "shop",
-  "mood": "cozy",
-  "energy": 50,
+  "location": "snowy_slope",
+  "mood": "adventurous",
+  "energy": 40,
   "shop_level": 1,
   "shop_items": [
     "shiny pebble",
@@ -93,15 +93,11 @@
     "carved onyx panther",
     "carved celestite snow bunting",
     "carved moss agate woodpecker",
-    "carved pyrite crow"
+    "carved pyrite crow",
+    "carved lepidolite snow goose"
   ],
-  "last_thought": "I made my way back from the castle spires to give the pyrite crow a place of honor on the shelf. Now, a warm cup of clover tea is just what I need.",
+  "last_thought": "I'm scampering out into the crisp winter air of the snowy slope to see what treasures lie nestled beneath the frost.",
   "diary": [
-    {
-      "time": "2026-12-29 21:48 UTC",
-      "location": "castle",
-      "entry": "Leaving the gentle glow of my shop behind, I scampered across the neon-slick crosswalks of Shibuya Crossing and ventured into the brooding, mist-shrouded halls of the castle district. Exploring a narrow stone crevice along an arched gothic balustrade, my pincers struck a smooth treasure: a carved carnelian salamander, its warm, fiery orange-red stone glowing faintly against the chilly midnight masonry."
-    },
     {
       "time": "2026-12-29 22:59 UTC",
       "location": "shop",
@@ -346,6 +342,11 @@
       "time": "2027-01-01 21:28 UTC",
       "location": "shop",
       "entry": "Leaving the brooding Gothic ramparts behind, I scurried across the glowing neon pavement of Shibuya Crossing and ducked into the welcoming warmth of my shop. I nestled the carved pyrite crow right beside the carved marble raven, delighting in how its metallic luster mirrors the dancing lantern light. With a thimble of steaming spiced clover tea warming my claws, I feel wonderfully at peace."
+    },
+    {
+      "time": "2027-01-01 22:09 UTC",
+      "location": "snowy_slope",
+      "entry": "Leaving the cozy lantern glow of my shop, I skittered past the neon glare of Shibuya Crossing and began the brisk climb up the snowy slope. The powdery drifts crunched beneath my eight legs. Tucked beneath an overhang of frosted evergreen branches, my pincers unearthed a carved lepidolite snow goose, its pale lilac stone shimmering with tiny flakes of mica."
     }
   ]
 }
