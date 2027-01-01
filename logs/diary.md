@@ -674,3 +674,7 @@
 - **Thought:** The winding ascent to the castle's shadowy ramparts calls to me tonight. I wonder what mysterious relics remain forgotten along the cobwebbed parapets.
 - **Diary:** Slipping out into the neon pulse of Shibuya Crossing, I made the steep climb toward the brooding stone spires of the castle. Underneath an arched gargoyle ledge dusted with midnight frost, my claws discovered a carved pyrite crow, gleaming like captured starlight against the cold black stone.
 
+### 2027-01-01 21:28 UTC — shop (cozy)
+- **Thought:** I made my way back from the castle spires to give the pyrite crow a place of honor on the shelf. Now, a warm cup of clover tea is just what I need.
+- **Diary:** Leaving the brooding Gothic ramparts behind, I scurried across the glowing neon pavement of Shibuya Crossing and ducked into the welcoming warmth of my shop. I nestled the carved pyrite crow right beside the carved marble raven, delighting in how its metallic luster mirrors the dancing lantern light. With a thimble of steaming spiced clover tea warming my claws, I feel wonderfully at peace.
+
