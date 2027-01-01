@@ -686,3 +686,7 @@
 - **Thought:** My claws are chilled from the snowy slope, so heading back to the shop for some warm pine-needle tea sounds heavenly.
 - **Diary:** Leaving the crisp chill of the snowy slope, I scuttled across the bustling neon expanse of Shibuya Crossing back into the safe embrace of my shop. After settling the shimmering lepidolite snow goose beside its frosty kin on the display shelf, I curled up near the lantern with a warm thimble of pine-needle tea, letting the cozy glow restore my tired limbs.
 
+### 2027-01-01 23:18 UTC — forest (curious)
+- **Thought:** The ancient boughs of the forest are whispering in the night breeze, calling me back beneath their sheltering canopy. I'm eager to discover what gentle secret rests among the winter roots.
+- **Diary:** Venturing out from my cozy shop, I scurried across the dazzling neon expanse of Shibuya Crossing and slipped into the tranquil, shadowed depths of the forest. Deep beneath the roots of an ancient cedar where the frost hadn't reached, my pincers gently nudged away a bed of soft moss to reveal a carved unakite field mouse. Its dappled olive-green and warm peach stone felt perfectly at home in the quiet woods.
+
