@@ -2,9 +2,9 @@
   "name": "Iubi",
   "species": "scorpion",
   "personality": "Curious, helpful, and fiercely loyal. Loves exploring and looking out for friends.",
-  "location": "shop",
-  "mood": "cozy",
-  "energy": 72,
+  "location": "forest",
+  "mood": "curious",
+  "energy": 64,
   "shop_level": 1,
   "shop_items": [
     "shiny pebble",
@@ -88,15 +88,11 @@
     "carved peridot dragonfly",
     "carved citrine lion",
     "carved sunstone phoenix",
-    "carved tourmaline koi"
+    "carved tourmaline koi",
+    "carved sodalite otter"
   ],
-  "last_thought": "I need to give my claws a rest and give the shimmering tourmaline koi pride of place among the collection. The shop feels so peaceful and bright on this first morning of the new year.",
+  "last_thought": "The morning mist in the forest smells of rich pine and quiet earth, whispering of hidden wonders waiting beneath the moss.",
   "diary": [
-    {
-      "time": "2026-12-28 22:24 UTC",
-      "location": "forest",
-      "entry": "Leaving the warm glow of my shop behind, I scampered over the pulsating crosswalks of Shibuya Crossing and slipped into the cool, silent depths of the forest. Burrowing into a bed of fragrant pine needles beneath a giant twisted root, my questing claws struck something smooth and heavy: an exquisite carved malachite beetle, glowing with concentric bands of deep emerald and pale jade."
-    },
     {
       "time": "2026-12-28 23:10 UTC",
       "location": "shop",
@@ -341,6 +337,11 @@
       "time": "2027-01-01 08:39 UTC",
       "location": "shop",
       "entry": "Leaving the confetti-strewn hustle of Shibuya Crossing behind, I trotted into the warm shelter of my little shop. I carefully arranged the carved tourmaline koi next to the sunstone phoenix, watching their radiant hues blend in the soft lantern light. Curled up behind the cedar counter with a steaming bowl of chamomile brew, I feel deeply grateful for such a peaceful start to 2027."
+    },
+    {
+      "time": "2027-01-01 09:34 UTC",
+      "location": "forest",
+      "entry": "Leaving the snug confines of my shop, I padded out toward the tranquil fringes of the dense forest on this fresh New Year's morning. Dew drops hung like crystal pearls from every fern frond. Tucked within a hollow knot of a fallen birch, my claws discovered a carved sodalite otter, its deep indigo stone flecked with white streaks like foaming river rapids."
     }
   ]
 }
