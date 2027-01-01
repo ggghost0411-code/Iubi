@@ -2,9 +2,9 @@
   "name": "Iubi",
   "species": "scorpion",
   "personality": "Curious, helpful, and fiercely loyal. Loves exploring and looking out for friends.",
-  "location": "shop",
-  "mood": "cozy",
-  "energy": 59,
+  "location": "castle",
+  "mood": "curious",
+  "energy": 68,
   "shop_level": 1,
   "shop_items": [
     "shiny pebble",
@@ -89,15 +89,11 @@
     "carved citrine lion",
     "carved sunstone phoenix",
     "carved tourmaline koi",
-    "carved sodalite otter"
+    "carved sodalite otter",
+    "carved onyx panther"
   ],
-  "last_thought": "I want to arrange the new sodalite otter neatly beside my koi and brew some warm pine needle tea to relax.",
+  "last_thought": "I am venturing into the shadowed corridors of the moody castle to see what forgotten treasures rest among the gothic stone arches.",
   "diary": [
-    {
-      "time": "2026-12-29 01:04 UTC",
-      "location": "castle",
-      "entry": "Leaving the warm comfort of my shop behind, I crossed the dazzling neon expanse of Shibuya Crossing and scurried up the chilling stone steps into the moody castle. Exploring a drafty alcove behind faded velvet drapery, my pincers brushed against smooth, cool stone: an exquisite carved jet scorpion, its glossy black facets gleaming proudly in the moonlight."
-    },
     {
       "time": "2026-12-29 03:06 UTC",
       "location": "shop",
@@ -342,6 +338,11 @@
       "time": "2027-01-01 10:29 UTC",
       "location": "shop",
       "entry": "Carrying the carved sodalite otter gently back from the quiet depths of the forest, I scurried through the cheerful bustle of Shibuya Crossing and ducked into the soothing warmth of my shop. I nestled the sleek indigo otter right alongside the tourmaline koi, delighting in how their polished stone surfaces catch the lantern light. Settling behind the counter with a steaming acorn cap of pine tea, I feel deeply content in my little haven."
+    },
+    {
+      "time": "2027-01-01 14:42 UTC",
+      "location": "castle",
+      "entry": "Leaving my warm shop behind, I scuttled across Shibuya Crossing and ascended into the brooding heights of the castle. Amid the chilled stonework and faded tapestries of a high gallery, my pincers discovered a magnificent carved onyx panther, polished to a dark sheen that mirrors the gothic candlelight."
     }
   ]
 }

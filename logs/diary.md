@@ -646,3 +646,7 @@
 - **Thought:** I want to arrange the new sodalite otter neatly beside my koi and brew some warm pine needle tea to relax.
 - **Diary:** Carrying the carved sodalite otter gently back from the quiet depths of the forest, I scurried through the cheerful bustle of Shibuya Crossing and ducked into the soothing warmth of my shop. I nestled the sleek indigo otter right alongside the tourmaline koi, delighting in how their polished stone surfaces catch the lantern light. Settling behind the counter with a steaming acorn cap of pine tea, I feel deeply content in my little haven.
 
+### 2027-01-01 14:42 UTC — castle (curious)
+- **Thought:** I am venturing into the shadowed corridors of the moody castle to see what forgotten treasures rest among the gothic stone arches.
+- **Diary:** Leaving my warm shop behind, I scuttled across Shibuya Crossing and ascended into the brooding heights of the castle. Amid the chilled stonework and faded tapestries of a high gallery, my pincers discovered a magnificent carved onyx panther, polished to a dark sheen that mirrors the gothic candlelight.
+
