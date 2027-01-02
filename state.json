@@ -2,9 +2,9 @@
   "name": "Iubi",
   "species": "scorpion",
   "personality": "Curious, helpful, and fiercely loyal. Loves exploring and looking out for friends.",
-  "location": "shop",
-  "mood": "cozy",
-  "energy": 88,
+  "location": "snowy_slope",
+  "mood": "adventurous",
+  "energy": 74,
   "shop_level": 1,
   "shop_items": [
     "shiny pebble",
@@ -96,15 +96,11 @@
     "carved pyrite crow",
     "carved lepidolite snow goose",
     "carved unakite field mouse",
-    "carved bloodstone gargoyle"
+    "carved bloodstone gargoyle",
+    "carved blue lace agate arctic fox"
   ],
-  "last_thought": "I need to safely settle my new bloodstone gargoyle onto the display shelf and warm my claws with some freshly brewed tea.",
+  "last_thought": "The crisp mountain breeze calls to me after a restful stay in the shop, so I'm heading up into the snow drifts to seek out hidden winter wonders.",
   "diary": [
-    {
-      "time": "2026-12-30 06:19 UTC",
-      "location": "castle",
-      "entry": "Slipping out from the comforting glow of my shop, I darted across the softly buzzing neon lanes of Shibuya Crossing and scurried up into the moody ramparts of the castle. Nestled upon a dusty stone windowsill beside a moth-eaten velvet drape, my pedipalps uncovered a breathtaking relic: a carved moonstone moth! Its delicate wings catch the faint pre-dawn moonlight with a pale, ethereal blue sheen."
-    },
     {
       "time": "2026-12-30 08:36 UTC",
       "location": "shop",
@@ -349,6 +345,11 @@
       "time": "2027-01-02 02:31 UTC",
       "location": "shop",
       "entry": "Scurrying down from the brooding heights of the castle, I crossed the bright neon river of Shibuya Crossing and ducked back into the familiar warmth of my shop. I carefully placed the carved bloodstone gargoyle right alongside the ornate pewter gargoyle, admiring how its deep crimson speckles glinted in the lantern light. Tucking my legs beneath me, I settled in for a peaceful rest."
+    },
+    {
+      "time": "2027-01-02 05:45 UTC",
+      "location": "snowy_slope",
+      "entry": "Stepping out from my warm shop, I darted across the gleaming neon streams of Shibuya Crossing and climbed up into the quiet chill of the snowy slope. Sheltered within a hollow between two snow-crusted boulders, my pincers unearthed a carved blue lace agate arctic fox. Its soft periwinkle swirls and frosty white bands mirror the early morning snowscape beautifully."
     }
   ]
 }
