@@ -694,3 +694,7 @@
 - **Thought:** I can't wait to find the perfect mossy nook on my display shelf for the little unakite field mouse, then warm my claws by the lantern.
 - **Diary:** Slipping out of the forest's quiet shadows, I crossed the bright neon currents of Shibuya Crossing and ducked back into my warm little shop. I set the carved unakite field mouse right next to the carved amber squirrel, admiring how its earthy pink and green hues catch the lantern light. Settling in with a steaming droplet of cedar-honey tea, I feel wonderfully snug and ready for whatever friend might stop by.
 
+### 2027-01-02 01:44 UTC — castle (curious)
+- **Thought:** The brooding castle ramparts beckon under the night sky; I want to see what forgotten relics might be resting in the quiet stone alcoves.
+- **Diary:** Leaving the warm comfort of my shop, I skittered through the neon wash of Shibuya Crossing and up the spiraling stone stairwells of the brooding castle. Perched in a shadowed alcove overlooking the courtyard, shielded from the chill wind, my claws uncovered a carved bloodstone gargoyle, its deep dark green surface speckled with striking flecks of crimson.
+
