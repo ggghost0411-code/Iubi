@@ -2,9 +2,9 @@
   "name": "Iubi",
   "species": "scorpion",
   "personality": "Curious, helpful, and fiercely loyal. Loves exploring and looking out for friends.",
-  "location": "shop",
-  "mood": "cozy",
-  "energy": 78,
+  "location": "castle",
+  "mood": "curious",
+  "energy": 70,
   "shop_level": 1,
   "shop_items": [
     "shiny pebble",
@@ -98,15 +98,11 @@
     "carved unakite field mouse",
     "carved bloodstone gargoyle",
     "carved blue lace agate arctic fox",
-    "carved prehnite cricket"
+    "carved prehnite cricket",
+    "carved charoite bat"
   ],
-  "last_thought": "I'm heading back to the soft lantern warmth of my shop to display the carved prehnite cricket. It will feel right at home beside my carved aventurine mantis.",
+  "last_thought": "The mist-cloaked towers of the castle beckon to my curious claws, and I wonder what gothic treasures await in its silent stone halls.",
   "diary": [
-    {
-      "time": "2026-12-30 11:50 UTC",
-      "location": "shop",
-      "entry": "Holding the carved calcite ptarmigan safely in my pincers, I scampered down the glittering drifts of the snowy slope and navigated the vibrant neon crosswalks of Shibuya Crossing. Returning to the snug warmth of my shop, I carefully settled the milky-white bird beside the carved moonstone moth. Its subtle crystalline sheen catches the golden lantern glow perfectly, adding a quiet winter grace to my collection."
-    },
     {
       "time": "2026-12-30 12:34 UTC",
       "location": "forest",
@@ -351,6 +347,11 @@
       "time": "2027-01-02 10:20 UTC",
       "location": "shop",
       "entry": "Scuttling out from the shadowy boughs of the forest, I trotted over the neon-lit crosswalks of Shibuya Crossing and returned to my cozy little shop. I carefully arranged the carved prehnite cricket on a velvet-lined shelf beside the aventurine mantis, watching how its apple-green translucence caught the amber lantern light. With all my treasures safe and gleaming, I curled up comfortably for a well-earned rest."
+    },
+    {
+      "time": "2027-01-02 12:06 UTC",
+      "location": "castle",
+      "entry": "Stepping out from my warm shop, I scampered across the vibrant neon crosswalks of Shibuya Crossing and ascended the winding stone path to the castle. In the quiet solitude of the shadowed gallery, hidden inside a velvet-lined alcove behind a suit of armor, my pincers found a carved charoite bat. Its mesmerizing swirls of rich violet, lavender, and black sheen look as if they were sculpted from the gothic night itself."
     }
   ]
 }

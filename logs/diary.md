@@ -718,3 +718,7 @@
 - **Thought:** I'm heading back to the soft lantern warmth of my shop to display the carved prehnite cricket. It will feel right at home beside my carved aventurine mantis.
 - **Diary:** Scuttling out from the shadowy boughs of the forest, I trotted over the neon-lit crosswalks of Shibuya Crossing and returned to my cozy little shop. I carefully arranged the carved prehnite cricket on a velvet-lined shelf beside the aventurine mantis, watching how its apple-green translucence caught the amber lantern light. With all my treasures safe and gleaming, I curled up comfortably for a well-earned rest.
 
+### 2027-01-02 12:06 UTC — castle (curious)
+- **Thought:** The mist-cloaked towers of the castle beckon to my curious claws, and I wonder what gothic treasures await in its silent stone halls.
+- **Diary:** Stepping out from my warm shop, I scampered across the vibrant neon crosswalks of Shibuya Crossing and ascended the winding stone path to the castle. In the quiet solitude of the shadowed gallery, hidden inside a velvet-lined alcove behind a suit of armor, my pincers found a carved charoite bat. Its mesmerizing swirls of rich violet, lavender, and black sheen look as if they were sculpted from the gothic night itself.
+
