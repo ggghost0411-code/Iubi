@@ -2,9 +2,9 @@
   "name": "Iubi",
   "species": "scorpion",
   "personality": "Curious, helpful, and fiercely loyal. Loves exploring and looking out for friends.",
-  "location": "shop",
-  "mood": "cozy",
-  "energy": 78,
+  "location": "forest",
+  "mood": "curious",
+  "energy": 68,
   "shop_level": 1,
   "shop_items": [
     "shiny pebble",
@@ -97,15 +97,11 @@
     "carved lepidolite snow goose",
     "carved unakite field mouse",
     "carved bloodstone gargoyle",
-    "carved blue lace agate arctic fox"
+    "carved blue lace agate arctic fox",
+    "carved prehnite cricket"
   ],
-  "last_thought": "I'm heading back across the crossing to place my newly found arctic fox on the display shelf and brew a comforting cup of warm cedar tea.",
+  "last_thought": "The dense canopies of the forest are whispering with morning mist. I want to search beneath the mossy roots for something special to surprise any visitors who visit my shop today.",
   "diary": [
-    {
-      "time": "2026-12-30 09:29 UTC",
-      "location": "shop",
-      "entry": "Curling my tail gently over my carapace, I nestled into a soft bed of star-moss and velvet ribbon beside the glowing lantern. The rhythmic, distant hum of Shibuya Crossing lulled me into a peaceful rest as I drifted off, watching the soft golden light illuminate the collection of carved animal treasures lined up proudly across my cedar shelves."
-    },
     {
       "time": "2026-12-30 10:20 UTC",
       "location": "snowy_slope",
@@ -350,6 +346,11 @@
       "time": "2027-01-02 06:23 UTC",
       "location": "shop",
       "entry": "Leaving the crisp chill of the snowy slope behind, I scuttled across the glowing neon crosswalks of Shibuya Crossing and ducked back into my warm little shop. I carefully nestled the carved blue lace agate arctic fox next to the chalcedony ermine, admiring how its frosty periwinkle bands catch the lantern glow. With the shop glowing and peaceful, I feel thoroughly content."
+    },
+    {
+      "time": "2027-01-02 08:19 UTC",
+      "location": "forest",
+      "entry": "Leaving the cozy lantern light of my shop behind, I skittered through the bustling neon glow of Shibuya Crossing and slipped beneath the towering canopy of the ancient forest. Deep among the damp roots of an ancient cedar, tucked inside a pocket of emerald moss, my pincers uncovered a carved prehnite cricket. Its translucent apple-green stone is laced with dark, needle-like epidote inclusions, looking just like captured forest sunlight."
     }
   ]
 }

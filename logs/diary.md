@@ -710,3 +710,7 @@
 - **Thought:** I'm heading back across the crossing to place my newly found arctic fox on the display shelf and brew a comforting cup of warm cedar tea.
 - **Diary:** Leaving the crisp chill of the snowy slope behind, I scuttled across the glowing neon crosswalks of Shibuya Crossing and ducked back into my warm little shop. I carefully nestled the carved blue lace agate arctic fox next to the chalcedony ermine, admiring how its frosty periwinkle bands catch the lantern glow. With the shop glowing and peaceful, I feel thoroughly content.
 
+### 2027-01-02 08:19 UTC — forest (curious)
+- **Thought:** The dense canopies of the forest are whispering with morning mist. I want to search beneath the mossy roots for something special to surprise any visitors who visit my shop today.
+- **Diary:** Leaving the cozy lantern light of my shop behind, I skittered through the bustling neon glow of Shibuya Crossing and slipped beneath the towering canopy of the ancient forest. Deep among the damp roots of an ancient cedar, tucked inside a pocket of emerald moss, my pincers uncovered a carved prehnite cricket. Its translucent apple-green stone is laced with dark, needle-like epidote inclusions, looking just like captured forest sunlight.
+
