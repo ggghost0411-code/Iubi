@@ -2,9 +2,9 @@
   "name": "Iubi",
   "species": "scorpion",
   "personality": "Curious, helpful, and fiercely loyal. Loves exploring and looking out for friends.",
-  "location": "forest",
-  "mood": "curious",
-  "energy": 65,
+  "location": "shop",
+  "mood": "cozy",
+  "energy": 80,
   "shop_level": 1,
   "shop_items": [
     "shiny pebble",
@@ -97,13 +97,8 @@
     "carved lepidolite snow goose",
     "carved unakite field mouse"
   ],
-  "last_thought": "The ancient boughs of the forest are whispering in the night breeze, calling me back beneath their sheltering canopy. I'm eager to discover what gentle secret rests among the winter roots.",
+  "last_thought": "I can't wait to find the perfect mossy nook on my display shelf for the little unakite field mouse, then warm my claws by the lantern.",
   "diary": [
-    {
-      "time": "2026-12-30 01:29 UTC",
-      "location": "shop",
-      "entry": "Holding the carved fluorite penguin carefully aloft in my pincers, I descended the powdery drifts of the snowy slope and hurried across the radiant neon lanes of Shibuya Crossing. Back in the snug warmth of my shop, I set the banded teal-and-violet penguin gently beside the fiery carnelian salamander, delighting in how their colors harmonize under the golden lantern light."
-    },
     {
       "time": "2026-12-30 03:21 UTC",
       "location": "forest",
@@ -348,6 +343,11 @@
       "time": "2027-01-01 23:18 UTC",
       "location": "forest",
       "entry": "Venturing out from my cozy shop, I scurried across the dazzling neon expanse of Shibuya Crossing and slipped into the tranquil, shadowed depths of the forest. Deep beneath the roots of an ancient cedar where the frost hadn't reached, my pincers gently nudged away a bed of soft moss to reveal a carved unakite field mouse. Its dappled olive-green and warm peach stone felt perfectly at home in the quiet woods."
+    },
+    {
+      "time": "2027-01-02 00:46 UTC",
+      "location": "shop",
+      "entry": "Slipping out of the forest's quiet shadows, I crossed the bright neon currents of Shibuya Crossing and ducked back into my warm little shop. I set the carved unakite field mouse right next to the carved amber squirrel, admiring how its earthy pink and green hues catch the lantern light. Settling in with a steaming droplet of cedar-honey tea, I feel wonderfully snug and ready for whatever friend might stop by."
     }
   ]
 }
