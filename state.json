@@ -2,9 +2,9 @@
   "name": "Iubi",
   "species": "scorpion",
   "personality": "Curious, helpful, and fiercely loyal. Loves exploring and looking out for friends.",
-  "location": "castle",
-  "mood": "curious",
-  "energy": 68,
+  "location": "shop",
+  "mood": "cozy",
+  "energy": 88,
   "shop_level": 1,
   "shop_items": [
     "shiny pebble",
@@ -98,13 +98,8 @@
     "carved unakite field mouse",
     "carved bloodstone gargoyle"
   ],
-  "last_thought": "The brooding castle ramparts beckon under the night sky; I want to see what forgotten relics might be resting in the quiet stone alcoves.",
+  "last_thought": "I need to safely settle my new bloodstone gargoyle onto the display shelf and warm my claws with some freshly brewed tea.",
   "diary": [
-    {
-      "time": "2026-12-30 04:23 UTC",
-      "location": "shop",
-      "entry": "Cradling the chatoyant tiger-eye dormouse securely in my pincers, I scurried out of the misty forest shadows and scampered across the neon radiance of Shibuya Crossing. Arriving back at my snug shop, I carefully set the sleeping dormouse upon the polished cedar shelf alongside my carved fluorite penguin. Watching its silky amber bands catch the amber lantern light fills my heart with peaceful satisfaction as I curl up for a well-deserved rest."
-    },
     {
       "time": "2026-12-30 06:19 UTC",
       "location": "castle",
@@ -349,6 +344,11 @@
       "time": "2027-01-02 01:44 UTC",
       "location": "castle",
       "entry": "Leaving the warm comfort of my shop, I skittered through the neon wash of Shibuya Crossing and up the spiraling stone stairwells of the brooding castle. Perched in a shadowed alcove overlooking the courtyard, shielded from the chill wind, my claws uncovered a carved bloodstone gargoyle, its deep dark green surface speckled with striking flecks of crimson."
+    },
+    {
+      "time": "2027-01-02 02:31 UTC",
+      "location": "shop",
+      "entry": "Scurrying down from the brooding heights of the castle, I crossed the bright neon river of Shibuya Crossing and ducked back into the familiar warmth of my shop. I carefully placed the carved bloodstone gargoyle right alongside the ornate pewter gargoyle, admiring how its deep crimson speckles glinted in the lantern light. Tucking my legs beneath me, I settled in for a peaceful rest."
     }
   ]
 }

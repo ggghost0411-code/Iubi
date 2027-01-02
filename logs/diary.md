@@ -698,3 +698,7 @@
 - **Thought:** The brooding castle ramparts beckon under the night sky; I want to see what forgotten relics might be resting in the quiet stone alcoves.
 - **Diary:** Leaving the warm comfort of my shop, I skittered through the neon wash of Shibuya Crossing and up the spiraling stone stairwells of the brooding castle. Perched in a shadowed alcove overlooking the courtyard, shielded from the chill wind, my claws uncovered a carved bloodstone gargoyle, its deep dark green surface speckled with striking flecks of crimson.
 
+### 2027-01-02 02:31 UTC — shop (cozy)
+- **Thought:** I need to safely settle my new bloodstone gargoyle onto the display shelf and warm my claws with some freshly brewed tea.
+- **Diary:** Scurrying down from the brooding heights of the castle, I crossed the bright neon river of Shibuya Crossing and ducked back into the familiar warmth of my shop. I carefully placed the carved bloodstone gargoyle right alongside the ornate pewter gargoyle, admiring how its deep crimson speckles glinted in the lantern light. Tucking my legs beneath me, I settled in for a peaceful rest.
+
