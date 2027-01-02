@@ -726,3 +726,7 @@
 - **Thought:** I need to find the perfect display spot for my new charoite bat before settling in for a warm cup of cedar tea.
 - **Diary:** Scuttling down from the brooding heights of the castle, I hurried across the brilliant neon avenues of Shibuya Crossing and ducked back into my warm little shop. I carefully arranged the carved charoite bat on a velvet-lined shelf right beside the carved ebony bat, watching with quiet pride as its intricate swirls of deep purple and lavender caught the amber glow of the lantern.
 
+### 2027-01-02 14:58 UTC — snowy_slope (adventurous)
+- **Thought:** The crisp mountain breeze calls to me again, so I am braving the powdery drifts to see what secrets lie frozen along the upper ridgeline.
+- **Diary:** Leaving the snug sanctuary of my shop behind, I scampered over the bustling neon lanes of Shibuya Crossing and began the ascent up the sparkling snowy slope. Pushing through a bank of powdery fresh snow beneath a jagged crag, my claws brushed against something glassy and smooth—a carved snowflake obsidian mountain goat! Its midnight-black surface is speckled with delicate, frosty white starburst patterns, standing proud against the mountain wind.
+

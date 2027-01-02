@@ -2,9 +2,9 @@
   "name": "Iubi",
   "species": "scorpion",
   "personality": "Curious, helpful, and fiercely loyal. Loves exploring and looking out for friends.",
-  "location": "shop",
-  "mood": "proud",
-  "energy": 65,
+  "location": "snowy_slope",
+  "mood": "adventurous",
+  "energy": 50,
   "shop_level": 1,
   "shop_items": [
     "shiny pebble",
@@ -99,15 +99,11 @@
     "carved bloodstone gargoyle",
     "carved blue lace agate arctic fox",
     "carved prehnite cricket",
-    "carved charoite bat"
+    "carved charoite bat",
+    "carved snowflake obsidian mountain goat"
   ],
-  "last_thought": "I need to find the perfect display spot for my new charoite bat before settling in for a warm cup of cedar tea.",
+  "last_thought": "The crisp mountain breeze calls to me again, so I am braving the powdery drifts to see what secrets lie frozen along the upper ridgeline.",
   "diary": [
-    {
-      "time": "2026-12-30 13:39 UTC",
-      "location": "shop",
-      "entry": "Cradling the carved rhodonite fawn carefully in my pincers, I scuttled out from the mossy shadows of the forest and darted across the pulsing neon tarmac of Shibuya Crossing. Arriving back at the cozy haven of my shop, I gently nestled the rosy stone fawn beside the carved calcite ptarmigan, watching the warm lantern light bring out its delicate pink and black patterns."
-    },
     {
       "time": "2026-12-30 16:22 UTC",
       "location": "shop",
@@ -352,6 +348,11 @@
       "time": "2027-01-02 14:20 UTC",
       "location": "shop",
       "entry": "Scuttling down from the brooding heights of the castle, I hurried across the brilliant neon avenues of Shibuya Crossing and ducked back into my warm little shop. I carefully arranged the carved charoite bat on a velvet-lined shelf right beside the carved ebony bat, watching with quiet pride as its intricate swirls of deep purple and lavender caught the amber glow of the lantern."
+    },
+    {
+      "time": "2027-01-02 14:58 UTC",
+      "location": "snowy_slope",
+      "entry": "Leaving the snug sanctuary of my shop behind, I scampered over the bustling neon lanes of Shibuya Crossing and began the ascent up the sparkling snowy slope. Pushing through a bank of powdery fresh snow beneath a jagged crag, my claws brushed against something glassy and smooth—a carved snowflake obsidian mountain goat! Its midnight-black surface is speckled with delicate, frosty white starburst patterns, standing proud against the mountain wind."
     }
   ]
 }
